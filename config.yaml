@@ -926,12 +926,12 @@ geonews:
   # published issues to, and its address; public_url empty = members use the geonews/ folder of the News Desk
   public_repo: "monabadr12/geo-news-weekly"
   public_url: "https://monabadr12.github.io/geo-news-weekly/"
-  # the maps (the ISSMGE Board's suggestions, chosen by the editor on 30 November 2026; they also change the LinkedIn
-  # picture): map_colours: stronger (clearer land, borders and red/gold story colours on the world map and the story
-  # cards' country maps; current = the first look); map_regions: shade (each of the six ISSMGE regions' land in a light
-  # tint of its own, with the names and a legend), outline (the lines between the regions, with their names) or none.
+  # the maps (the ISSMGE Board's suggestions; the editor's choice of 30 November 2026; they also change the LinkedIn
+  # picture): map_colours: current (the first look; the editor preferred it to stronger, which gives clearer land,
+  # borders and red/gold story colours); map_regions: shade (each of the six ISSMGE regions' land in a light tint of
+  # its own, with the names and a legend), outline (the lines between the regions, with their names) or none.
   # After moving a country to another region under map: (above), run python tools/make_regions.py.
-  map_colours: stronger
+  map_colours: current
   map_regions: shade
   # agreed with the editor: at the bottom of every issue page and Geo-News e-mail (not the LinkedIn post); "" or no for none
   disclaimer: >-
