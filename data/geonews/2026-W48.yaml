@@ -128,7 +128,7 @@ around_the_world:
     site: "newsable.asianetnews.com"   # the news site, for the advert check
     adverts: auto   # auto (checked each week), yes or no
     update: ""   # the week of the earlier story this one updates (e.g. 2026-W44); "" for a new story
-  - story: 60aa44249ecdebc0   # Ecuador records 34 deaths from El Niño rains after landslide in Manabí (Ecuador)
+  - story: bf63e94d661a5e4d   # Death toll from El Niño rains in Ecuador rises to 34 after landslide in Manabí (Ecuador)
     title: ""   # empty keeps the headline above
     text: ""   # optional: one line
     number: "34"   # the key number shown large; "" for none
@@ -137,7 +137,7 @@ around_the_world:
     lat: -0.95
     lon: -80.7
     satellite: no   # yes: satellite view of the place; no: map of the country
-    site: "eltelegrafo.com.ec"   # the news site, for the advert check
+    site: "vistazo.com"   # the news site, for the advert check
     adverts: auto   # auto (checked each week), yes or no
     update: ""   # the week of the earlier story this one updates (e.g. 2026-W44); "" for a new story
   - story: a967b346f8014793   # Mexico tests 13.6 km of stream bed after miner Peñoles' tailings spill (Mexico)
@@ -164,16 +164,16 @@ around_the_world:
     site: "tunnellingjournal.com"   # the news site, for the advert check
     adverts: auto   # auto (checked each week), yes or no
     update: ""   # the week of the earlier story this one updates (e.g. 2026-W44); "" for a new story
-  - story: f30136690c858585   # EKFB’s 3.4km HS2 cutting in Buckinghamshire: geotechnical lessons for engineers (United Kingdom)
+  - story: 814231304961e843   # Grouting Pressure Blamed for Korean Tunnel Collapse (South Korea)
     title: ""   # empty keeps the headline above
     text: ""   # optional: one line
-    number: "3.4 km"   # the key number shown large; "" for none
-    number_label: "length of HS2 cutting in Buckinghamshire"
+    number: ""   # the key number shown large; "" for none
+    number_label: ""
     language: "English"   # the news site's language
-    lat: 51.8
-    lon: -0.8
+    lat: ""
+    lon: ""
     satellite: no   # yes: satellite view of the place; no: map of the country
-    site: "geomechanics.io"   # the news site, for the advert check
+    site: "tunnellingjournal.com"   # the news site, for the advert check
     adverts: auto   # auto (checked each week), yes or no
     update: ""   # the week of the earlier story this one updates (e.g. 2026-W44); "" for a new story
 

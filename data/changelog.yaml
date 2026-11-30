@@ -24,10 +24,9 @@ features:
 
 changes:
   - date: 2026-11-30
-    title: Geo-News map - stronger colours and the six ISSMGE regions
+    title: Geo-News map - the six ISSMGE regions
     items:
-      - "Geo-News Weekly - the map colours are a little stronger: the land is a little darker and warmer, the borders are clearer and the red (highlights) and gold (around the world) story countries are fuller, on the world map, the story cards' country maps and the LinkedIn picture."
-      - "Geo-News Weekly - the world map shows the six ISSMGE regions (Africa, Asia, Australasia, Europe, North America, South America): each region's land is lightly tinted, with the region names on the map and a legend under it; the story countries keep their red or gold. Countries follow the regions of config.yaml (map:); France's overseas departments, such as French Guiana, take the region they lie in. It applies to all issues, including weeks 44 to 47, whose texts are unchanged (geonews: map_colours: stronger, map_regions: shade)."
+      - "Geo-News Weekly - the world map shows the six ISSMGE regions (Africa, Asia, Australasia, Europe, North America, South America): each region's land is lightly tinted, with the region names on the map and a legend under it; the story countries keep their red or gold. Countries follow the regions of config.yaml (map:); France's overseas departments, such as French Guiana, take the region they lie in. It applies to all issues, including weeks 44 to 47, whose texts are unchanged (geonews: map_regions: shade). The map keeps its first colours (map_colours: current)."
   - date: 2026-11-27
     title: Disclaimer at the bottom of every issue and e-mail
     items:

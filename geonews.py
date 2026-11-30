@@ -54,8 +54,8 @@ licence. The e-mails use no web fonts and no icons (Gmail and Outlook show neith
 Disclaimer: every Geo-News page (issues, index, archive, preview, view-only page) and every e-mail ends with the
 disclaimer agreed with the editor (DEFAULTS["disclaimer"], geonews: disclaimer in config.yaml; empty or no for none). It is
 part of the page, not of the issue file, so all issues show it; the LinkedIn post does not carry it.
-Maps (config.yaml geonews: map_colours and map_regions, for the ISSMGE Board's suggestions; the editor chose "stronger"
-and "shade" on 30 November 2026; without a setting the maps keep their first look, "current" and "none"):
+Maps (config.yaml geonews: map_colours and map_regions, for the ISSMGE Board's suggestions; the editor chose "shade"
+with the first colours, "current", on 30 November 2026; without a setting the maps keep their first look, "current" and "none"):
 map_colours "current" or "stronger": a clearer palette for the world map and the story cards' country maps
 (land a little darker against the background, clearer borders, fuller red and gold story tints; MAP_COLOURS).
 map_regions "none", "outline" or "shade": the six ISSMGE regions on the world map (geomap.region_table, from

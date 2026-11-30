@@ -290,10 +290,10 @@ A draft can also be written by hand: `python geonews.py --draft --week 2026-W44`
 `data/geonews/sent.json` records the e-mails sent. Settings (name, number of stories, hashtags) are under `geonews:`
 in `config.yaml`.
 Every issue page and Geo-News e-mail ends with the disclaimer agreed with the editor (`geonews: disclaimer`; `""` or `no` for none), not the LinkedIn post.
-The maps use stronger colours and show the six ISSMGE regions (the Board's suggestions, chosen by the editor):
-`geonews: map_colours: stronger` (clearer land, borders and story colours on the world map and the story cards'
-country maps; `current` for the first look) and `geonews: map_regions: shade` (each region's land lightly tinted, with
-the region names and a legend; `outline` draws only the lines between the regions, with their names; `none` neither). Both also apply to
+The world map shows the six ISSMGE regions (the Board's suggestion, chosen by the editor): `geonews: map_regions:
+shade` (each region's land lightly tinted, with the region names and a legend; `outline` draws only the lines between
+the regions, with their names; `none` neither). `geonews: map_colours` is `current` (the first colours; `stronger`
+gives clearer land, borders and story colours on the world map and the story cards' country maps). Both also apply to
 the LinkedIn picture and to the issues already published. The region lines for `outline` are kept in
 `assets/regions.json`; after moving a country to another region under `map:` in `config.yaml`, run
 `python tools/make_regions.py` (it needs `pip install shapely`; `--check` says whether the file still matches).
