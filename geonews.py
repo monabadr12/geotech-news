@@ -1400,7 +1400,7 @@ MAP_COLOURS = {
 # each name goes ("outline" and "shade"): longitude and latitude of the middle of the name, the first place where it
 # is clear of the story pins (moved a little up or down when needed)
 REGION_TINTS = {
-    "current": {"Africa": "#d2d7c2", "Asia": "#e4cfe9", "Australasia": "#c2e2da", "Europe": "#c2dfec",
+    "current": {"Africa": "#c9cfc6", "Asia": "#e2cdee", "Australasia": "#c2e2da", "Europe": "#c2dfec",
                 "North America": "#d3d8f3", "South America": "#cfe3c9"},   # a little deeper, as the editor asked
     "stronger": {"Africa": "#dde0d4", "Asia": "#e8d7eb", "Australasia": "#c8e5df", "Europe": "#c9e3ee",
                  "North America": "#d9dcf4", "South America": "#d3e4d0"},
