@@ -26,7 +26,7 @@ highlights:   # the first one is the story of the week
     language: "English"   # the news site's language
     lat: 47.0
     lon: 11.5
-    satellite: no   # yes: satellite view of the place; no: map of the country
+    satellite: yes   # yes: satellite view of the place; no: map of the country
     site: "tunnellingjournal.com"   # the news site, for the advert check
     adverts: auto   # auto (checked each week), yes or no
     update: ""   # the week of the earlier story this one updates (e.g. 2026-W44); "" for a new story
