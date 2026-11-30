@@ -1,0 +1,134 @@
+{
+ "week": "2026-W48",
+ "status": "approved",
+ "intro": "Dear members, every week our profession is at work around the world, in foundations and tunnels, slopes and dams, coastlines and cities. Here is a selection of that work, gathered from news sources in many languages and brought to you by the ISSMGE Magazine Presidential Committee.",
+ "highlights": [
+  {
+   "story": "be7fc8158762199d",
+   "title": "",
+   "text": "What ground conditions and TBM performance lessons emerge from completing mechanised excavation of a major cross-border base tunnel through varied alpine rock?",
+   "number": "",
+   "number_label": "",
+   "satellite": true,
+   "update": ""
+  },
+  {
+   "story": "eb373400f00fb137",
+   "title": "",
+   "text": "How can life-cycle carbon assessment be applied to choosing ground improvement methods for deep foundation design, and where do the emission savings come from?",
+   "number": "",
+   "number_label": "",
+   "satellite": true,
+   "update": ""
+  },
+  {
+   "story": "9ed0f69f4346acf1",
+   "title": "",
+   "text": "How well do predicted settlements of liquefaction countermeasure trials match field measurements, and what does this tell engineers about designing ground improvement in liquefiable soils?",
+   "number": "",
+   "number_label": "",
+   "satellite": true,
+   "update": ""
+  },
+  {
+   "story": "93f956dc6dbc2304",
+   "title": "",
+   "text": "How do radial drain spacing and disturbance affect long-term creep settlement in soft clay under preloading?",
+   "number": "",
+   "number_label": "",
+   "satellite": false,
+   "update": ""
+  },
+  {
+   "story": "b6868496077c00de",
+   "title": "",
+   "text": "How a novel offshore wind foundation performs in soft seabed conditions, and what trial data would show about its installation and long-term capacity.",
+   "number": "",
+   "number_label": "",
+   "satellite": false,
+   "update": ""
+  }
+ ],
+ "around_the_world": [
+  {
+   "story": "03b9272c631e380b",
+   "title": "",
+   "text": "",
+   "number": "",
+   "number_label": "",
+   "satellite": false,
+   "update": ""
+  },
+  {
+   "story": "aaecca31669b81bb",
+   "title": "",
+   "text": "",
+   "number": "",
+   "number_label": "",
+   "satellite": false,
+   "update": ""
+  },
+  {
+   "story": "6aa868b154e7ca20",
+   "title": "",
+   "text": "",
+   "number": "7.46 km",
+   "number_label": "underwater crossing completed under Yangtze River",
+   "satellite": false,
+   "update": ""
+  },
+  {
+   "story": "28f8825da8f2ccc6",
+   "title": "",
+   "text": "",
+   "number": "",
+   "number_label": "",
+   "satellite": false,
+   "update": ""
+  },
+  {
+   "story": "bf63e94d661a5e4d",
+   "title": "",
+   "text": "",
+   "number": "34",
+   "number_label": "deaths from El Niño rains",
+   "satellite": false,
+   "update": ""
+  },
+  {
+   "story": "a967b346f8014793",
+   "title": "",
+   "text": "",
+   "number": "13.6 km",
+   "number_label": "stream bed tested after tailings spill",
+   "satellite": false,
+   "update": ""
+  },
+  {
+   "story": "962db0cd1bf12eab",
+   "title": "",
+   "text": "",
+   "number": "",
+   "number_label": "",
+   "satellite": false,
+   "update": ""
+  },
+  {
+   "story": "814231304961e843",
+   "title": "",
+   "text": "",
+   "number": "",
+   "number_label": "",
+   "update": ""
+  }
+ ],
+ "research": [
+  "b179dccb424daa8e",
+  "c521b42031ba063a",
+  "3dfc49cefb024e8f"
+ ],
+ "case_history": {
+  "case": "E3",
+  "text": "On 2 December 1959, 423 people died when the Malpasset arch dam failed and its flood swept through the Reyran valley and Fréjus. As the reservoir rose close to full for the first time after heavy rain, water pressure (uplift) built up in the gneiss below the left abutment and pushed out a rock wedge bounded by a fault and the rock foliation; with its support gone, the thin arch dam broke. Lesson for practice: Arch-dam foundations need thorough investigation of faults and joints and design against uplift water pressure, including drainage; the failure was a major spur to modern rock mechanics."
+ }
+}
