@@ -38,7 +38,7 @@ highlights:   # the first one is the story of the week
     language: "English"   # the news site's language
     lat: 1.35
     lon: 103.82
-    satellite: no   # yes: satellite view of the place; no: map of the country
+    satellite: yes   # yes: satellite view of the place; no: map of the country
     site: "geplus.co.uk"   # the news site, for the advert check
     adverts: auto   # auto (checked each week), yes or no
     update: ""   # the week of the earlier story this one updates (e.g. 2026-W44); "" for a new story
@@ -50,7 +50,7 @@ highlights:   # the first one is the story of the week
     language: "Japanese"   # the news site's language
     lat: 37.88
     lon: 139.13
-    satellite: no   # yes: satellite view of the place; no: map of the country
+    satellite: yes   # yes: satellite view of the place; no: map of the country
     site: "news.ntv.co.jp"   # the news site, for the advert check
     adverts: auto   # auto (checked each week), yes or no
     update: ""   # the week of the earlier story this one updates (e.g. 2026-W44); "" for a new story
