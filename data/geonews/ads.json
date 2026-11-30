@@ -76,6 +76,13 @@
   "many": false,
   "systems": []
  },
+ "eltelegrafo.com.ec": {
+  "checked": "2026-11-30",
+  "many": false,
+  "systems": [
+   "Google Ads"
+  ]
+ },
  "eluniversal.com.mx": {
   "checked": "2026-11-06",
   "many": true,
@@ -103,12 +110,22 @@
    "Outbrain"
   ]
  },
+ "geomechanics.io": {
+  "checked": "2026-11-30",
+  "many": false,
+  "systems": []
+ },
  "geplus.co.uk": {
   "checked": "2026-11-06",
   "many": false,
   "systems": [
    "Google Ads"
   ]
+ },
+ "globaltimes.cn": {
+  "checked": "2026-11-30",
+  "many": false,
+  "systems": []
  },
  "haitiantimes.com": {
   "checked": "2026-11-06",
@@ -180,10 +197,30 @@
   "many": false,
   "systems": []
  },
+ "news.ntv.co.jp": {
+  "checked": "2026-11-30",
+  "many": true,
+  "systems": [
+   "Amazon",
+   "Google Ads",
+   "Prebid",
+   "Taboola"
+  ]
+ },
  "news.yahoo.co.jp": {
   "checked": "2026-11-27",
   "many": false,
   "systems": []
+ },
+ "newsable.asianetnews.com": {
+  "checked": "2026-11-30",
+  "many": true,
+  "systems": [
+   "AdSense auto ads",
+   "Google Ads",
+   "MGID",
+   "PubMatic"
+  ]
  },
  "offshore-energy.biz": {
   "checked": "2026-11-27",
@@ -241,6 +278,11 @@
   "systems": [
    "Google Ads"
   ]
+ },
+ "upstreamonline.com": {
+  "checked": "2026-11-30",
+  "many": false,
+  "systems": []
  },
  "via905.fm": {
   "checked": "2026-11-27",

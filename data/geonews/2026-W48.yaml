@@ -1,0 +1,200 @@
+# Geo-News Weekly · 23–29 Nov 2026 (2026-W48)
+#
+# HOW TO EDIT THIS ISSUE (on GitHub: press the pencil, change the file, then press "Commit changes")
+#  - See it as members will:   https://monabadr12.github.io/geotech-news/geonews/preview/2026-W48.html
+#    That page also lists every other story of the week, each with its code.
+#  - Swap a story: replace its code (after story: or paper:) with another code from the preview page.
+#    The other lines of that story (number, place, language) then belong to the old story: correct them
+#    or leave them empty ("") and the page uses the new story's country map and no key number.
+#  - Change a headline or a text: write it between the quotes. An empty title keeps the original headline.
+#  - Key number: the figure shown large (number) and what it counts (number_label); "" for none.
+#  - Place: lat and lon of the site; satellite: yes shows a satellite view of it, no a map of the country.
+#  - Remove a story: delete its lines (from the - to the line before the next -).
+#  - Case history: see the note above case_history: below.
+#  - PUBLISH: change  status: draft  to  status: approved  and commit. The page goes public within a few
+#    minutes and the LinkedIn post is e-mailed to the editorial team.
+
+status: draft
+intro: "Dear members, every week our profession is at work around the world, in foundations and tunnels, slopes and dams, coastlines and cities. Here is a selection of that work, gathered from news sources in many languages and brought to you by the ISSMGE Magazine Presidential Committee."
+
+highlights:   # the first one is the story of the week
+  - story: be7fc8158762199d   # Final Breakthrough Completes TBM Tunnelling at Brenner (Austria)
+    title: ""   # empty keeps the headline above
+    text: "What ground conditions and TBM performance lessons emerge from completing mechanised excavation of a major cross-border base tunnel through varied alpine rock?"
+    number: ""   # the key number shown large; "" for none
+    number_label: ""
+    language: "English"   # the news site's language
+    lat: 47.0
+    lon: 11.5
+    satellite: no   # yes: satellite view of the place; no: map of the country
+    site: "tunnellingjournal.com"   # the news site, for the advert check
+    adverts: auto   # auto (checked each week), yes or no
+    update: ""   # the week of the earlier story this one updates (e.g. 2026-W44); "" for a new story
+  - story: eb373400f00fb137   # Quantifying carbon emissions in deep foundations (Singapore)
+    title: ""   # empty keeps the headline above
+    text: "How can life-cycle carbon assessment be applied to choosing ground improvement methods for deep foundation design, and where do the emission savings come from?"
+    number: ""   # the key number shown large; "" for none
+    number_label: ""
+    language: "English"   # the news site's language
+    lat: 1.35
+    lon: 103.82
+    satellite: no   # yes: satellite view of the place; no: map of the country
+    site: "geplus.co.uk"   # the news site, for the advert check
+    adverts: auto   # auto (checked each week), yes or no
+    update: ""   # the week of the earlier story this one updates (e.g. 2026-W44); "" for a new story
+  - story: 9ed0f69f4346acf1   # Liquefaction countermeasure trial: settlement 'within predicted range' in Amano district, Kōnan Ward, Niigata  (Japan)
+    title: ""   # empty keeps the headline above
+    text: "How well do predicted settlements of liquefaction countermeasure trials match field measurements, and what does this tell engineers about designing ground improvement in liquefiable soils?"
+    number: ""   # the key number shown large; "" for none
+    number_label: ""
+    language: "Japanese"   # the news site's language
+    lat: 37.88
+    lon: 139.13
+    satellite: no   # yes: satellite view of the place; no: map of the country
+    site: "news.ntv.co.jp"   # the news site, for the advert check
+    adverts: auto   # auto (checked each week), yes or no
+    update: ""   # the week of the earlier story this one updates (e.g. 2026-W44); "" for a new story
+  - story: 93f956dc6dbc2304   # Radial Drainage Magnifies Long-Term Creep Settlement in Soft Ground Preloading (global)
+    title: ""   # empty keeps the headline above
+    text: "How do radial drain spacing and disturbance affect long-term creep settlement in soft clay under preloading?"
+    number: ""   # the key number shown large; "" for none
+    number_label: ""
+    language: "English"   # the news site's language
+    lat: 0.0
+    lon: 0.0
+    satellite: no   # yes: satellite view of the place; no: map of the country
+    site: "bioengineer.org"   # the news site, for the advert check
+    adverts: auto   # auto (checked each week), yes or no
+    update: ""   # the week of the earlier story this one updates (e.g. 2026-W44); "" for a new story
+  - story: b6868496077c00de   # Testing the deep end: Pioneering offshore wind foundation technology set for trial run (global)
+    title: ""   # empty keeps the headline above
+    text: "How a novel offshore wind foundation performs in soft seabed conditions, and what trial data would show about its installation and long-term capacity."
+    number: ""   # the key number shown large; "" for none
+    number_label: ""
+    language: "English"   # the news site's language
+    lat: 0.0
+    lon: 0.0
+    satellite: no   # yes: satellite view of the place; no: map of the country
+    site: "upstreamonline.com"   # the news site, for the advert check
+    adverts: auto   # auto (checked each week), yes or no
+    update: ""   # the week of the earlier story this one updates (e.g. 2026-W44); "" for a new story
+
+around_the_world:
+  - story: 03b9272c631e380b   # AECOM selected for California’s Delta Conveyance Project (United States)
+    title: ""   # empty keeps the headline above
+    text: ""   # optional: one line
+    number: ""   # the key number shown large; "" for none
+    number_label: ""
+    language: "English"   # the news site's language
+    lat: 38.1
+    lon: -121.6
+    satellite: no   # yes: satellite view of the place; no: map of the country
+    site: "geplus.co.uk"   # the news site, for the advert check
+    adverts: auto   # auto (checked each week), yes or no
+    update: ""   # the week of the earlier story this one updates (e.g. 2026-W44); "" for a new story
+  - story: aaecca31669b81bb   # HS2 TBMs halfway to Euston (United Kingdom)
+    title: ""   # empty keeps the headline above
+    text: ""   # optional: one line
+    number: ""   # the key number shown large; "" for none
+    number_label: ""
+    language: "English"   # the news site's language
+    lat: 51.528
+    lon: -0.133
+    satellite: no   # yes: satellite view of the place; no: map of the country
+    site: "geplus.co.uk"   # the news site, for the advert check
+    adverts: auto   # auto (checked each week), yes or no
+    update: ""   # the week of the earlier story this one updates (e.g. 2026-W44); "" for a new story
+  - story: 6aa868b154e7ca20   # China's super-large tunnel boring machine 'Jianghai' completes 7.46-km underwater crossing under Yangtze River (China)
+    title: ""   # empty keeps the headline above
+    text: ""   # optional: one line
+    number: "7.46 km"   # the key number shown large; "" for none
+    number_label: "underwater crossing completed under Yangtze River"
+    language: "English"   # the news site's language
+    lat: 30.6
+    lon: 114.3
+    satellite: no   # yes: satellite view of the place; no: map of the country
+    site: "globaltimes.cn"   # the news site, for the advert check
+    adverts: auto   # auto (checked each week), yes or no
+    update: ""   # the week of the earlier story this one updates (e.g. 2026-W44); "" for a new story
+  - story: 28f8825da8f2ccc6   # Seventh World Landslide Forum Concludes Focusing on Disaster Resilience (global)
+    title: ""   # empty keeps the headline above
+    text: ""   # optional: one line
+    number: ""   # the key number shown large; "" for none
+    number_label: ""
+    language: "English"   # the news site's language
+    lat: 0.0
+    lon: 0.0
+    satellite: no   # yes: satellite view of the place; no: map of the country
+    site: "newsable.asianetnews.com"   # the news site, for the advert check
+    adverts: auto   # auto (checked each week), yes or no
+    update: ""   # the week of the earlier story this one updates (e.g. 2026-W44); "" for a new story
+  - story: 60aa44249ecdebc0   # Ecuador records 34 deaths from El Niño rains after landslide in Manabí (Ecuador)
+    title: ""   # empty keeps the headline above
+    text: ""   # optional: one line
+    number: "34"   # the key number shown large; "" for none
+    number_label: "deaths from El Niño rains"
+    language: "Spanish"   # the news site's language
+    lat: -0.95
+    lon: -80.7
+    satellite: no   # yes: satellite view of the place; no: map of the country
+    site: "eltelegrafo.com.ec"   # the news site, for the advert check
+    adverts: auto   # auto (checked each week), yes or no
+    update: ""   # the week of the earlier story this one updates (e.g. 2026-W44); "" for a new story
+  - story: a967b346f8014793   # Mexico tests 13.6 km of stream bed after miner Peñoles' tailings spill (Mexico)
+    title: ""   # empty keeps the headline above
+    text: ""   # optional: one line
+    number: "13.6 km"   # the key number shown large; "" for none
+    number_label: "stream bed tested after tailings spill"
+    language: "English"   # the news site's language
+    lat: 23.6
+    lon: -102.5
+    satellite: no   # yes: satellite view of the place; no: map of the country
+    site: "bnamericas.com"   # the news site, for the advert check
+    adverts: auto   # auto (checked each week), yes or no
+    update: ""   # the week of the earlier story this one updates (e.g. 2026-W44); "" for a new story
+  - story: 962db0cd1bf12eab   # Michigan Pauses State Permitting for Line 5 Tunnel (United States)
+    title: ""   # empty keeps the headline above
+    text: ""   # optional: one line
+    number: ""   # the key number shown large; "" for none
+    number_label: ""
+    language: "English"   # the news site's language
+    lat: 45.8
+    lon: -84.73
+    satellite: no   # yes: satellite view of the place; no: map of the country
+    site: "tunnellingjournal.com"   # the news site, for the advert check
+    adverts: auto   # auto (checked each week), yes or no
+    update: ""   # the week of the earlier story this one updates (e.g. 2026-W44); "" for a new story
+  - story: f30136690c858585   # EKFB’s 3.4km HS2 cutting in Buckinghamshire: geotechnical lessons for engineers (United Kingdom)
+    title: ""   # empty keeps the headline above
+    text: ""   # optional: one line
+    number: "3.4 km"   # the key number shown large; "" for none
+    number_label: "length of HS2 cutting in Buckinghamshire"
+    language: "English"   # the news site's language
+    lat: 51.8
+    lon: -0.8
+    satellite: no   # yes: satellite view of the place; no: map of the country
+    site: "geomechanics.io"   # the news site, for the advert check
+    adverts: auto   # auto (checked each week), yes or no
+    update: ""   # the week of the earlier story this one updates (e.g. 2026-W44); "" for a new story
+
+# CASE HISTORY: a well-known case from data/geonews/case_histories.yaml, kept apart from the news. To use
+# another case, write its id after case: (the preview page suggests three) and empty the text (""): the
+# page then writes the text from the list. Change the text as you wish; delete these lines for no case history.
+case_history:
+  case: E3   # Malpasset Dam (France, 2 Dec 1959)
+  text: "On 2 December 1959, 423 people died when the Malpasset arch dam failed and its flood swept through the Reyran valley and Fréjus. As the reservoir rose close to full for the first time after heavy rain, water pressure (uplift) built up in the gneiss below the left abutment and pushed out a rock wedge bounded by a fault and the rock foliation; with its support gone, the thin arch dam broke. Lesson for practice: Arch-dam foundations need thorough investigation of faults and joints and design against uplift water pressure, including drainage; the failure was a major spur to modern rock mechanics."
+
+research:
+  - paper: "b179dccb424daa8e"   # Rainfall effects on soil-geosynthetic interface in lateritic soil from large pullout tests
+    text: "Provides measured rainfall-dependent pullout data for geogrids in lateritic backfill, giving designers reduction factors for wet-season MSE wall design."
+  - paper: "c521b42031ba063a"   # Energy Loss along the Drill String in SPT Measurements
+    text: "Gives engineers a depth-dependent correction for SPT energy loss along long rod strings, which directly improves deep borehole test interpretation on large projects."
+  - paper: "3dfc49cefb024e8f"   # Performance of GCL seams subjected to differential settlement and elevated water head
+    text: "Quantifies how GCL seam leakage grows under differential settlement and rising water head, directly informing liner system design and performance expectations."
+
+# events coming up are added by themselves from the events calendar; write  events: none  to leave them out
+events: auto
+
+# optional: a line about the latest ISSMGE Magazine issue, and its link (empty: no box)
+magazine_note: ""
+magazine_link: ""
