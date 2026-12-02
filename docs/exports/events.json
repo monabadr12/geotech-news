@@ -1,6 +1,6 @@
 {
  "updated": "2026-11-22T09:28:40+00:00",
- "built": "2026-12-01",
+ "built": "2026-12-02",
  "feed": "https://monabadr12.github.io/geotech-news/events.ics",
  "kinds": [
   "ISSMGE conference",
@@ -196,7 +196,7 @@
    "source": "scan",
    "found": "2026-10-25",
    "notes": "At ICE, 18:30–20:00.",
-   "status": "under way"
+   "status": "past"
   },
   {
    "id": "myigs-workshop-2026",
@@ -217,7 +217,7 @@
    "source": "scan",
    "found": "2026-11-08",
    "notes": "Held at Monash University Malaysia; organiser assumed from the name.",
-   "status": "under way"
+   "status": "past"
   },
   {
    "id": "icitg-2026",
@@ -238,7 +238,7 @@
    "source": "scan",
    "found": "2026-11-08",
    "notes": "Organiser is inferred from the title, so check it; deadlines unchecked.",
-   "status": "upcoming"
+   "status": "under way"
   },
   {
    "id": "tunnelling-asia-2026",
