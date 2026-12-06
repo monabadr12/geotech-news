@@ -11,20 +11,24 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:geomandu-2027@geotech-news-desk
-DTSTAMP:20261122T092840Z
+DTSTAMP:20261206T100211Z
 DTSTART;VALUE=DATE:20270317
-DTEND;VALUE=DATE:20270318
-SUMMARY:GeoMandu 2027\, 11th AYGEC and 1st SACG: Mountain Geotechnics for I
- nfrastructure Development
-DESCRIPTION:GeoMandu 2027\, 11th AYGEC and 1st SACG: Mountain Geotechnics f
- or Infrastructure Development\nKind: ISSMGE-supported\nCheck end date and 
- any open call for papers\; event page not opened.\nEvent website: https://
- www.issmge.org/events/geomandu-2027-11th-aygec-and-1st-sacg-mountain-geote
- chnics-for-infrastructure-development\nFound by the weekly calendar refres
- h\; check the dates on the event's website
+DTEND;VALUE=DATE:20270320
+SUMMARY:GeoMandu 2027\, 11th Asian Young Geotechnical Engineers Conference 
+ (AYGEC) and 1st South Asian Conference on Geotechnics (SACG): Mountain Geo
+ technics for Infrastructure Development
+DESCRIPTION:GeoMandu 2027\, 11th Asian Young Geotechnical Engineers Confere
+ nce (AYGEC) and 1st South Asian Conference on Geotechnics (SACG): Mountain
+  Geotechnics for Infrastructure Development\nOrganiser: Nepal Geotechnical
+  Society (NGS)\nKind: ISSMGE-supported\nEarly-bird registration start (clo
+ sed): 15 Jul 2026\nFull papers (closed): 15 Aug 2026\nEarly-bird registrat
+ ion end (closed): 15 Oct 2026\nRegular registration opens: 16 Oct 2026\nNo
+  call for papers open and no abstract deadline given\; SACG expansion is i
+ nferred\, check full name.\nEvent website: https://geomandu.ngeotechs.org/
+ \nFound by the weekly calendar refresh\; check the dates on the event's we
+ bsite
 LOCATION:Kathmandu\, Nepal
-URL:https://www.issmge.org/events/geomandu-2027-11th-aygec-and-1st-sacg-mou
- ntain-geotechnics-for-infrastructure-development
+URL:https://geomandu.ngeotechs.org/
 CATEGORIES:ISSMGE-supported
 TRANSP:TRANSPARENT
 END:VEVENT

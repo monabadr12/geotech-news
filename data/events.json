@@ -1,132 +1,6 @@
 {
- "updated": "2026-11-22T09:28:40+00:00",
+ "updated": "2026-12-06T10:02:11+00:00",
  "events": [
-  {
-   "id": "bga-touring-lecture-beyond-automation-responsible-2026",
-   "name": "BGA Touring Lecture – Beyond Automation: Responsible AI Workflows in Geotechnical Modelling and Monitoring",
-   "short": "",
-   "start": "2026-11-17",
-   "end": "2026-11-19",
-   "city": "Leeds",
-   "country": "GB",
-   "online": false,
-   "organiser": "British Geotechnical Association (BGA)",
-   "kind": "Course / webinar",
-   "issmge": false,
-   "url": "https://www.britishgeotech.org/event/bga-touring-lecture-beyond-automation-responsible-ai-workflows-in-geotechnical-modelling-and-monitoring/",
-   "deadlines": [],
-   "source": "scan",
-   "found": "2026-10-25",
-   "notes": "Three lectures by Chin Pang: Leeds 17 Nov, Belfast 18 Nov (page ends -2/), Glasgow 19 Nov (page ends -3/)."
-  },
-  {
-   "id": "arms14-2026",
-   "name": "ARMS14 – 14th Asian Rock Mechanics Symposium: Rock Mechanics for the Next Generation – Innovations, Sustainability, and Resilience (the 2026 ISRM International Symposium)",
-   "short": "ARMS14",
-   "start": "2026-11-22",
-   "end": "2026-11-26",
-   "city": "Fukuoka",
-   "country": "JP",
-   "online": false,
-   "organiser": "ISRM (International Society for Rock Mechanics and Rock Engineering)",
-   "kind": "Other conference",
-   "issmge": false,
-   "url": "https://isrm.net/conference/show/6382",
-   "deadlines": [],
-   "source": "scan",
-   "found": "2026-10-25",
-   "notes": "Starts today and may be in progress; the event page was not opened, so deadlines are unchecked."
-  },
-  {
-   "id": "igs-academic-masterclass-2026",
-   "name": "IGS Educate the Educators series: Academic Masterclass on Geosynthetics 2026",
-   "short": "IGS Academic Masterclass 2026",
-   "start": "2026-11-24",
-   "end": "2026-11-26",
-   "city": "Burleigh Heads",
-   "country": "AU",
-   "online": false,
-   "organiser": "International Geosynthetics Society (IGS)",
-   "kind": "Course / webinar",
-   "issmge": false,
-   "url": "https://members.geosyntheticssociety.org/events/view/igs-educate-the-educators-series-academic-masterclass-on-geosynthetics-2026",
-   "deadlines": [],
-   "source": "scan",
-   "found": "2026-11-08",
-   "notes": "Held in Burleigh Heads, Queensland; organiser name only as IGS series title."
-  },
-  {
-   "id": "bga-ecg-soil-logging-2026",
-   "name": "BGA Early Career Group: Soil Logging Course",
-   "short": "BGA ECG: Soil Logging",
-   "start": "2026-11-25",
-   "end": "2026-11-25",
-   "city": "London",
-   "country": "GB",
-   "online": false,
-   "organiser": "British Geotechnical Association, Early Career Group",
-   "kind": "Course / webinar",
-   "issmge": false,
-   "url": "https://www.britishgeotech.org/event/bga-ecg-soil-logging-course/",
-   "deadlines": [],
-   "source": "scan",
-   "found": "2026-11-08",
-   "notes": "Venue Skempton Building, Imperial College London; unclear whether registration is limited."
-  },
-  {
-   "id": "igs-seminar-bridge-abutments-2026",
-   "name": "Online Seminar: Geosynthetic-Reinforced Bridge Abutments",
-   "short": "IGS Seminar: Bridge Abutments",
-   "start": "2026-11-25",
-   "end": "2026-11-25",
-   "city": "",
-   "country": "",
-   "online": true,
-   "organiser": "International Geosynthetics Society (IGS)",
-   "kind": "Course / webinar",
-   "issmge": false,
-   "url": "https://members.geosyntheticssociety.org/events/view/online-seminar-geosynthetic-reinforced-bridge-abutments",
-   "deadlines": [],
-   "source": "scan",
-   "found": "2026-11-08",
-   "notes": "Time 1:00–2:00 PM, time zone not stated; organiser assumed from the calendar."
-  },
-  {
-   "id": "italian-underground-conference-congress-2026",
-   "name": "Italian Underground Conference / Congress",
-   "short": "Italian Underground Conference",
-   "start": "2026-11-26",
-   "end": "2026-11-26",
-   "city": "",
-   "country": "",
-   "online": false,
-   "organiser": "",
-   "kind": "Other conference",
-   "issmge": false,
-   "url": "https://about.ita-aites.org/future-events/2652/italian-underground-conference-congress",
-   "deadlines": [],
-   "source": "scan",
-   "found": "2026-10-25",
-   "notes": "Tagged ITA recognised event; only the start date is known, so check place, end date and deadlines."
-  },
-  {
-   "id": "geotec-hanoi-2026",
-   "name": "The 6th International Conference on Geotechnics for Sustainable Infrastructure Development",
-   "short": "GeoTec Hanoi 2026",
-   "start": "2026-11-26",
-   "end": "2026-11-26",
-   "city": "Hanoi",
-   "country": "VN",
-   "online": false,
-   "organiser": "",
-   "kind": "ISSMGE-supported",
-   "issmge": true,
-   "url": "https://www.issmge.org/events/geotec-hanoi-2026-gh2026",
-   "deadlines": [],
-   "source": "scan",
-   "found": "2026-10-25",
-   "notes": "Only the start date is known, so the end date is set equal to it; check end date, organiser and deadlines."
-  },
   {
    "id": "56th-isrm-online-lecture-2026",
    "name": "56th ISRM Online Lecture by Prof. Yossef H. Hatzor",
@@ -238,43 +112,61 @@
   {
    "id": "colloque-national-sur-la-geotechnique-national-col-2026",
    "name": "Colloque National sur la Géotechnique",
-   "short": "Colloque National Géotechnique",
+   "short": "",
    "start": "2026-12-08",
-   "end": "2026-12-08",
+   "end": "2026-12-10",
    "city": "Marrakech",
    "country": "MA",
    "online": false,
-   "organiser": "",
+   "organiser": "Comité Marocain de Mécanique des Sols et de Géotechnique (CMMSG) with LPEE and other Moroccan societies, under the Ministère de l'Équipement et de l'Eau",
    "kind": "ISSMGE-supported",
    "issmge": true,
    "url": "https://www.issmge.org/events/colloque-national-sur-la-gotechnique",
    "deadlines": [],
    "source": "scan",
    "found": "2026-10-25",
-   "notes": "ITA lists it as National Colloquium on Geotechnics (recognised event); end date and organiser unchecked."
+   "notes": "Starts in two days; ITA lists it as National Colloquium on Geotechnics; languages French and English; venue Hôtel Kenzi Rose Garden."
   },
   {
    "id": "nepal-tunnelling-conference-2026",
    "name": "Nepal Tunnelling Conference 2026",
-   "short": "Nepal Tunnelling Conference 2026",
+   "short": "",
    "start": "2026-12-10",
    "end": "2026-12-10",
    "city": "",
-   "country": "",
+   "country": "NP",
    "online": false,
    "organiser": "",
    "kind": "Other conference",
    "issmge": false,
-   "url": "https://about.ita-aites.org/future-events/2666/nepal-tunnelling-conference-2026",
+   "url": "https://about.ita-aites.org/future-events/2666/nepal-tunnelling-conference-2026?tmpl=component",
    "deadlines": [],
    "source": "scan",
    "found": "2026-10-25",
-   "notes": "Tagged ITA recognised event; check place, end date and deadlines."
+   "notes": "ITA recognised event; country inferred from name, city not read; end date and organiser still to be found."
+  },
+  {
+   "id": "colorado-school-of-mines-online-post-graduate-cert-2027",
+   "name": "Colorado School of Mines Online Post-Graduate Certificate in Tunnel Engineering",
+   "short": "",
+   "start": "2027-01-05",
+   "end": "2027-01-05",
+   "city": "",
+   "country": "",
+   "online": true,
+   "organiser": "Colorado School of Mines",
+   "kind": "Course / webinar",
+   "issmge": false,
+   "url": "https://about.ita-aites.org/future-events/2690/colorado-school-of-mines-online-post-graduate-certificate-in-tunnel-engineering?tmpl=component",
+   "deadlines": [],
+   "source": "scan",
+   "found": "2026-12-06",
+   "notes": "Only start date read; page is the ITA listing."
   },
   {
    "id": "underground-construction-association-uca-2027-geor",
-   "name": "Underground Construction Association (UCA) 2027 George A. Fox Conference",
-   "short": "UCA 2027 George A. Fox Conference",
+   "name": "UCA 2027 George A. Fox Conference",
+   "short": "",
    "start": "2027-01-19",
    "end": "2027-01-19",
    "city": "New York",
@@ -283,11 +175,11 @@
    "organiser": "Underground Construction Association (UCA)",
    "kind": "Other conference",
    "issmge": false,
-   "url": "https://about.ita-aites.org/future-events/2656/underground-construction-association-uca-2027-george-a-fox-conference",
+   "url": "https://about.ita-aites.org/future-events/2656/underground-construction-association-uca-2027-george-a-fox-conference?tmpl=component",
    "deadlines": [],
    "source": "scan",
    "found": "2026-10-25",
-   "notes": "ITA tags it as supported event; organiser taken from the title; end date and deadlines unchecked."
+   "notes": "ITA supported event; only start date read; URL is the ITA listing, not the UCA site."
   },
   {
    "id": "igs-seminar-retaining-structure-2027",
@@ -309,21 +201,21 @@
   },
   {
    "id": "the-iii-international-research-and-practical-confe-2027",
-   "name": "The III International Research and Practical Conference on \"Geotechnical Engineering in Cold Regions. The Basis of Infrastructure Safety in Global Changes\"",
-   "short": "Geotechnical Engineering in Cold Regions",
+   "name": "III International Research and Practical Conference \"Geotechnical Engineering in Cold Regions. The Basis of Infrastructure Safety in Global Changes\"",
+   "short": "",
    "start": "2027-02-10",
-   "end": "2027-02-10",
+   "end": "2027-02-12",
    "city": "Moscow",
    "country": "RU",
    "online": false,
-   "organiser": "",
+   "organiser": "Russian Society for Soil Mechanics, Geotechnics and Foundation Engineering (RSSMGFE); venue is the Gersevanov Research Institute (NIIOSP)",
    "kind": "ISSMGE-supported",
    "issmge": true,
    "url": "https://www.issmge.org/events/the-iii-international-research-and-practical-conference-on-geotechnical-engineering-in-cold-regions-the-basis-of-infrastructure-safety-in-global-changes",
    "deadlines": [],
    "source": "scan",
    "found": "2026-10-25",
-   "notes": "Also listed by GeoEngineer.org with the same start date; end date, organiser and deadlines unchecked."
+   "notes": "No own website found; check deadlines with the organiser."
   },
   {
    "id": "geosynthetics-conf-2027",
@@ -370,32 +262,49 @@
    "city": "Florence",
    "country": "IT",
    "online": false,
-   "organiser": "Deep Foundations Institute (DFI) with the International Conference Organization for Grouting (ICOG), supported by the ASCE Geo-Institute Grouting Committee",
+   "organiser": "Deep Foundations Institute (DFI) and the International Conference Organization for Grouting (ICOG), supported by the ASCE Geo-Institute Grouting Committee",
    "kind": "Other conference",
    "issmge": false,
    "url": "https://dfi-events.org/grout27",
    "deadlines": [],
    "source": "scan",
    "found": "2026-10-25",
-   "notes": "Year not stated separately on the DFI home page; check the deadlines."
+   "notes": "DFI page gives March 17-19 without a year; 2027 taken from the event name; registration link has no dates read."
   },
   {
    "id": "geomandu-2027",
-   "name": "GeoMandu 2027, 11th AYGEC and 1st SACG: Mountain Geotechnics for Infrastructure Development",
+   "name": "GeoMandu 2027, 11th Asian Young Geotechnical Engineers Conference (AYGEC) and 1st South Asian Conference on Geotechnics (SACG): Mountain Geotechnics for Infrastructure Development",
    "short": "GeoMandu 2027",
    "start": "2027-03-17",
-   "end": "2027-03-17",
+   "end": "2027-03-19",
    "city": "Kathmandu",
    "country": "NP",
    "online": false,
-   "organiser": "",
+   "organiser": "Nepal Geotechnical Society (NGS)",
    "kind": "ISSMGE-supported",
    "issmge": true,
-   "url": "https://www.issmge.org/events/geomandu-2027-11th-aygec-and-1st-sacg-mountain-geotechnics-for-infrastructure-development",
-   "deadlines": [],
+   "url": "https://geomandu.ngeotechs.org/",
+   "deadlines": [
+    {
+     "label": "Early-bird registration start (closed)",
+     "date": "2026-07-15"
+    },
+    {
+     "label": "Full papers (closed)",
+     "date": "2026-08-15"
+    },
+    {
+     "label": "Early-bird registration end (closed)",
+     "date": "2026-10-15"
+    },
+    {
+     "label": "Regular registration opens",
+     "date": "2026-10-16"
+    }
+   ],
    "source": "scan",
    "found": "2026-10-25",
-   "notes": "Check end date and any open call for papers; event page not opened."
+   "notes": "No call for papers open and no abstract deadline given; SACG expansion is inferred, check full name."
   },
   {
    "id": "wigeotech-2027",
@@ -435,8 +344,8 @@
   },
   {
    "id": "65th-rankine-lecture-2027",
-   "name": "65th Rankine Lecture – Eco-Geotechnics for safety and human sustainability (Professor Charles Ng)",
-   "short": "65th Rankine Lecture",
+   "name": "65th Rankine Lecture – Eco-Geotechnics for safety and human sustainability: from the Earth to the Moon's exploration",
+   "short": "",
    "start": "2027-03-24",
    "end": "2027-03-24",
    "city": "London",
@@ -449,7 +358,7 @@
    "deadlines": [],
    "source": "scan",
    "found": "2026-11-22",
-   "notes": "In-person lecture at the Royal Geographical Society, South Kensington, starting 17:30; title is shortened in the BGA listing."
+   "notes": "Speaker Prof. Charles Ng; Ondaatje Lecture Theatre, Royal Geographical Society, 17:30–19:30; a lecture, so kind is the closest fit."
   },
   {
    "id": "copri-2027",
@@ -490,38 +399,38 @@
   {
    "id": "young-professionals-think-deep-programme-antwerp-2027",
    "name": "Young Professionals Think Deep Programme – Antwerp",
-   "short": "YP Think Deep Antwerp",
+   "short": "",
    "start": "2027-04-20",
    "end": "2027-04-20",
    "city": "Antwerp",
    "country": "BE",
    "online": false,
-   "organiser": "ITA (Young Professionals)",
+   "organiser": "ITA (programme linked to the World Tunnel Congress 2027)",
    "kind": "Course / webinar",
    "issmge": false,
-   "url": "https://about.ita-aites.org/future-events/2665/young-professionals-think-deep-programme-antwerp",
+   "url": "https://about.ita-aites.org/future-events/2665/young-professionals-think-deep-programme-antwerp?tmpl=component",
    "deadlines": [],
    "source": "scan",
    "found": "2026-10-25",
-   "notes": "Runs alongside WTC 2027; end date not read; ITA list's second page was not fetched."
+   "notes": "Link to WTC 2027 is inferred from name and date; ITA lists WTC itself from 2027-04-23."
   },
   {
    "id": "ifcee-2027",
-   "name": "IFCEE 2027 (DFI event)",
+   "name": "IFCEE 2027 (International Foundations Congress and Equipment Expo)",
    "short": "IFCEE 2027",
    "start": "2027-05-11",
    "end": "2027-05-14",
    "city": "",
    "country": "",
    "online": false,
-   "organiser": "Deep Foundations Institute (DFI)",
+   "organiser": "Deep Foundations Institute (DFI) and ASCE Geo-Institute (assumed, not read)",
    "kind": "Other conference",
    "issmge": false,
    "url": "https://www.ifcee.com/",
    "deadlines": [],
    "source": "scan",
    "found": "2026-10-25",
-   "notes": "Year inferred from the name; full title, place and deadlines unchecked."
+   "notes": "Year 2027 taken from the name; long name and organisers not given on the page read; check place and deadlines."
   },
   {
    "id": "sdc2027",
@@ -535,33 +444,33 @@
    "organiser": "",
    "kind": "Other conference",
    "issmge": false,
-   "url": "https://about.ita-aites.org/future-events/2549/sdc2027-5th-international-conference-on-shaft-design-construction",
+   "url": "https://about.ita-aites.org/future-events/2549/sdc2027-5th-international-conference-on-shaft-design-construction?tmpl=component",
    "deadlines": [],
    "source": "scan",
    "found": "2026-10-25",
-   "notes": "Tagged ITA endorsed event; check place, end date and deadlines."
+   "notes": "ITA endorsed event; place, end date and organiser still to be found."
   },
   {
    "id": "cpt-27-2027",
    "name": "CPT'27: International Symposium on Cone Penetration Testing",
    "short": "CPT'27",
    "start": "2027-05-12",
-   "end": "2027-05-12",
+   "end": "2027-05-14",
    "city": "Vancouver",
    "country": "CA",
    "online": false,
-   "organiser": "",
+   "organiser": "Under the auspices of ISSMGE TC102; listed by the Canadian Geotechnical Society; organising body not named",
    "kind": "ISSMGE-supported",
    "issmge": true,
    "url": "https://www.issmge.org/events/cpt27-international-symposium-on-cone-penetration-testing",
    "deadlines": [],
    "source": "scan",
    "found": "2026-10-25",
-   "notes": "Check end date, organiser and any open call for papers or abstracts."
+   "notes": "Venue Sheraton Wall Centre; website address is http, not https; CGS entry (https://www.cgs.ca/event-list.php?lang=en&id=6848) confirms dates; deadlines not read."
   },
   {
    "id": "rocdyn-6-2027",
-   "name": "RocDyn-6 – 6th International Conference on Rock Dynamics",
+   "name": "6th International Conference on Rock Dynamics",
    "short": "RocDyn-6",
    "start": "2027-05-15",
    "end": "2027-05-16",
@@ -575,50 +484,50 @@
    "deadlines": [],
    "source": "scan",
    "found": "2026-11-22",
-   "notes": "Event page not opened; check the deadlines."
+   "notes": "Check the deadlines on the event page."
   },
   {
    "id": "icpe2027",
-   "name": "The 4th International Conference on Press-in Engineering 2027",
+   "name": "4th International Conference on Press-in Engineering 2027",
    "short": "ICPE2027",
    "start": "2027-06-02",
-   "end": "2027-06-02",
+   "end": "2027-06-04",
    "city": "Papendrecht",
    "country": "NL",
    "online": false,
-   "organiser": "",
-   "kind": "ISSMGE-supported",
-   "issmge": true,
+   "organiser": "International Press-in Association (IPA)",
+   "kind": "Other conference",
+   "issmge": false,
    "url": "https://www.issmge.org/events/the-4th-international-conference-on-press-in-engineering-2027-icpe2027",
    "deadlines": [],
    "source": "scan",
    "found": "2026-10-25",
-   "notes": "Check end date, organiser and deadlines."
+   "notes": "Venue Boskalis Meeting & Event Center; ISSMGE files it under non-ISSMGE events; no own website found."
   },
   {
    "id": "xviii-danube-european-conference-on-geotechnical-e-2027",
    "name": "XVIII Danube-European Conference on Geotechnical Engineering",
-   "short": "DECGE 2027",
+   "short": "XVIII DECGE Budapest 2027",
    "start": "2027-06-09",
-   "end": "2027-06-09",
+   "end": "2027-06-12",
    "city": "Budapest",
    "country": "HU",
    "online": false,
    "organiser": "",
    "kind": "ISSMGE-supported",
    "issmge": true,
-   "url": "https://www.issmge.org/events/xviii-danube-european-conference-on-geotechnical-engineering",
+   "url": "https://www.18decge.hu",
    "deadlines": [],
    "source": "scan",
    "found": "2026-10-25",
-   "notes": "Listed by ISSMGE under Other ISSMGE Conferences, not as a regional conference; check end date and deadlines."
+   "notes": "Organiser not named; endorsed by ISSMGE VP for Europe. Swiss page also has an older 9–12 June 2026 entry, likely a typo, so check year on the website. ISSMGE page: https://www.issmge.org/events/xviii-danube-european-conference-on-geotechnical-engineering."
   },
   {
    "id": "dfhm9-2027",
    "name": "9th International Conference on Debris Flow Hazard Mitigation",
    "short": "DFHM9",
    "start": "2027-06-14",
-   "end": "2027-06-14",
+   "end": "2027-06-18",
    "city": "Daejeon",
    "country": "KR",
    "online": false,
@@ -629,7 +538,7 @@
    "deadlines": [],
    "source": "scan",
    "found": "2026-10-25",
-   "notes": "Check end date, organiser and deadlines."
+   "notes": "Dates from the Debris Flow Association page; ISSMGE gives only the start date. Organiser and conference website still to be found."
   },
   {
    "id": "geoanz-2027",
@@ -651,8 +560,8 @@
   },
   {
    "id": "ground-improvement-for-megaprojects-2027",
-   "name": "Ground Improvement for Megaprojects (DFI event)",
-   "short": "Ground Improvement for Megaprojects",
+   "name": "DFI Ground Improvement for Megaprojects",
+   "short": "",
    "start": "2027-07-14",
    "end": "2027-07-14",
    "city": "",
@@ -665,11 +574,11 @@
    "deadlines": [],
    "source": "scan",
    "found": "2026-11-22",
-   "notes": "Year 2027 inferred from listing order, so confirm it; place and format unchecked."
+   "notes": "DFI page gives only July 14 under 2027 events; year, event type and place to be confirmed."
   },
   {
    "id": "s3-2027",
-   "name": "S3 2027 (DFI event)",
+   "name": "DFI S3 2027",
    "short": "S3 2027",
    "start": "2027-08-10",
    "end": "2027-08-12",
@@ -683,14 +592,14 @@
    "deadlines": [],
    "source": "scan",
    "found": "2026-10-25",
-   "notes": "Year inferred from the name; full title, place and deadlines unchecked."
+   "notes": "Year 2027 taken from the name; meaning of S3, topic and place not given, so check it is a geotechnical event."
   },
   {
    "id": "eygec-2027",
    "name": "30th European Young Geotechnical Engineers Conference",
    "short": "EYGEC 2027",
    "start": "2027-09-01",
-   "end": "2027-09-01",
+   "end": "2027-09-03",
    "city": "Sofia",
    "country": "BG",
    "online": false,
@@ -701,7 +610,7 @@
    "deadlines": [],
    "source": "scan",
    "found": "2026-10-25",
-   "notes": "Check end date and deadlines."
+   "notes": "Organiser and venue not read; the news item mentions a second young-engineers conference not read."
   },
   {
    "id": "is-ankara-2027",
@@ -723,21 +632,21 @@
   },
   {
    "id": "energy-geotechnics-2027",
-   "name": "Energy Geotechnics (BGA conference)",
-   "short": "Energy Geotechnics",
+   "name": "BGA Energy Geotechnics",
+   "short": "",
    "start": "2027-09-14",
    "end": "2027-09-14",
    "city": "Leeds",
    "country": "GB",
    "online": false,
-   "organiser": "British Geotechnical Association (BGA), at the University of Leeds",
+   "organiser": "British Geotechnical Association (BGA)",
    "kind": "Other conference",
    "issmge": false,
    "url": "https://www.britishgeotech.org/event/energy-geotechnics/",
    "deadlines": [],
    "source": "scan",
    "found": "2026-10-25",
-   "notes": "Only the start date is listed; check the dates and the title."
+   "notes": "Venue University of Leeds; listed time 00:00–23:00 is a placeholder; end date and full name still to be found."
   },
   {
    "id": "numge-2027",
@@ -776,7 +685,7 @@
    ],
    "source": "scan",
    "found": "2026-10-25",
-   "notes": "Acronym comes from the page address; check end date, organiser and any open call for papers."
+   "notes": "Only list entry read; 2027-09-21 is the start date; end date, organiser, deadlines to be found."
   },
   {
    "id": "fachsektionstage-geotechnik-2027",
@@ -797,8 +706,62 @@
    "notes": "Venue Kongresshaus Baden-Baden; organiser not read."
   },
   {
+   "id": "tunneling-fundamentals-practice-and-innovations-sh-2027",
+   "name": "Tunneling Fundamentals, Practice and Innovations Short Course at Colorado School of Mines",
+   "short": "",
+   "start": "2027-10-11",
+   "end": "2027-10-11",
+   "city": "",
+   "country": "",
+   "online": false,
+   "organiser": "Colorado School of Mines",
+   "kind": "Course / webinar",
+   "issmge": false,
+   "url": "https://about.ita-aites.org/future-events/2691/tunneling-fundamentals-practice-and-innovations-short-course-at-colorado-school-of-mines?tmpl=component",
+   "deadlines": [],
+   "source": "scan",
+   "found": "2026-12-06",
+   "notes": "Only start date read; place not read (presumably Colorado, US, inferred from host)."
+  },
+  {
+   "id": "isrm-2027",
+   "name": "16th ISRM International Congress on Rock Mechanics",
+   "short": "ISRM 2027",
+   "start": "2027-10-16",
+   "end": "2027-10-23",
+   "city": "Seoul",
+   "country": "KR",
+   "online": false,
+   "organiser": "International Society for Rock Mechanics and Rock Engineering (ISRM)",
+   "kind": "Other conference",
+   "issmge": false,
+   "url": "https://isrm.net/conference/show/6369",
+   "deadlines": [],
+   "source": "scan",
+   "found": "2026-12-06",
+   "notes": "Acronym is a label, check the official one; abstract and paper deadlines likely open or near, check first."
+  },
+  {
+   "id": "10iceg-2027",
+   "name": "10th International Congress on Environmental Geotechnics",
+   "short": "10ICEG",
+   "start": "2027-11-01",
+   "end": "2027-11-01",
+   "city": "Kyoto",
+   "country": "JP",
+   "online": false,
+   "organiser": "",
+   "kind": "ISSMGE-supported",
+   "issmge": true,
+   "url": "https://www.issmge.org/events/10iceg",
+   "deadlines": [],
+   "source": "scan",
+   "found": "2026-10-25",
+   "notes": "Only list entry read; 2027-11-01 is the start date; end date, organiser, deadlines to be found."
+  },
+  {
    "id": "dfi52-2027",
-   "name": "DFI52 (DFI Annual Conference on Deep Foundations)",
+   "name": "DFI 52nd Annual Conference on Deep Foundations",
    "short": "DFI52",
    "start": "2027-11-01",
    "end": "2027-11-04",
@@ -812,25 +775,7 @@
    "deadlines": [],
    "source": "scan",
    "found": "2026-10-25",
-   "notes": "Year inferred from listing order; long name is the researcher's wording, so check it; overlaps in dates with 10ICEG."
-  },
-  {
-   "id": "10iceg-2027",
-   "name": "The 10th International Congress on Environmental Geotechnics",
-   "short": "10ICEG",
-   "start": "2027-11-01",
-   "end": "2027-11-04",
-   "city": "Kyoto",
-   "country": "JP",
-   "online": false,
-   "organiser": "ISSMGE TC215 (Environmental Geotechnics)",
-   "kind": "ISSMGE-supported",
-   "issmge": true,
-   "url": "https://www.issmge.org/events/10iceg",
-   "deadlines": [],
-   "source": "scan",
-   "found": "2026-10-25",
-   "notes": "Open call for abstracts (news 2026-11-11), deadline unconfirmed; TC306 also issued a call (2026-11-02) for a joint session on education in geo-environmental engineering, deadline unconfirmed."
+   "notes": "Year 2027 is inferred from list position; check name, year and place."
   },
   {
    "id": "acuus-2027",
@@ -841,14 +786,14 @@
    "city": "",
    "country": "",
    "online": false,
-   "organiser": "",
+   "organiser": "Associated Research Centers for the Urban Underground Space (ACUUS)",
    "kind": "Other conference",
    "issmge": false,
-   "url": "https://about.ita-aites.org/future-events/2682/acuus-2027-20th-world-conference-of-the-associated-research-centers-for-the-urban-underground-space",
+   "url": "https://about.ita-aites.org/future-events/2682/acuus-2027-20th-world-conference-of-the-associated-research-centers-for-the-urban-underground-space?tmpl=component",
    "deadlines": [],
    "source": "scan",
    "found": "2026-11-22",
-   "notes": "Check place, end date and deadlines."
+   "notes": "Only start date read; place, end date and deadlines still to be found."
   },
   {
    "id": "18arc-2027",
@@ -870,7 +815,7 @@
   },
   {
    "id": "vsoe-2027",
-   "name": "The Fourth Vietnam Symposium on Advances in Offshore Engineering",
+   "name": "Fourth Vietnam Symposium on Advances in Offshore Engineering",
    "short": "VSOE 2027",
    "start": "2027-11-25",
    "end": "2027-11-25",
@@ -884,12 +829,12 @@
    "deadlines": [],
    "source": "scan",
    "found": "2026-10-25",
-   "notes": "Check end date, organiser and deadlines."
+   "notes": "Only list entry read; 2027-11-25 is the start date; end date, organiser, deadlines to be found."
   },
   {
    "id": "xiii-chilean-geotechnical-conference-2027",
    "name": "XIII Chilean Geotechnical Conference",
-   "short": "XIII Chilean Geotechnical Conference",
+   "short": "",
    "start": "2027-12-01",
    "end": "2027-12-01",
    "city": "Punta Arenas",
@@ -902,7 +847,7 @@
    "deadlines": [],
    "source": "scan",
    "found": "2026-10-25",
-   "notes": "Check end date, organiser and deadlines."
+   "notes": "Only list entry read; 2027-12-01 is the start date; organiser (presumably the Chilean geotechnical society), end date, deadlines to be found."
   },
   {
    "id": "is-torino-2028",
@@ -956,7 +901,7 @@
    "deadlines": [],
    "source": "scan",
    "found": "2026-10-25",
-   "notes": "Check end date, organiser and deadlines."
+   "notes": "Only list entry read; 2028-06-20 is the start date; end date, organiser, deadlines to be found."
   },
   {
    "id": "ecsmge-2028",
@@ -967,17 +912,17 @@
    "city": "Istanbul",
    "country": "TR",
    "online": false,
-   "organiser": "",
+   "organiser": "ISSMGE (European regional conference); local organiser not read",
    "kind": "ISSMGE conference",
    "issmge": true,
    "url": "https://www.ecsmge-2028.com/",
    "deadlines": [],
    "source": "scan",
    "found": "2026-10-25",
-   "notes": "ISSMGE regional conference; organiser not stated; website not opened, so check end date and deadlines."
+   "notes": "2028-08-20 is the start date; end date and deadlines to be found, calls may be open soon. ISSMGE page: https://www.issmge.org/events/19th-european-conference-on-soil-mechanics-and-geotechnical-engineering-istanbul-trkiye."
   }
  ],
  "notes": [
-  "Claude found 36 events (5 new to the calendar); the calendar now holds 53 events found by refreshes."
+  "Claude found 30 events (3 new to the calendar); the calendar now holds 49 events found by refreshes."
  ]
 }

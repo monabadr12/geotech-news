@@ -11,17 +11,18 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:nepal-tunnelling-conference-2026@geotech-news-desk
-DTSTAMP:20261122T092840Z
+DTSTAMP:20261206T100211Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 SUMMARY:Nepal Tunnelling Conference 2026
-DESCRIPTION:Nepal Tunnelling Conference 2026\nKind: Other conference\nTagge
- d ITA recognised event\; check place\, end date and deadlines.\nEvent webs
- ite: https://about.ita-aites.org/future-events/2666/nepal-tunnelling-confe
- rence-2026\nFound by the weekly calendar refresh\; check the dates on the 
- event's website
+DESCRIPTION:Nepal Tunnelling Conference 2026\nKind: Other conference\nITA r
+ ecognised event\; country inferred from name\, city not read\; end date an
+ d organiser still to be found.\nEvent website: https://about.ita-aites.org
+ /future-events/2666/nepal-tunnelling-conference-2026?tmpl=component\nFound
+  by the weekly calendar refresh\; check the dates on the event's website
+LOCATION:Nepal
 URL:https://about.ita-aites.org/future-events/2666/nepal-tunnelling-confere
- nce-2026
+ nce-2026?tmpl=component
 CATEGORIES:Other conference
 TRANSP:TRANSPARENT
 END:VEVENT

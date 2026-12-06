@@ -1,0 +1,35 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Geotechnical News Desk//Events calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Tunneling Fundamentals\, Practice and Innovations Short Course
+  at Colorado School of Mines
+NAME:Tunneling Fundamentals\, Practice and Innovations Short Course at Colo
+ rado School of Mines
+X-WR-CALDESC:Geotechnical conferences and call-for-papers deadlines\, from 
+ the ISSMGE Magazine news desk
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:tunneling-fundamentals-practice-and-innovations-sh-2027@geotech-news-de
+ sk
+DTSTAMP:20261206T100211Z
+DTSTART;VALUE=DATE:20271011
+DTEND;VALUE=DATE:20271012
+SUMMARY:Tunneling Fundamentals\, Practice and Innovations Short Course at C
+ olorado School of Mines
+DESCRIPTION:Tunneling Fundamentals\, Practice and Innovations Short Course 
+ at Colorado School of Mines\nOrganiser: Colorado School of Mines\nKind: Co
+ urse / webinar\nOnly start date read\; place not read (presumably Colorado
+ \, US\, inferred from host).\nEvent website: https://about.ita-aites.org/f
+ uture-events/2691/tunneling-fundamentals-practice-and-innovations-short-co
+ urse-at-colorado-school-of-mines?tmpl=component\nFound by the weekly calen
+ dar refresh\; check the dates on the event's website
+URL:https://about.ita-aites.org/future-events/2691/tunneling-fundamentals-p
+ ractice-and-innovations-short-course-at-colorado-school-of-mines?tmpl=comp
+ onent
+CATEGORIES:Course / webinar
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

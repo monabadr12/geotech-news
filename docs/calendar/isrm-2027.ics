@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Geotechnical News Desk//Events calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:ISRM 2027
+NAME:ISRM 2027
+X-WR-CALDESC:Geotechnical conferences and call-for-papers deadlines\, from 
+ the ISSMGE Magazine news desk
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:isrm-2027@geotech-news-desk
+DTSTAMP:20261206T100211Z
+DTSTART;VALUE=DATE:20271016
+DTEND;VALUE=DATE:20271024
+SUMMARY:16th ISRM International Congress on Rock Mechanics (ISRM 2027)
+DESCRIPTION:16th ISRM International Congress on Rock Mechanics\nOrganiser: 
+ International Society for Rock Mechanics and Rock Engineering (ISRM)\nKind
+ : Other conference\nAcronym is a label\, check the official one\; abstract
+  and paper deadlines likely open or near\, check first.\nEvent website: ht
+ tps://isrm.net/conference/show/6369\nFound by the weekly calendar refresh\
+ ; check the dates on the event's website
+LOCATION:Seoul\, South Korea
+URL:https://isrm.net/conference/show/6369
+CATEGORIES:Other conference
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

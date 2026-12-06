@@ -11,16 +11,19 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:ecsmge-2028@geotech-news-desk
-DTSTAMP:20261122T092840Z
+DTSTAMP:20261206T100211Z
 DTSTART;VALUE=DATE:20280820
 DTEND;VALUE=DATE:20280821
 SUMMARY:19th European Conference on Soil Mechanics and Geotechnical Enginee
  ring (ECSMGE 2028)
 DESCRIPTION:19th European Conference on Soil Mechanics and Geotechnical Eng
- ineering\nKind: ISSMGE conference\nISSMGE regional conference\; organiser 
- not stated\; website not opened\, so check end date and deadlines.\nEvent 
- website: https://www.ecsmge-2028.com/\nFound by the weekly calendar refres
- h\; check the dates on the event's website
+ ineering\nOrganiser: ISSMGE (European regional conference)\; local organis
+ er not read\nKind: ISSMGE conference\n2028-08-20 is the start date\; end d
+ ate and deadlines to be found\, calls may be open soon. ISSMGE page: https
+ ://www.issmge.org/events/19th-european-conference-on-soil-mechanics-and-ge
+ otechnical-engineering-istanbul-trkiye.\nEvent website: https://www.ecsmge
+ -2028.com/\nFound by the weekly calendar refresh\; check the dates on the 
+ event's website
 LOCATION:Istanbul\, Türkiye
 URL:https://www.ecsmge-2028.com/
 CATEGORIES:ISSMGE conference

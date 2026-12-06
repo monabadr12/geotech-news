@@ -11,15 +11,18 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:cpt-27-2027@geotech-news-desk
-DTSTAMP:20261122T092840Z
+DTSTAMP:20261206T100211Z
 DTSTART;VALUE=DATE:20270512
-DTEND;VALUE=DATE:20270513
+DTEND;VALUE=DATE:20270515
 SUMMARY:CPT'27: International Symposium on Cone Penetration Testing
-DESCRIPTION:CPT'27: International Symposium on Cone Penetration Testing\nKi
- nd: ISSMGE-supported\nCheck end date\, organiser and any open call for pap
- ers or abstracts.\nEvent website: https://www.issmge.org/events/cpt27-inte
- rnational-symposium-on-cone-penetration-testing\nFound by the weekly calen
- dar refresh\; check the dates on the event's website
+DESCRIPTION:CPT'27: International Symposium on Cone Penetration Testing\nOr
+ ganiser: Under the auspices of ISSMGE TC102\; listed by the Canadian Geote
+ chnical Society\; organising body not named\nKind: ISSMGE-supported\nVenue
+  Sheraton Wall Centre\; website address is http\, not https\; CGS entry (h
+ ttps://www.cgs.ca/event-list.php?lang=en&id=6848) confirms dates\; deadlin
+ es not read.\nEvent website: https://www.issmge.org/events/cpt27-internati
+ onal-symposium-on-cone-penetration-testing\nFound by the weekly calendar r
+ efresh\; check the dates on the event's website
 LOCATION:Vancouver\, Canada
 URL:https://www.issmge.org/events/cpt27-international-symposium-on-cone-pen
  etration-testing

@@ -11,14 +11,16 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:ifcee-2027@geotech-news-desk
-DTSTAMP:20261122T092840Z
+DTSTAMP:20261206T100211Z
 DTSTART;VALUE=DATE:20270511
 DTEND;VALUE=DATE:20270515
-SUMMARY:IFCEE 2027 (DFI event)
-DESCRIPTION:IFCEE 2027 (DFI event)\nOrganiser: Deep Foundations Institute (
- DFI)\nKind: Other conference\nYear inferred from the name\; full title\, p
- lace and deadlines unchecked.\nEvent website: https://www.ifcee.com/\nFoun
- d by the weekly calendar refresh\; check the dates on the event's website
+SUMMARY:IFCEE 2027 (International Foundations Congress and Equipment Expo)
+DESCRIPTION:IFCEE 2027 (International Foundations Congress and Equipment Ex
+ po)\nOrganiser: Deep Foundations Institute (DFI) and ASCE Geo-Institute (a
+ ssumed\, not read)\nKind: Other conference\nYear 2027 taken from the name\
+ ; long name and organisers not given on the page read\; check place and de
+ adlines.\nEvent website: https://www.ifcee.com/\nFound by the weekly calen
+ dar refresh\; check the dates on the event's website
 URL:https://www.ifcee.com/
 CATEGORIES:Other conference
 TRANSP:TRANSPARENT

@@ -33,7 +33,7 @@
   ]
  },
  "bnamericas.com": {
-  "checked": "2026-11-06",
+  "checked": "2026-12-06",
   "many": false,
   "systems": [
    "Google Ads"
@@ -84,11 +84,12 @@
   ]
  },
  "eluniversal.com.mx": {
-  "checked": "2026-11-06",
+  "checked": "2026-12-06",
   "many": true,
   "systems": [
    "Amazon",
    "Google Ads",
+   "MGID",
    "Taboola"
   ]
  },
@@ -116,7 +117,7 @@
   "systems": []
  },
  "geplus.co.uk": {
-  "checked": "2026-11-06",
+  "checked": "2026-12-06",
   "many": false,
   "systems": [
    "Google Ads"
@@ -128,7 +129,7 @@
   "systems": []
  },
  "haitiantimes.com": {
-  "checked": "2026-11-06",
+  "checked": "2026-12-06",
   "many": true,
   "systems": [
    "AdSense auto ads",
@@ -160,12 +161,12 @@
   ]
  },
  "japannews.yomiuri.co.jp": {
-  "checked": "2026-11-06",
+  "checked": "2026-12-06",
   "many": false,
   "systems": []
  },
  "kashmirlife.net": {
-  "checked": "2026-11-06",
+  "checked": "2026-12-06",
   "many": true,
   "systems": [
    "AdSense auto ads",
@@ -184,7 +185,7 @@
   ]
  },
  "life.ru": {
-  "checked": "2026-11-06",
+  "checked": "2026-12-06",
   "many": true,
   "systems": [
    "Criteo",
@@ -234,7 +235,7 @@
   "systems": []
  },
  "phys.org": {
-  "checked": "2026-11-06",
+  "checked": "2026-12-06",
   "many": false,
   "systems": []
  },
@@ -244,7 +245,7 @@
   "systems": []
  },
  "rainews.it": {
-  "checked": "2026-11-06",
+  "checked": "2026-12-06",
   "many": false,
   "systems": [
    "Google Ads"
@@ -265,7 +266,7 @@
   ]
  },
  "tunnellingjournal.com": {
-  "checked": "2026-11-06",
+  "checked": "2026-12-06",
   "many": false,
   "systems": [
    "AdSense auto ads",
@@ -273,7 +274,7 @@
   ]
  },
  "tunnelsandtunnelling.com": {
-  "checked": "2026-11-06",
+  "checked": "2026-12-06",
   "many": false,
   "systems": [
    "Google Ads"

@@ -11,15 +11,16 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:ecpmg-2028@geotech-news-desk
-DTSTAMP:20261122T092840Z
+DTSTAMP:20261206T100211Z
 DTSTART;VALUE=DATE:20280620
 DTEND;VALUE=DATE:20280621
 SUMMARY:6th European Conference on Physical Modelling in Geotechnics (ECPMG
   2028)
 DESCRIPTION:6th European Conference on Physical Modelling in Geotechnics\nK
- ind: ISSMGE-supported\nCheck end date\, organiser and deadlines.\nEvent we
- bsite: https://www.issmge.org/events/ecpmg-2028\nFound by the weekly calen
- dar refresh\; check the dates on the event's website
+ ind: ISSMGE-supported\nOnly list entry read\; 2028-06-20 is the start date
+ \; end date\, organiser\, deadlines to be found.\nEvent website: https://w
+ ww.issmge.org/events/ecpmg-2028\nFound by the weekly calendar refresh\; ch
+ eck the dates on the event's website
 LOCATION:Southampton\, United Kingdom
 URL:https://www.issmge.org/events/ecpmg-2028
 CATEGORIES:ISSMGE-supported
