@@ -1,4 +1,12 @@
 {
+ "3news.com": {
+  "checked": "2026-12-07",
+  "many": false,
+  "systems": [
+   "AdSense auto ads",
+   "Google Ads"
+  ]
+ },
  "amp.alerta.com.co": {
   "checked": "2026-11-27",
   "many": false,
@@ -44,6 +52,13 @@
   "many": false,
   "systems": []
  },
+ "cafef.vn": {
+  "checked": "2026-12-07",
+  "many": false,
+  "systems": [
+   "Google Ads"
+  ]
+ },
  "constructionbriefing.com": {
   "checked": "2026-11-27",
   "many": false,
@@ -60,6 +75,20 @@
    "PubMatic",
    "Rubicon",
    "Xandr"
+  ]
+ },
+ "ecomagazine.com": {
+  "checked": "2026-12-07",
+  "many": false,
+  "systems": [
+   "Google Ads"
+  ]
+ },
+ "ecuavisa.com": {
+  "checked": "2026-12-07",
+  "many": false,
+  "systems": [
+   "Google Ads"
   ]
  },
  "elcomercio.pe": {
@@ -100,6 +129,13 @@
    "Google Ads"
   ]
  },
+ "eurekalert.org": {
+  "checked": "2026-12-07",
+  "many": false,
+  "systems": [
+   "Google Ads"
+  ]
+ },
  "gds.it": {
   "checked": "2026-11-27",
   "many": true,
@@ -121,6 +157,14 @@
   "many": false,
   "systems": [
    "Google Ads"
+  ]
+ },
+ "gismeteo.by": {
+  "checked": "2026-12-07",
+  "many": false,
+  "systems": [
+   "Google Ads",
+   "Yandex"
   ]
  },
  "globaltimes.cn": {
@@ -223,6 +267,13 @@
    "PubMatic"
   ]
  },
+ "nmas.com.mx": {
+  "checked": "2026-12-07",
+  "many": false,
+  "systems": [
+   "Google Ads"
+  ]
+ },
  "offshore-energy.biz": {
   "checked": "2026-11-27",
   "many": false,
@@ -290,6 +341,13 @@
   "many": false,
   "systems": [
    "AdSense auto ads",
+   "Google Ads"
+  ]
+ },
+ "vietnam.vn": {
+  "checked": "2026-12-07",
+  "many": false,
+  "systems": [
    "Google Ads"
   ]
  },
