@@ -136,7 +136,7 @@ DEFAULTS = {"name": "Geo-News Biweekly", "highlights": 5, "around": 8, "research
                            "potential interest to the geotechnical community. Content is derived from external sources, "
                            "which are responsible for their own publications. The inclusion of a news item, organisation, "
                            "product, service, or opinion should not be interpreted as an endorsement by ISSMGE.")}
-INTRO = ("Dear members, every week our profession is at work around the world, in foundations and tunnels, slopes and dams, "
+INTRO = ("Dear members, every day our profession is at work around the world, in foundations and tunnels, slopes and dams, "
          "coastlines and cities. Here is a selection of that work, gathered from news sources in many languages and brought "
          "to you by the ISSMGE Magazine Presidential Committee.")
 ICONS = site_builder.ASSETS / "icons"   # Lucide line icons (npm lucide-static 1.82.0, ISC licence in assets/icons/LICENSE)
