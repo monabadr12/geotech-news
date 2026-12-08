@@ -1,0 +1,135 @@
+{
+  "week": "2026-W49",
+  "status": "draft",
+  "intro": "Dear members, every day our profession is at work around the world, in foundations and tunnels, slopes and dams, coastlines and cities. Here is a selection of that work, gathered from news sources in many languages and brought to you by the ISSMGE Magazine Presidential Committee.",
+  "highlights": [
+    {
+      "story": "64189d526e48ff88",
+      "title": "",
+      "text": "How can soil, vegetation and ecosystem interactions be built into slope and foundation design to improve long-term safety and sustainability?",
+      "number": "",
+      "number_label": "",
+      "satellite": false,
+      "update": ""
+    },
+    {
+      "story": "c9211c34d70a580b",
+      "title": "",
+      "text": "What slope and hydrological conditions led to such mass failures, and what hazard mapping and early warning could reduce future losses?",
+      "number": "nearly 4,000",
+      "number_label": "missing in landslides now confirmed dead",
+      "satellite": false,
+      "update": "2026-W47"
+    },
+    {
+      "story": "674897dd936fd67e",
+      "title": "",
+      "text": "How do long piles and top-down basement construction work together on soft Ho Chi Minh City clays, and what did this save in time and risk?",
+      "number": "123,680 t",
+      "number_label": "tonnes borne by piles on soft ground",
+      "satellite": false,
+      "update": ""
+    },
+    {
+      "story": "1d96f87776ac61e8",
+      "title": "",
+      "text": "Which seabed investigation methods best characterise soft Baltic sediments for offshore wind foundation design?",
+      "number": "",
+      "number_label": "",
+      "satellite": false,
+      "update": ""
+    },
+    {
+      "story": "c89e8950a9b57392",
+      "title": "",
+      "text": "If the soil skeleton fails before pore pressure rises, how should liquefaction triggering criteria used in practice be revised?",
+      "number": "",
+      "number_label": "",
+      "satellite": false,
+      "update": ""
+    }
+  ],
+  "around_the_world": [
+    {
+      "story": "10a7c74cbad60765",
+      "title": "",
+      "text": "",
+      "number": "",
+      "number_label": "",
+      "satellite": false,
+      "update": ""
+    },
+    {
+      "story": "6216e69a1c87e5e3",
+      "title": "",
+      "text": "",
+      "number": "",
+      "number_label": "",
+      "satellite": false,
+      "update": ""
+    },
+    {
+      "story": "0c03afda15908d22",
+      "title": "",
+      "text": "",
+      "number": "",
+      "number_label": "",
+      "satellite": true,
+      "update": ""
+    },
+    {
+      "story": "94bf18f3e95215d7",
+      "title": "",
+      "text": "",
+      "number": "",
+      "number_label": "",
+      "satellite": false,
+      "update": ""
+    },
+    {
+      "story": "ecf85189edf0c37d",
+      "title": "",
+      "text": "",
+      "number": "",
+      "number_label": "",
+      "satellite": true,
+      "update": ""
+    },
+    {
+      "story": "8e69ff21b851c5c7",
+      "title": "",
+      "text": "",
+      "number": "",
+      "number_label": "",
+      "satellite": false,
+      "update": ""
+    },
+    {
+      "story": "15e7d0d3167fd730",
+      "title": "",
+      "text": "",
+      "number": "3",
+      "number_label": "dead in flood in San Vicente",
+      "satellite": true,
+      "update": "2026-W48"
+    },
+    {
+      "story": "da788130e4845fe7",
+      "title": "",
+      "text": "",
+      "number": "3,000",
+      "number_label": "sinkhole reports in metropolitan area",
+      "satellite": false,
+      "update": ""
+    }
+  ],
+  "research": [
+    "2409fb94232dcdaa",
+    "355dad8c853c3ce4",
+    "d4a309cf51979d3d"
+  ],
+  "case_history": {
+    "case": "A9",
+    "text": "On 11 December 1993, Block 1 of the Highland Towers, a 12-storey apartment building in Ulu Klang, Selangor, Malaysia, collapsed after about ten days of continuous rain, and 48 people lost their lives. The building stood below a steep hillside, with a high retaining wall behind its car park. A rotational retrogressive landslide began at the wall and pushed the ground against the block. Rain and surface water played a major part: the drains on the hillside above and the culvert of a nearby stream could not cope with the volume of water. Residents had noticed cracks in the days before the collapse. Lesson learned: a slope above buildings acts as one system of ground, wall and water, so it is best assessed as a whole, with its drainage checked and kept working, and early signs such as new cracks treated as a reason to investigate and warn without delay."
+  }
+}

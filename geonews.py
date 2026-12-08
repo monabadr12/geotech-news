@@ -1810,14 +1810,15 @@ def tips():
 
 def case_parts(text):
     """(the case, its lesson): a case history's text split at "Lesson for practice:" or "Points for discussion:"."""
-    m = re.search(r"\s*(?:Lesson for practice|Points for discussion):\s*", text, re.I)
+    m = re.search(r"\s*(?:Lesson for practice|Lesson learned|Points for discussion):\s*", text, re.I)
     return (text[:m.start()].strip(), text[m.end():].strip()) if m else (text.strip(), "")
 
 
 def case_label(text):
-    """The label that the case history's text itself uses for its closing part: "Points for discussion:" where the
-    editor wrote a case that does not draw a lesson (a disputed case), else "Lesson for practice:"."""
-    return "Points for discussion:" if re.search(r"Points for discussion:", text or "", re.I) else LESSON
+    """The label that the case history's text itself uses for its closing part ("Lesson learned:", "Points for
+    discussion:"), else LESSON."""
+    m = re.search(r"(Lesson learned|Points for discussion):", text or "", re.I)
+    return (m.group(1)[0].upper() + m.group(1)[1:].lower() + ":") if m else LESSON
 
 
 def case_sources(c):
