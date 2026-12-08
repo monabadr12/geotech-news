@@ -1272,49 +1272,117 @@ def boxes():
     return _BOXES
 
 
-def locator(it, color, cls="loc", w_max=1000, aspect=4 / 3, cfg=None):
-    """A small map of the story's country (and its neighbours) with the place marked, in the colours of geonews:
-    map_colours (MAP_COLOURS)."""
+LOC_MIN_W = 760   # the narrowest view of a story's country map, in map units (about 50 degrees across): wide enough
+                  # that the neighbouring countries and the coast show, so a small country can be found on the map
+
+
+def locator(it, color, cls="loc", w_max=1000, aspect=4 / 3, cfg=None, label=True):
+    """A small map of the story's country with the place marked, in the colours of geonews: map_colours (MAP_COLOURS).
+    The view is wide enough to show where the country lies (LOC_MIN_W); the country itself is filled in the story's
+    colour with a dark outline, a small country also has a ring round it, and the place has a pin. label: the country's
+    name on the map (leave it out on a thumbnail, where it would be too small to read). A story about the whole world
+    (no country, or the place 0, 0 that stands for "global") shows the whole world, all of it tinted, and no pin."""
     g = geomap()
     look = map_look(cfg)
     sea, land = look["sea"], look["loc_land"]
     s = it["s"]
     code = g.canonical(s.get("country"))
-    if it.get("lat") is not None and it.get("lon") is not None:
-        px, py = g.project(it["lon"], it["lat"])
+    lat, lon = it.get("lat"), it.get("lon")
+    has_xy = lat is not None and lon is not None and not (float(lat) == 0 and float(lon) == 0)
+    if has_xy:
+        px, py = g.project(lon, lat)
     else:
-        pt = g.label_point(code)
-        if not pt:  # a global story: the whole world
-            return (f"<svg class='{cls}' viewBox='-2600 -1250 5250 2050' preserveAspectRatio='xMidYMid slice' aria-hidden='true'>"
-                    f"<rect x='-2600' y='-1250' width='5250' height='2050' fill='{sea}'/>"
-                    f"<path d='{g.world()['land']}' fill='{land}'/>"
-                    + "".join(f"<path d='{v['d']}' fill='{land}'/>" for v in g.world()["countries"].values() if v.get("d"))
+        pt = g.label_point(code) if code else None
+        if not pt:  # a global story: the whole world, tinted, in a box of the thumbnail's shape (never cropped to the sea)
+            w = 5250
+            h = w / aspect
+            vy = -225 - h / 2
+            vx = -2600
+            fs = 420
+            return (f"<svg class='{cls}' viewBox='{vx} {vy:.0f} {w} {h:.0f}' preserveAspectRatio='xMidYMid slice' aria-hidden='true'>"
+                    f"<rect x='{vx}' y='{vy:.0f}' width='{w}' height='{h:.0f}' fill='{sea}'/>"
+                    f"<g stroke='{look['loc_border']}' stroke-width='6'>"
+                    + "".join(f"<path d='{v['d']}' fill='{color}' fill-opacity='.7'/>" for v in g.world()["countries"].values() if v.get("d"))
+                    + "</g>"
+                    + (f"<text x='{vx + w / 2:.0f}' y='{-225 + fs * .35:.0f}' text-anchor='middle' font-size='{fs}' font-weight='bold' "
+                       f"font-family='Arial, sans-serif' letter-spacing='30' fill='#2a2024' stroke='#fff' stroke-width='60' "
+                       f"stroke-linejoin='round' paint-order='stroke'>WORLDWIDE</text>" if label else "")
                     + "</svg>")
         px, py = pt
-    b = boxes().get(code)
+    b = boxes().get(code) if code else None
     if b:
         x0, y0, x1, y1 = b
         cx, cy = (x0 + x1) / 2, (y0 + y1) / 2
-        w = max((x1 - x0) * 1.5, (y1 - y0) * 1.5 * aspect, 220)
-        if w > w_max:
+        w = max((x1 - x0) * 2.0, (y1 - y0) * 2.0 * aspect, LOC_MIN_W)
+        if w > w_max:   # a very large country, or one that crosses the date line: a view round the place
             w, cx, cy = w_max, px, py
     else:
-        w, cx, cy = 400, px, py
+        w, cx, cy = max(LOC_MIN_W, 900), px, py
     h = w / aspect
     vx, vy = cx - w / 2, cy - h / 2
-    paths = []
+    paths, target = [], ""
     for k, v in g.world()["countries"].items():
         bb = boxes().get(k)
         if not bb or bb[2] < vx or bb[0] > vx + w or bb[3] < vy or bb[1] > vy + h:
             continue
-        paths.append(f"<path d='{v['d']}' fill='{color if k == code else land}'"
-                     + (f" fill-opacity='{look['loc_tint']}'" if k == code else "") + "/>")
-    r = w / 28
+        if k == code:
+            target = f"<path d='{v['d']}' fill='{color}' fill-opacity='.95' stroke='#2a2024' stroke-width='{w / 260:.1f}' stroke-linejoin='round'/>"
+        else:
+            paths.append(f"<path d='{v['d']}' fill='{land}'/>")
+    r = w / 24
+    ring = ""
+    if b and max(b[2] - b[0], b[3] - b[1]) < w * .2:   # a small country: a ring round it, so that it is found at once
+        rr = max(b[2] - b[0], b[3] - b[1]) * .75 + r
+        ring = (f"<circle cx='{(b[0] + b[2]) / 2:.0f}' cy='{(b[1] + b[3]) / 2:.0f}' r='{rr:.0f}' fill='none' stroke='{color}' "
+                f"stroke-width='{w / 150:.1f}' stroke-dasharray='{w / 60:.0f} {w / 90:.0f}'/>")
+    name = g.country_name(code) if code else ""
+    near = ""
+    if label:   # the names of the larger neighbours, small and grey, so that the country is found between them
+        fs2 = w / 26
+        cand = []
+        for k in g.world()["countries"]:
+            bb = boxes().get(k)
+            lp = g.label_point(k)
+            if k == code or not bb or not lp or max(bb[2] - bb[0], bb[3] - bb[1]) < w * .1 or (bb[2] - bb[0]) > w * 3:
+                continue
+            cand.append(((bb[2] - bb[0]) * (bb[3] - bb[1]), k, lp))
+        taken = [(px, py, r * 3, r * 3)]   # boxes already used: x, y, half width, half height (the pin, then the names)
+        if name:
+            taken.append((px, py + r * 3.4, len(name) * w / 17 * .4, w / 17))
+        out = []
+        for _, k, lp in sorted(cand, reverse=True):
+            nm = g.country_name(k)
+            half = len(nm) * fs2 * .4
+            # inside the middle of the view only: a card shows the map cropped at the sides
+            if not (vx + w * .16 + half < lp[0] < vx + w * .84 - half and vy + fs2 < lp[1] < vy + h - fs2):
+                continue
+            if any(abs(lp[0] - x) < half + hw and abs(lp[1] - y) < fs2 + hh for x, y, hw, hh in taken):
+                continue
+            taken.append((lp[0], lp[1], half, fs2 * .6))
+            out.append(f"<text x='{lp[0]:.0f}' y='{lp[1]:.0f}' text-anchor='middle'>{esc(nm.upper())}</text>")
+            if len(out) == 6:
+                break
+        if out:
+            near = (f"<g font-size='{fs2:.0f}' font-weight='bold' font-family='Arial, sans-serif' letter-spacing='{fs2 / 8:.0f}' "
+                    f"fill='#7b7478' stroke='{land}' stroke-width='{fs2 / 3:.0f}' stroke-linejoin='round' paint-order='stroke' "
+                    f"aria-hidden='true'>{''.join(out)}</g>")
+    text = ""
+    if label and name:
+        fs = w / 17
+        tx = min(max(px, vx + len(name) * fs * .36 + fs * .4), vx + w - len(name) * fs * .36 - fs * .4)
+        ty = py + r * 3.2 + fs * .35
+        if ty + fs > vy + h:   # no room below the pin: above it
+            ty = py - r * 2.4 - fs * .2
+        text = (f"<text x='{tx:.0f}' y='{ty:.0f}' text-anchor='middle' font-size='{fs:.0f}' font-weight='bold' "
+                f"font-family='Arial, sans-serif' fill='#2a2024' stroke='#fff' stroke-width='{fs / 3.2:.0f}' "
+                f"stroke-linejoin='round' paint-order='stroke'>{esc(name)}</text>")
     return (f"<svg class='{cls}' viewBox='{vx:.0f} {vy:.0f} {w:.0f} {h:.0f}' preserveAspectRatio='xMidYMid slice' aria-hidden='true'>"
             f"<rect x='{vx:.0f}' y='{vy:.0f}' width='{w:.0f}' height='{h:.0f}' fill='{sea}'/>"
             f"<g stroke='{look['loc_border']}' stroke-width='{w / look['loc_bw']:.1f}'>{''.join(paths)}</g>"
-            f"<circle cx='{px:.0f}' cy='{py:.0f}' r='{r * 1.9:.0f}' fill='{color}' fill-opacity='.25'/>"
-            f"<circle cx='{px:.0f}' cy='{py:.0f}' r='{r:.0f}' fill='{color}' stroke='#fff' stroke-width='{r / 3:.0f}'/></svg>")
+            f"{target}{near}{ring}"
+            f"<circle cx='{px:.0f}' cy='{py:.0f}' r='{r * 1.8:.0f}' fill='{color}' fill-opacity='.28'/>"
+            f"<circle cx='{px:.0f}' cy='{py:.0f}' r='{r:.0f}' fill='{color}' stroke='#fff' stroke-width='{r / 2.6:.0f}'/>"
+            f"{text}</svg>")
 
 
 _SAT_TRIED = set()   # satellite pictures that could not be downloaded in this run (tried again in the next run)
@@ -1741,9 +1809,16 @@ def tips():
 
 
 def case_parts(text):
-    """(the case, its lesson): a case history's text split at "Lesson for practice:"."""
-    m = re.search(r"\s*Lesson for practice:\s*", text, re.I)
+    """(the case, its lesson): a case history's text split at "Lesson for practice:" or "Points for discussion:"."""
+    m = re.search(r"\s*(?:Lesson for practice|Lesson learned|Points for discussion):\s*", text, re.I)
     return (text[:m.start()].strip(), text[m.end():].strip()) if m else (text.strip(), "")
+
+
+def case_label(text):
+    """The label that the case history's text itself uses for its closing part ("Lesson learned:", "Points for
+    discussion:"), else LESSON."""
+    m = re.search(r"(Lesson learned|Points for discussion):", text or "", re.I)
+    return (m.group(1)[0].upper() + m.group(1)[1:].lower() + ":") if m else LESSON
 
 
 def case_sources(c):
@@ -1786,7 +1861,7 @@ def case_html(issue, root, preview=False):
             f"{case_flags(c, root)} {esc(c.get('country', ''))} · {esc(case_when(c))}</div>"
             + (f"<div class='cs-ann'>{esc(ann)}</div>" if ann else "")
             + f"<h3>{esc(c.get('name', ''))}</h3>{check}<p>{esc(story)}</p>"
-            + (f"<p class='cs-l'><b>{LESSON}</b> {esc(lesson)}</p>" if lesson else "")
+            + (f"<p class='cs-l'><b>{case_label(ch['text'])}</b> {esc(lesson)}</p>" if lesson else "")
             + (f"<div class='cs-src'><b>{icon('book-open')} Read more</b><ul>{links}</ul></div>" if links else "")
             + f"{tag(c)}</article>")
 
@@ -1811,7 +1886,7 @@ def issue_html(issue, cfg, root, number=None, preview=False):
         c = theme_color(s.get("theme"))
         sat = lead.get("satellite") and lead.get("picture")   # no picture (not downloaded): the country map
         media = satellite(lead, root, lazy=False) if sat else locator(lead, c, "loc full", cfg=cfg)
-        mini = (f"<div class='cv-loc'>{locator(lead, c, cfg=cfg)}<span>{esc(place_name(lead))}</span></div>" if sat
+        mini = (f"<div class='cv-loc'>{locator(lead, c, cfg=cfg, label=False)}<span>{esc(place_name(lead))}</span></div>" if sat
                 else f"<span class='plc'>{icon('map-pin')} {esc(place_name(lead))}</span>")
         out.append(f"<article class='cover' id='s1' style='--c:{c}'><div class='cv-text'>"
                    f"<div class='cv-k'><b class='num w'>1</b> {'Story of the week' if weeks_of(issue['key']) == 1 else 'Top story'}</div>{update_html(lead, root, True)}{key_number(lead)}"
@@ -1826,7 +1901,7 @@ def issue_html(issue, cfg, root, number=None, preview=False):
             c = theme_color(s.get("theme"))
             sat = it.get("satellite") and it.get("picture")
             media = satellite(it, root) if sat else locator(it, c, cfg=cfg)
-            mini = f"<div class='mini'>{locator(it, c, cfg=cfg)}</div>" if sat else ""
+            mini = f"<div class='mini'>{locator(it, c, cfg=cfg, label=False)}</div>" if sat else ""
             out.append(f"<article class='card2' id='s{i}' style='--c:{c}'><a class='m2' href='{link}'>{media}{mini}"
                        f"<span class='plc'>{icon('map-pin')} {esc(place_name(it))}</span></a><div class='b2'>"
                        f"<div class='meta'><b class='num'>{i}</b> {where_text(s, root)} · {source_line(s)}</div>"
@@ -1841,7 +1916,7 @@ def issue_html(issue, cfg, root, number=None, preview=False):
             c = theme_color(s.get("theme"))
             kn = (f"<span class='kchip'><b>{esc(it['number'])}</b> {esc(it.get('number_label', ''))}</span>"
                   if it.get("number") else "")
-            rows.append(f"<li id='s{i}' style='--c:{c}'><a class='wl' href='{link}'>{locator(it, c, 'loc', 900, 1, cfg=cfg)}</a>"
+            rows.append(f"<li id='s{i}' style='--c:{c}'><a class='wl' href='{link}'>{locator(it, c, 'loc', 1000, 1, cfg=cfg, label=False)}<span class='wlc'>{esc(notify().country_name(s.get('country')) or 'Worldwide')}</span></a>"
                         f"<div><div class='meta'><b class='num g'>{i}</b> {where_text(s, root)}"
                         + (f" · {esc(s.get('place'))}" if s.get("place") else "") + "</div>"
                         + update_html(it, root) + f"<a class='hl' href='{link}'>{headline_html(it)}</a>"
@@ -2382,8 +2457,12 @@ def gn_mail(title, sub, body, why, cfg=None):
 
 
 def mail_button(url, label, color="#A6242E"):
-    return (f"<p style='margin:18px 0'><a href='{esc(url)}' style='display:inline-block;background:{color};color:#ffffff;"
-            f"font:bold 15px {SANS};text-decoration:none;padding:12px 22px;border-radius:24px'>{label}</a></p>")
+    """A button and, under it, the same link as underlined text: some e-mail programs show no buttons, and readers
+    should always see where to click (a Board member's comment)."""
+    return (f"<p style='margin:18px 0 6px'><a href='{esc(url)}' style='display:inline-block;background:{color};color:#ffffff;"
+            f"font:bold 15px {SANS};text-decoration:none;padding:12px 22px;border-radius:24px'>{label}</a></p>"
+            f"<p style='margin:0 0 18px;font:14px {SANS}'><a href='{esc(url)}' style='color:{color};text-decoration:underline'>"
+            f"Click here: {label[:1].lower() + label[1:]}</a></p>")
 
 
 def mail_heading(text, top=26):
@@ -2437,7 +2516,7 @@ def mail_case(issue):
             + f"<div style='font:12px/1.5 {SANS};color:#625C60;margin:0 0 4px'>{meta}</div>"
             f"<div style='font:bold 17px/1.35 {SERIF};color:#2A2024'>{esc(c.get('name', ''))}</div>"
             f"<div style='font:14px/1.55 {SANS};color:#2A2024;margin-top:6px'>{esc(story)}</div>"
-            + (f"<div style='font:14px/1.55 {SANS};color:#2A2024;margin-top:8px'><b>{LESSON}</b> {esc(lesson)}</div>" if lesson else "")
+            + (f"<div style='font:14px/1.55 {SANS};color:#2A2024;margin-top:8px'><b>{case_label(ch['text'])}</b> {esc(lesson)}</div>" if lesson else "")
             + (f"<div style='font:12px/1.6 {SANS};color:#625C60;margin-top:10px'><b>Read more:</b><br>{links}</div>" if links else ""))
 
 
