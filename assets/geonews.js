@@ -1,4 +1,4 @@
-/* Geo-News Weekly, the editor's preview page: Copy buttons (story codes, the LinkedIn text) and
+/* Geo-News Biweekly, the editor's preview page: Copy buttons (story codes, the LinkedIn text) and
    "Download the picture", which turns the LinkedIn card (SVG) into a PNG of 1200 × 627. */
 (function () {
   function flash(btn, text) {
@@ -113,7 +113,7 @@
   function render() {
     box.innerHTML = "";
     var head = el("div", { "class": "ed-head" },
-      "<div><b>" + ic("pencil") + " Story editor</b> · week " + esc(D.week.slice(-2).replace(/^0/, "")) + " · " + esc(D.span) + "</div>");
+      "<div><b>" + ic("pencil") + " Story editor</b> · " + esc(D.label || ("week " + D.week.slice(-2).replace(/^0/, ""))) + " · " + esc(D.span) + "</div>");
     var close = el("button", { type: "button", "class": "ed-x", "aria-label": "Hide the editor" }, ic("x"));
     close.onclick = function () { box.hidden = true; };
     head.appendChild(close);
@@ -123,7 +123,7 @@
       "or <b>Approve and publish</b> at the bottom."));
     ["highlights", "around_the_world"].forEach(function (name) {
       var sec = el("section", { "class": "ed-sec" });
-      sec.appendChild(el("h3", {}, esc(LABEL[name]) + (name === "highlights" ? " <small>(the first one is the story of the week)</small>" : "")));
+      sec.appendChild(el("h3", {}, esc(LABEL[name]) + (name === "highlights" ? " <small>(the first one is the top story)</small>" : "")));
       S[name].forEach(function (e, i) { sec.appendChild(row(name, e, i)); });
       var add = el("button", { type: "button", "class": "ed-add" }, ic("plus") + " Add a story");
       add.onclick = function () { pick(function (id) { S[name].push({ story: id, title: "", text: info(id).a || "", number: "", number_label: "", update: info(id).p || "" }); mark(); render(); }); };
@@ -194,7 +194,7 @@
     sec.appendChild(el("h3", {}, ic("history") + " Case history <small>(a well-known case, kept apart from the news)</small>"));
     var lab = el("label", {}, "<span>Case (each case is used only once)</span>");
     var sel = el("select", {});
-    var opts = "<option value=''>No case history this week</option>";
+    var opts = "<option value=''>No case history in this issue</option>";
     Object.keys(CASES).forEach(function (id) {
       var c = CASES[id];
       opts += "<option value='" + esc(id) + "'>" + esc(id + " · " + c.n + " (" + c.w + ", " + c.y + ")") + "</option>";
@@ -220,7 +220,7 @@
   function pick(done) {
     var ov = el("div", { "class": "ed-overlay", role: "dialog", "aria-label": "Choose a story" });
     var panel = el("div", { "class": "ed-pick" });
-    var top = el("div", { "class": "ed-head" }, "<div><b>Choose a story</b> · this week's stories, best first</div>");
+    var top = el("div", { "class": "ed-head" }, "<div><b>Choose a story</b> · the stories of " + esc(D.span) + ", best first</div>");
     var x = el("button", { type: "button", "class": "ed-x", "aria-label": "Close" }, ic("x"));
     x.onclick = function () { ov.remove(); };
     top.appendChild(x); panel.appendChild(top);
@@ -236,7 +236,7 @@
         var li = el("li", {}, "<div><div class='ed-t'>" + esc(s.t) + "</div><div class='ed-m'>" + (s.f || "") + " " + esc(s.w) +
           " · " + esc(s.src) + " · " + esc(s.th) + " · " + s.r + "/5" +
           (s.p ? " · <span class='ed-up'>" + ic("refresh-cw") + " Already published in week " + esc(s.p.slice(-2)) + ": choose it only if it brings new news (it is marked as an update)</span>" : "") +
-          (s.o ? " · <span class='ed-up'>" + esc(s.o) + ": not news of this week</span>" : "") + "</div>" +
+          (s.o ? " · <span class='ed-up'>" + esc(s.o) + ": not news of this issue's dates</span>" : "") + "</div>" +
           (s.a ? "<div class='ed-a'>" + esc(s.a) + "</div>" : "") + "</div>");
         var use = el("button", { type: "button", "class": "btn" }, "Choose");
         use.onclick = function () { ov.remove(); done(id); };

@@ -527,7 +527,7 @@ NAV = [
     ("Latest", "", [("index.html", "Latest", "Today's digest", "latest"),
                     ("trends.html", "Trends", "Charts by month and quarter", "trends"),
                     ("developing.html", "Developing stories", "Follow-ups on one event or site", "developing"),
-                    ("geonews/index.html", "Geo-News Weekly", "The weekly page for ISSMGE members", "geonews"),
+                    ("geonews/index.html", "Geo-News Biweekly", "The members' newsletter, every two weeks", "geonews"),
                     ("archive.html", "Archive", "Every digest, by quarter", "archive")]),
     ("World map", "Map", [("map.html", "World map", "Stories by country", "map"),
                           ("events.html", "Events", "Conferences and deadlines", "events")]),

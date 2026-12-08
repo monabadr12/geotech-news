@@ -89,14 +89,14 @@ jobs:
           SMTP_USER: ${{ secrets.SMTP_USER }}
           SMTP_PASSWORD: ${{ secrets.SMTP_PASSWORD }}
           MAIL_TO: ${{ secrets.MAIL_TO }}
-      - name: Geo-News Weekly (draft and e-mails)
+      - name: Geo-News Biweekly (draft and e-mails)
         # Monday: the draft of last week's members' page, and an e-mail to the editorial team. After the MPC
         # editor approves an issue (status: approved, a push that runs this workflow): the e-mail with the
         # LinkedIn post. Never fails the run.
         if: steps.gate.outputs.run == 'true'
         continue-on-error: true
         timeout-minutes: 10
-        run: python geonews.py --auto || echo "::warning::Geo-News Weekly - the draft or an e-mail failed; see this step's log."
+        run: python geonews.py --auto || echo "::warning::Geo-News - the draft or an e-mail failed; see this step's log."
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           GEONEWS_REVIEWERS: ${{ secrets.GEONEWS_REVIEWERS }}
@@ -126,7 +126,7 @@ jobs:
             git reset -q HEAD~1
           done
           exit 1
-      - name: Publish Geo-News Weekly to its own website
+      - name: Publish Geo-News Biweekly to its own website
         # Copies the published issues (no previews, nothing of the News Desk) to the newsletter's own repository
         # (config.yaml geonews: public_repo), whose GitHub Pages site is the address members use. Needs the secret
         # GEONEWS_DEPLOY_TOKEN (a token that may write to that repository only); without it this step does nothing.
@@ -147,6 +147,6 @@ jobs:
           cp -a /tmp/geonews-site/. .
           git add -A
           if git diff --cached --quiet; then echo "The newsletter's website is up to date."; exit 0; fi
-          git -c user.name="news-scanner" -c user.email="news-scanner@users.noreply.github.com" commit -q -m "Update Geo-News Weekly"
+          git -c user.name="news-scanner" -c user.email="news-scanner@users.noreply.github.com" commit -q -m "Update Geo-News Biweekly"
           git push --quiet origin main
           echo "Published to https://github.com/${target}"
