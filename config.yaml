@@ -909,15 +909,17 @@ events:
 # Each Monday a draft of the week before is written to data/geonews/<week>.yaml; the MPC
 # editor edits it on GitHub and publishes it with status: approved (see README).
 geonews:
-  name: Geo-News Weekly
-  highlights: 5        # top stories; the first is the story of the week
+  name: Geo-News Biweekly
+  every: 2             # one issue every two weeks (each covers two weeks of news)
+  every_from: "2026-W51"   # the first two-week issue: weeks 50-51 (7-20 December 2026); week 49 was the last weekly one
+  highlights: 5        # top stories; the first is the top story
   around: 8            # stories around the world (the best of each region in turn)
   research: 3          # new research papers
-  events_days: 60      # events starting within this many days after the week
+  events_days: 60      # events starting within this many days after the issue
   hashtags: "#Geotechnics #GeotechnicalEngineering #ISSMGE #CivilEngineering"
   linkedin_page: ""    # the ISSMGE LinkedIn page's address, for a button on the preview page
   editor: "Dr. Mona Badr El-Din Anwar, Editor-in-Chief, ISSMGE Magazine"   # shown as "Edited by ..." after the welcome text; "" for none
-  initiative: "A new weekly service for ISSMGE members."   # under the title; "" for none
+  initiative: "A new biweekly service for ISSMGE members."   # under the title; "" for none
   # the three Google Forms in the editor's Drive (made by the setup script); the "Stay in touch" box shows once they are set
   subscribe_form: "https://docs.google.com/forms/d/e/1FAIpQLSfRNcMw6yhpi0n4223WJxcxr3OMKvUYfGMGfUczJoynoSogxg/viewform"
   unsubscribe_form: "https://docs.google.com/forms/d/e/1FAIpQLSdKgtiizaoS4Huj8_kWj80C1oQH8mPET6GFF9hTWUhzpooGag/viewform"
@@ -935,7 +937,7 @@ geonews:
   map_regions: shade
   # agreed with the editor: at the bottom of every issue page and Geo-News e-mail (not the LinkedIn post); "" or no for none
   disclaimer: >-
-    Geo-News Weekly is a curated service for ISSMGE members that highlights developments of potential interest
+    Geo-News Biweekly is a curated service for ISSMGE members that highlights developments of potential interest
     to the geotechnical community. Content is derived from external sources, which are responsible for their own
     publications. The inclusion of a news item, organisation, product, service, or opinion should not be
     interpreted as an endorsement by ISSMGE.

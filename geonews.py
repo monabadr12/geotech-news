@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Geo-News Weekly: the weekly news page for ISSMGE members (docs/geonews/), its archive of past
+Geo-News Biweekly: the news page (one issue every two weeks since weeks 50-51 of 2026; weekly before) for ISSMGE members (docs/geonews/), its archive of past
 issues, and the LinkedIn post that goes with each issue.
 
 How an issue is made
@@ -121,16 +121,18 @@ GUIDE_COLORS = {"Sustainability & the Energy Transition": "#4F6B58", "Digital Ge
                 "Characterisation & Modelling": "#80652F", "Geotechnics & Society": "#795F75"}
 esc = site_builder.esc
 KEY = re.compile(r"^\d{4}-W\d{2}$")
-DEFAULTS = {"name": "Geo-News Weekly", "highlights": 5, "around": 8, "research": 3, "events_days": 60,
+DEFAULTS = {"name": "Geo-News Biweekly", "highlights": 5, "around": 8, "research": 3, "events_days": 60,
             "events_max": 6, "hashtags": "#Geotechnics #GeotechnicalEngineering #ISSMGE #CivilEngineering",
             "linkedin_page": "", "editor": "",
-            "initiative": "A new weekly service for ISSMGE members.",
+            "initiative": "A new biweekly service for ISSMGE members.",
+            # the issues: one every `every` weeks from the issue `every_from` (its key is the last week it covers)
+            "every": 1, "every_from": "",
             "subscribe_form": "", "unsubscribe_form": "", "suggest_form": "", "public_url": "",
             # the maps (MAP_COLOURS, REGION_TINTS): "current" or "stronger"; the ISSMGE regions on the world map: "none",
             # "outline" or "shade"
             "map_colours": "current", "map_regions": "none",
             # agreed with the editor: at the bottom of every issue page and Geo-News e-mail (not the LinkedIn post)
-            "disclaimer": ("Geo-News Weekly is a curated service for ISSMGE members that highlights developments of "
+            "disclaimer": ("Geo-News Biweekly is a curated service for ISSMGE members that highlights developments of "
                            "potential interest to the geotechnical community. Content is derived from external sources, "
                            "which are responsible for their own publications. The inclusion of a news item, organisation, "
                            "product, service, or opinion should not be interpreted as an endorsement by ISSMGE.")}
@@ -209,20 +211,73 @@ def title_of(s):
     return " ".join(str(s.get("title_en") or s.get("title") or "").split())
 
 
+_CADENCE = None
+
+
+def cadence():
+    """(every, the Monday of the first week of the first issue made every `every` weeks, or None), from config.yaml."""
+    global _CADENCE
+    if _CADENCE is None:
+        try:
+            cfg = yaml.safe_load(Path(site_builder.ROOT / "config.yaml").read_text(encoding="utf-8")) or {}
+        except (OSError, yaml.YAMLError):
+            cfg = {}
+        opts = settings(cfg)
+        every, start = max(1, int(opts.get("every") or 1)), str(opts.get("every_from") or "")
+        _CADENCE = (every, notify().week_range(start)[0] if every > 1 and KEY.match(start) else None)
+    return _CADENCE
+
+
+def weeks_of(key):
+    """How many weeks the issue key covers: key is the last of them."""
+    every, start = cadence()
+    return every if start and notify().week_range(key)[0] >= start else 1
+
+
+def period(key):
+    """(Monday, Sunday) of the news an issue covers: its week, or its weeks ending with it."""
+    monday, sunday = notify().week_range(key)
+    return monday - dt.timedelta(weeks=weeks_of(key) - 1), sunday
+
+
+def is_issue_key(key):
+    """Whether an issue ends with the week key: every week before the issues every `every` weeks begin (except the
+    weeks the first of them covers), then every `every`-th week."""
+    every, start = cadence()
+    monday = notify().week_range(key)[0]
+    if not start:
+        return True
+    if monday < start:
+        return monday < start - dt.timedelta(weeks=every - 1)
+    return ((monday - start).days // 7) % every == 0
+
+
 def week_span(key):
     n = notify()
-    monday, sunday = n.week_range(key)
-    return n.span_text(monday, sunday)
+    return n.span_text(*period(key))
 
 
 def week_no(key):
     return int(key[-2:])
 
 
+def week_label(key, cap=True):
+    """'Week 49', or 'Weeks 50–51' for an issue of two weeks (cap=False: 'week 49', 'weeks 50–51')."""
+    n = weeks_of(key)
+    first = (period(key)[0]).isocalendar()[1]
+    text = f"Week {week_no(key)}" if n == 1 else f"Weeks {first}–{week_no(key)}"
+    return text if cap else text[0].lower() + text[1:]
+
+
+def period_words(key):
+    """'this week' or 'these two weeks'."""
+    return "this week" if weeks_of(key) == 1 else "these two weeks"
+
+
 # ------------------------------------------------------------------ the week's stories
 def week_items(digests, key):
-    """(stories, papers) saved Monday to Sunday of the week, each once (its best copy), with _digest."""
-    monday, sunday = notify().week_range(key)
+    """(stories, papers) saved Monday to Sunday of the issue's week or weeks, each once (its best copy), with _digest."""
+    monday, sunday = period(key)
     stories, papers = {}, {}
     for d in digests:
         day = dt.date.fromisoformat(d["date"][:10])
@@ -465,7 +520,7 @@ def not_news(s, key):
     Monday to Sunday; the news of the weekend before is saved on Monday or Tuesday and belongs to this issue.)"""
     if reference_item(s):
         return f"Reference site ({s.get('source') or domain_of(story_link(s)) or 'encyclopedia'}), not news"
-    monday, sunday = notify().week_range(key)
+    monday, sunday = period(key)
     try:
         day = dt.date.fromisoformat(notify().story_day(s)[:10])
     except ValueError:  # no date: the day it was saved, in the week
@@ -533,7 +588,7 @@ def check_repeats(stories, past, cfg, limit=60):
                 "published": {"type": "string"}, "note": {"type": "string"}},
             "required": ["id", "kind", "published", "note"], "additionalProperties": False}}},
             "required": ["stories"], "additionalProperties": False}
-        prompt = f"""A weekly geotechnical newsletter must not repeat news it has already published, except as a clearly marked update.
+        prompt = f"""A geotechnical newsletter must not repeat news it has already published, except as a clearly marked update.
 
 Already published (number before the dot = week {", ".join(f"{i} = {w}" for i, w in enumerate(weeks))}):
 {published}
@@ -758,7 +813,7 @@ def choose_case(key, used=None, cases=None):
     free = [c for cid, c in cases.items() if cid not in used]
     if not free:
         return None
-    monday = notify().week_range(key)[0]
+    monday = period(key)[0]
     dated = [(anniversary_day(c, monday, CASE_DAYS), i, c) for i, c in enumerate(free)]
     dated = [x for x in dated if x[0]]
     if dated:
@@ -859,7 +914,7 @@ def case_flags(c, root=""):
 def case_anniversary(issue):
     """'60th anniversary · 21 October' when the case's anniversary falls in the issue week or the week after it."""
     c = (issue.get("case") or {}).get("c") or {}
-    day = anniversary_day(c, notify().week_range(issue["key"])[0], CASE_DAYS)
+    day = anniversary_day(c, period(issue["key"])[0], CASE_DAYS)
     years = re.search(r"\b(1[89]\d\d|20\d\d)\b", str(c.get("date") or ""))
     if not day or not years:
         return ""
@@ -1175,7 +1230,7 @@ def editor_data(key, issue, digests, cfg):
                 "update": it.get("update", ""),
                 "place": it.get("lat") is not None and it.get("lon") is not None}
     order = sorted(pool.values(), key=lambda s: (-(s.get("relevance") or 0), -(s.get("rank") or 0)))
-    return {"week": key, "span": week_span(key), "repo": site_builder.repository(cfg), "status": issue["status"],
+    return {"week": key, "label": week_label(key, False), "span": week_span(key), "repo": site_builder.repository(cfg), "status": issue["status"],
             "intro": issue["intro"], "highlights": [entry(it) for it in issue["highlights"]],
             "around_the_world": [entry(it) for it in issue["around"]],
             "research": [it["s"]["id"] for it in issue["research"]],
@@ -1543,7 +1598,7 @@ def map_svg(issue, cls="wmap", label=True, cfg=None):
         # the Arctic and Tierra del Fuego would show above and below it (the pins are not cut)
         land = (f"<svg x='{MAP_VIEW[0]}' y='{MAP_VIEW[1]}' width='{MAP_VIEW[2]}' height='{MAP_VIEW[3]}' viewBox='{vb}'>"
                 f"{land}</svg>")
-    return (f"<svg class='{cls}' viewBox='{vb}' role='img' aria-label='World map of this week’s stories'>"
+    return (f"<svg class='{cls}' viewBox='{vb}' role='img' aria-label='World map of the issue’s stories'>"
             f"<rect x='{MAP_VIEW[0]}' y='{MAP_VIEW[1]}' width='{MAP_VIEW[2]}' height='{MAP_VIEW[3]}' fill='{look['bg']}'/>"
             f"{land}{''.join(pins)}</svg>")
 
@@ -1601,7 +1656,7 @@ def events_html(issue, cfg, opts):
     if not issue["events"]:
         return ""
     n = notify()
-    sunday = n.week_range(issue["key"])[1]
+    sunday = period(issue["key"])[1]
     try:
         import events as ev
         coming = ev.upcoming(cfg, sunday + dt.timedelta(days=1), days=opts["events_days"])
@@ -1661,7 +1716,7 @@ def update_html(it, root, dark=False):
     if not w:
         return ""
     return (f"<div class='upd{' dk' if dark else ''}'>{icon('refresh-cw')} <b>Update</b> · first reported in "
-            f"<a href='{root}{esc(w)}.html'>Week {week_no(w)}</a></div>")
+            f"<a href='{root}{esc(w)}.html'>{week_label(w)}</a></div>")
 
 
 def key_number(it, cls="kn"):
@@ -1742,12 +1797,12 @@ def issue_html(issue, cfg, root, number=None, preview=False):
     opts = settings(cfg)
     hl, ar = issue["highlights"], issue["around"]
     ads = load_ads()
-    chips = (f"<span class='no'>Week {week_no(issue['key'])} · {issue['key'][:4]}</span><span>{esc(week_span(issue['key']))}</span>"
+    chips = (f"<span class='no'>{week_label(issue['key'])} · {issue['key'][:4]}</span><span>{esc(week_span(issue['key']))}</span>"
              + (f"<span>Issue {number}</span>" if number else ""))
     out = [masthead(cfg, root, chips), "<div class='gn-main'>", f"<p class='intro'>{esc(issue['intro'])}</p>"
            + (f"<p class='editor-line'>Edited by {esc(opts['editor'])}</p>" if opts["editor"] else ""), tips()]
     if hl or ar:
-        out.append(f"<section class='mapcard'><h2>This week on the map</h2>{map_svg(issue, cfg=cfg)}{map_key(cfg)}</section>")
+        out.append(f"<section class='mapcard'><h2>{period_words(issue['key']).capitalize()} on the map</h2>{map_svg(issue, cfg=cfg)}{map_key(cfg)}</section>")
     if hl:
         out.append("<h2>Highlights</h2>")
         lead = hl[0]
@@ -1759,7 +1814,7 @@ def issue_html(issue, cfg, root, number=None, preview=False):
         mini = (f"<div class='cv-loc'>{locator(lead, c, cfg=cfg)}<span>{esc(place_name(lead))}</span></div>" if sat
                 else f"<span class='plc'>{icon('map-pin')} {esc(place_name(lead))}</span>")
         out.append(f"<article class='cover' id='s1' style='--c:{c}'><div class='cv-text'>"
-                   f"<div class='cv-k'><b class='num w'>1</b> Story of the week</div>{update_html(lead, root, True)}{key_number(lead)}"
+                   f"<div class='cv-k'><b class='num w'>1</b> {'Story of the week' if weeks_of(issue['key']) == 1 else 'Top story'}</div>{update_html(lead, root, True)}{key_number(lead)}"
                    f"<h3><a href='{link}'>{headline_html(lead)}</a></h3>"
                    f"<div class='cv-meta'>{where_text(s, root)} · {source_line(s)}</div>"
                    + (f"<p>{esc(lead['text'])}</p>" if lead["text"] else "") + notes_html(lead, ads, True, preview, True)
@@ -1820,7 +1875,7 @@ def stay_in_touch(opts):
     if not links:
         return ""
     btns = "".join(f"<a class='{c}' href='{esc(u)}' target='_blank' rel='noopener'>{t}</a>" for u, c, t in links)
-    return (f"<section class='touch'><h2>Stay in touch</h2><p>Receive Geo-News Weekly, tell us how to make it better, "
+    return (f"<section class='touch'><h2>Stay in touch</h2><p>Receive {esc(opts['name'])}, tell us how to make it better, "
             f"or leave the list at any time.</p><div class='toolbar'>{btns}</div></section>")
 
 
@@ -1862,9 +1917,9 @@ def nav_html(key, approved, root):
     older = approved[i + 1] if 0 <= i < len(approved) - 1 else None
     newer = approved[i - 1] if i > 0 else None
     return ("<nav class='gn-nav'>"
-            + (f"<a href='{root}{older}.html'>← Week {week_no(older)}</a>" if older else "<span></span>")
+            + (f"<a href='{root}{older}.html'>← {week_label(older)}</a>" if older else "<span></span>")
             + f"<a href='{root}archive.html'>All issues</a>"
-            + (f"<a href='{root}{newer}.html'>Week {week_no(newer)} →</a>" if newer else "<span></span>")
+            + (f"<a href='{root}{newer}.html'>{week_label(newer)} →</a>" if newer else "<span></span>")
             + "</nav>")
 
 
@@ -1877,7 +1932,7 @@ def archive_html(issues, cfg, root):
         pic = locator(first, theme_color(first["s"].get("theme")), "loc", 900, 110 / 76, cfg=cfg) if first else ""
         heads = "".join(f"<li>{headline_html(it)}</li>" for it in issue["highlights"][:3])
         rows.append(f"<li><a class='arc' href='{root}{issue['key']}.html'><span class='ath'>{pic}</span>"
-                    f"<span class='abody'><b>Week {week_no(issue['key'])} · {esc(week_span(issue['key']))}</b>"
+                    f"<span class='abody'><b>{week_label(issue['key'])} · {esc(week_span(issue['key']))}</b>"
                     f"<ul>{heads}</ul></span></a></li>")
     return f"<ul class='archive'>{''.join(rows)}</ul>"
 
@@ -1899,7 +1954,7 @@ PUBLIC_FOLDERS = ("fonts", "flags", "icons")   # kept with the site, each with i
 def public_bundle(dest):
     """The newsletter's own website, from the built docs/geonews/: the published issues, the newest issue and the
     archive at the top level, with their style sheet and pictures, and nothing of the News Desk (no previews, no
-    links back). The workflow copies it to the newsletter's own repository (README, "Geo-News Weekly")."""
+    links back). The workflow copies it to the newsletter's own repository (README, "Geo-News")."""
     global OUT
     import tempfile
     dest = Path(dest)
@@ -1932,7 +1987,7 @@ def public_bundle(dest):
     # the list of issues on the site: it changes whenever an issue is published, so every publication is a new push,
     # which is what makes GitHub Pages rebuild the site
     issues = sorted(p.stem for p in dest.glob("*.html") if KEY.match(p.stem))
-    (dest / "issues.txt").write_text("Geo-News Weekly – published issues\n" + "\n".join(issues) + "\n", encoding="utf-8")
+    (dest / "issues.txt").write_text("Geo-News – published issues\n" + "\n".join(issues) + "\n", encoding="utf-8")
     pages = sorted(p.name for p in dest.glob("*.html"))
     print(f"Geo-News: public site in {dest}: {', '.join(pages)}")
     return pages
@@ -1941,7 +1996,7 @@ def public_bundle(dest):
 def linkedin_text(issue, cfg):
     opts = settings(cfg)
     lines = [f"🌍 {opts['name']} · {week_span(issue['key'])}", "",
-             "What happened in geotechnics around the world last week:", ""]
+             "What happened in geotechnics around the world " + ("last week:" if weeks_of(issue["key"]) == 1 else "in the last two weeks:"), ""]
     for it in issue["highlights"]:
         s = it["s"]
         place = notify().country_name(s.get("country"))
@@ -1953,7 +2008,7 @@ def linkedin_text(issue, cfg):
             if p and p not in places:
                 places.append(p)
         if places:
-            lines += ["", "Also this week: news from " + ", ".join(places[:-1]) + (" and " if len(places) > 1 else "") + places[-1] + "."]
+            lines += ["", "Also in this issue: news from " + ", ".join(places[:-1]) + (" and " if len(places) > 1 else "") + places[-1] + "."]
     if issue.get("case"):
         c = issue["case"]["c"]
         year = re.search(r"\b(1[89]\d\d|20\d\d)\b", str(c.get("date") or ""))
@@ -2063,12 +2118,12 @@ def alternatives_html(key, issue, digests, cfg):
         prow.append(f"<tr{mark}><td><code>{esc(p['id'])}</code> <button type='button' class='copy' data-copy='{esc(p['id'])}'>Copy</button></td>"
                     f"<td><a href='{esc(p['link'])}'>{esc(p.get('title', ''))}</a><div class='meta'>{esc(p.get('journal', ''))}</div></td>"
                     f"<td class='r'>{p.get('relevance') or ''}/5</td></tr>")
-    return (f"<section class='tools'><h2>Other stories of this week</h2><p>Stories already in the issue are shaded. To swap one, "
+    return (f"<section class='tools'><h2>Other stories of {period_words(key)}</h2><p>Stories already in the issue are shaded. To swap one, "
             f"copy a code and paste it in place of a code in the issue file.</p>"
             f"<div class='tw'><table class='alt'><tr><th>Code</th><th>Story</th><th>Rating</th></tr>{''.join(rows)}</table></div>"
             + (f"<details><summary>{len(small)} more stories rated 3/5</summary><div class='tw'><table class='alt'>"
                f"{''.join(small)}</table></div></details>" if small else "")
-            + (f"<h2>Research papers of this week</h2><div class='tw'><table class='alt'><tr><th>Code</th><th>Paper</th><th>Rating</th></tr>"
+            + (f"<h2>Research papers of {period_words(key)}</h2><div class='tw'><table class='alt'><tr><th>Code</th><th>Paper</th><th>Rating</th></tr>"
                f"{''.join(prow)}</table></div>" if prow else "") + "</section>")
 
 
@@ -2104,7 +2159,7 @@ def case_tools_html(key, issue):
     current = issue.get("case")
     if not current and issue["status"] != "draft":
         return ""
-    monday = notify().week_range(key)[0]
+    monday = period(key)[0]
     rows = []
     for c in suggest_cases(key, current["c"]["id"] if current else None):
         day = anniversary_day(c, monday, CASE_DAYS)
@@ -2171,7 +2226,7 @@ def preview_html(key, issue, error, digests, cfg):
     if issue:
         blob = json.dumps(editor_data(key, issue, digests, cfg), ensure_ascii=False).replace("</", "<\\/")
         data = f"<script type='application/json' id='gn-data'>{blob}</script><div id='gn-editor'></div>"
-    parts = [f"<div class='editor'><div class='ed-k'>MPC editor · preview of week {week_no(key)}</div>{state}{problems}{tools}{saved}</div>{data}"]
+    parts = [f"<div class='editor'><div class='ed-k'>MPC editor · preview of {week_label(key, False)}</div>{state}{problems}{tools}{saved}</div>{data}"]
     if issue:
         parts.append(issue_html(issue, cfg, "../", preview=True))
         parts.append(case_tools_html(key, issue))
@@ -2194,8 +2249,8 @@ def forward_page(url):
     u = esc(url)
     return (f"<!doctype html><html lang='en'><head><meta charset='utf-8'><meta name='robots' content='noindex'>"
             f"<link rel='canonical' href='{u}'><meta http-equiv='refresh' content='0; url={u}'>"
-            f"<title>Geo-News Weekly</title><script>location.replace({json.dumps(url)})</script></head>"
-            f"<body><p>Geo-News Weekly has moved to <a href='{u}'>{u}</a>.</p></body></html>")
+            f"<title>Geo-News</title><script>location.replace({json.dumps(url)})</script></head>"
+            f"<body><p>The newsletter has moved to <a href='{u}'>{u}</a>.</p></body></html>")
 
 
 def links_wanted(loaded, digests, public=False):
@@ -2251,11 +2306,11 @@ def build(ctx, public=False):
     js = f"<script src='../../assets/geonews.js?v={asset_version('geonews.js')}' defer></script>"
     for key, issue, error in loaded:
         site_builder.write(OUT / "preview" / f"{key}.html",
-                           shell(cfg, f"Preview · {opts['name']} · week {week_no(key)}", preview_html(key, issue, error, digests, cfg),
+                           shell(cfg, f"Preview · {opts['name']} · {week_label(key, False)}", preview_html(key, issue, error, digests, cfg),
                                  "../", "Preview for the MPC editor", js, noindex=True))
         if issue:
             site_builder.write(OUT / "preview" / f"{key}-view.html",
-                               shell(cfg, f"For review · {opts['name']} · week {week_no(key)}", review_html(key, issue, cfg),
+                               shell(cfg, f"For review · {opts['name']} · {week_label(key, False)}", review_html(key, issue, cfg),
                                      "../", "Draft for review", js, noindex=True))
     if forward:
         for issue in published:
@@ -2275,14 +2330,14 @@ def build(ctx, public=False):
                    + (f"<p><a href='archive.html'>All {count} issues</a></p>" if count > 5 else "") + "</div>"
                    if count > 1 else ""))
     else:
-        body = (masthead(cfg, "", "") + "<div class='gn-main'><p class='intro'>Every week, the geotechnical news from around "
+        body = (masthead(cfg, "", "") + "<div class='gn-main'><p class='intro'>" + ("Every week" if cadence()[0] == 1 else f"Every {cadence()[0]} weeks") + ", the geotechnical news from around "
                 "the world, chosen by the ISSMGE Magazine Presidential Committee (MPC). The first issue is coming soon.</p></div>")
     site_builder.write(OUT / "index.html", shell(cfg, f"{opts['name']} · ISSMGE", body, "",
-                                                 "Geotechnical news from around the world, every week, for ISSMGE members"))
+                                                 "Geotechnical news from around the world, " + ("every week" if cadence()[0] == 1 else f"every {cadence()[0]} weeks") + ", for ISSMGE members"))
     arc = (masthead(cfg, "", f"<span class='no'>All issues</span><span>{count} published</span>")
            + f"<div class='gn-main'>{archive_html(published, cfg, '')}</div>")
     site_builder.write(OUT / "archive.html", shell(cfg, f"All issues · {opts['name']}", arc, "",
-                                                   "Every issue of Geo-News Weekly"))
+                                                   f"Every issue of {opts['name']}"))
 
 
 # ------------------------------------------------------------------ e-mails
@@ -2399,8 +2454,8 @@ def email_draft(issue, cfg, reviewer=False):
                 + mail_stories(issue, full=False)
                 + "<p>Please send your comments to the editor by replying to this e-mail.</p>")
         return (f"{name} – draft for your review · {span}",
-                gn_mail(esc(name), f"Draft for review · week {week_no(key)} · {esc(span)}", body,
-                        "You receive this as a reviewer of Geo-News Weekly for the ISSMGE Magazine Presidential Committee (MPC). "
+                gn_mail(esc(name), f"Draft for review · {week_label(key, False)} · {esc(span)}", body,
+                        f"You receive this as a reviewer of {esc(name)} for the ISSMGE Magazine Presidential Committee (MPC). "
                         "The draft is not public yet.", cfg))
     prev = f"{site_builder.site_url(cfg)}geonews/preview/{key}.html"
     body = (f"<p>The draft of <b>{esc(name)}</b> for <b>{esc(span)}</b> is ready.</p>"
@@ -2410,8 +2465,8 @@ def email_draft(issue, cfg, reviewer=False):
               f"{esc(review_url(cfg, key))}</a></p>"
             + mail_stories(issue, full=False))
     return (f"{name} draft ready for approval · {span}",
-            gn_mail(esc(name), f"Draft ready · week {week_no(key)} · {esc(span)}", body,
-                    "You receive this as the editor of Geo-News Weekly.", cfg))
+            gn_mail(esc(name), f"Draft ready · {week_label(key, False)} · {esc(span)}", body,
+                    f"You receive this as the editor of {esc(name)}.", cfg))
 
 
 def email_approved(issue, cfg, reviewer=False):
@@ -2423,8 +2478,8 @@ def email_approved(issue, cfg, reviewer=False):
     body = intro + mail_stories(issue, full=True) + mail_button(page_url(cfg, key), "Read the full newsletter")
     if reviewer:
         return (f"{name} · {span}",
-                gn_mail(esc(name), f"Week {week_no(key)} · {esc(span)}", body,
-                        "Published by the ISSMGE Magazine Presidential Committee (MPC). You receive this as a reviewer of Geo-News Weekly.",
+                gn_mail(esc(name), f"{week_label(key)} · {esc(span)}", body,
+                        f"Published by the ISSMGE Magazine Presidential Committee (MPC). You receive this as a reviewer of {esc(name)}.",
                         cfg))
     prev = f"{site_builder.site_url(cfg)}geonews/preview/{key}.html"
     li = esc(linkedin_text(issue, cfg)).replace("\n", "<br>")
@@ -2434,8 +2489,8 @@ def email_approved(issue, cfg, reviewer=False):
              f"<div style='border:1px solid #E6E1DC;border-radius:8px;padding:12px 14px;font:14px/1.5 {SANS};"
              f"background:#F7ECEE'>{li}</div>")
     return (f"{name} published · LinkedIn post ready · {span}",
-            gn_mail(esc(name), f"Published · week {week_no(key)} · {esc(span)}", body,
-                    "You receive this as the editor of Geo-News Weekly.", cfg))
+            gn_mail(esc(name), f"Published · {week_label(key, False)} · {esc(span)}", body,
+                    f"You receive this as the editor of {esc(name)}.", cfg))
 
 
 def auto(cfg, today=None):
@@ -2443,7 +2498,9 @@ def auto(cfg, today=None):
     today = today or n.cairo_today()
     digests = site_builder.load_digests()
     key = n.last_week(today)
-    if write_draft(digests, key, cfg):
+    if not is_issue_key(key):
+        print(f"Geo-News: no issue ends with {key} (one issue every {cadence()[0]} weeks); no draft.")
+    elif write_draft(digests, key, cfg):
         print(f"Geo-News: draft of {key} written to data/geonews/{key}.yaml")
     stories, papers = all_items(digests)
     sites = []
@@ -2513,7 +2570,7 @@ def sample(cfg, week=None):
 
 
 def main(argv=None):
-    ap = argparse.ArgumentParser(description="Geo-News Weekly: drafts, pages and e-mails.")
+    ap = argparse.ArgumentParser(description="Geo-News: drafts, pages and e-mails.")
     ap.add_argument("--auto", action="store_true", help="write last week's draft if missing; send e-mails not yet sent")
     ap.add_argument("--draft", action="store_true", help="write a draft now")
     ap.add_argument("--week", help="with --draft: the week, e.g. 2026-W44 (default: last week)")

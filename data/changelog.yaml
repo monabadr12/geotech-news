@@ -23,6 +23,10 @@ features:
   - "Copyright-safe outputs: nothing the news desk publishes or now saves carries a publisher's text beyond the headline (no feed summaries, abstracts or images); each story names the primary source to check the facts with; the AI assistant and the issue brief write in their own words and quote a sentence or two at most, and the assistant ends its drafts with a Check before publishing list; and every page, workbook, e-mail and report carries the five steps of Before you use a story."
 
 changes:
+  - date: 2026-12-08
+    title: Geo-News Weekly becomes Geo-News Biweekly
+    items:
+      - "The newsletter is renamed Geo-News Biweekly (\"A new biweekly service for ISSMGE members\") and comes out every two weeks: each issue covers two weeks of news, labelled for example \"Weeks 50-51\". Week 49 was the last weekly issue; the draft of weeks 50-51 is written on Monday 21 December, then every second Monday. The setting is every / every_from under geonews: in config.yaml."
   - date: 2026-11-30
     title: Geo-News map - the six ISSMGE regions
     items:

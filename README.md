@@ -187,7 +187,7 @@ sends last week's summary at any time. `data/notify.json` records what was sent,
 Settings (which e-mails, the weekday, the rating that triggers an alert) are under `alerts:` in `config.yaml`. Setting up
 e-mail is described [below](#e-mail-alerts-and-the-weekly-summary-setup-about-10-minutes).
 
-### Geo-News Weekly (the page for ISSMGE members)
+### Geo-News Biweekly (the page for ISSMGE members; weekly until week 49 of 2026)
 A weekly page of the geotechnical news from around the world for ISSMGE members, at
 `https://monabadr12.github.io/geotech-news/geonews/`, in the style of the ISSMGE Magazine Visual Identity Guide (ISSMGE
 Red, gold rule, the fonts of issmge.org, Newsreader for headings and Libre Franklin for text, a muted accent for each
