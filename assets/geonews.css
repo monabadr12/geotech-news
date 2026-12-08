@@ -199,7 +199,7 @@ button.copy:not(.btn) { font: 12px "Libre Franklin", Arial, sans-serif; border: 
 .card2 { display: grid; grid-template-columns: 210px 1fr; background: #fff; border: 1px solid var(--line); border-top: 5px solid var(--c); border-radius: 12px; overflow: hidden; margin-bottom: 14px; box-shadow: 0 1px 4px rgba(42,32,36,.07); scroll-margin-top: 12px; }
 .m2 { position: relative; min-height: 180px; background: #cfe3ec; }
 .m2 > .loc, .m2 > .sat { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
-.m2 .mini { position: absolute; right: 8px; top: 8px; width: 74px; height: 56px; border: 2px solid #fff; border-radius: 7px; overflow: hidden; box-shadow: 0 2px 6px rgba(0,0,0,.3); }
+.m2 .mini { position: absolute; right: 8px; top: 8px; width: 120px; height: 90px; border: 2px solid #fff; border-radius: 7px; overflow: hidden; box-shadow: 0 2px 6px rgba(0,0,0,.3); }
 .m2 .mini .loc { width: 100%; height: 100%; display: block; }
 .plc { position: absolute; left: 8px; bottom: 8px; background: #fff; color: #2a2024; font: bold 11px "Libre Franklin", Arial, sans-serif; padding: 2px 8px; border-radius: 99px; box-shadow: 0 1px 4px rgba(0,0,0,.2); }
 .m2 > .sat ~ .plc { bottom: 22px; }   /* above the satellite credit (.satcr), which it would otherwise cover */
@@ -212,7 +212,8 @@ button.copy:not(.btn) { font: 12px "Libre Franklin", Arial, sans-serif; border: 
 /* around the world */
 ul.world2 { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
 ul.world2 li { display: flex; gap: 10px; background: #fff; border: 1px solid var(--line); border-bottom: 4px solid var(--c); border-radius: 10px; padding: 9px; scroll-margin-top: 12px; }
-.wl { flex: none; width: 70px; height: 70px; border-radius: 8px; overflow: hidden; background: #cfe3ec; }
+.wl { position: relative; flex: none; width: 112px; height: 112px; border-radius: 8px; overflow: hidden; background: #cfe3ec; }
+.wlc { position: absolute; left: 0; right: 0; bottom: 0; background: rgba(255,255,255,.92); color: #2a2024; font: bold 11px "Libre Franklin", Arial, sans-serif; text-align: center; padding: 2px 4px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .wl .loc { width: 100%; height: 100%; display: block; }
 ul.world2 a.hl { color: var(--ink); font-weight: bold; text-decoration: none; font-size: 14.5px; line-height: 1.3; display: block; margin-top: 2px; }
 ul.world2 a.hl:hover { color: var(--red); text-decoration: underline; }

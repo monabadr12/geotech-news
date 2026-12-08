@@ -398,9 +398,9 @@ cases:
     anniversary: "11-12"
     outcome: failure
     lives_lost: "48"
-    what_happened: "After about ten days of heavy rain, water from a damaged pipe culvert and from poor, unmaintained drains on the hillside above saturated the slope. The high retaining wall behind Block 1 failed, and the retrogressive landslide that followed toppled the 12-storey block."
-    lesson: "Slopes and retaining walls above buildings need proper design, working drainage and clear responsibility for maintaining the land upslope, and visible signs of distress must trigger action before failure."
-    framing_note: "In December 1993, 48 people died when Block 1 of the Highland Towers in Ulu Klang, Selangor, collapsed. Acknowledge them first; the disaster changed how Malaysia regulates hillside development."
+    what_happened: "After about ten days of continuous rain, a rotational retrogressive landslide started at the high retaining wall behind the car park and brought down the 12-storey block. The High Court found that water was a major factor: the hillside drains were neither sufficient nor maintained, and the culvert of a nearby stream was in poor condition."
+    lesson: "The case is often discussed for how responsibility for design, construction, drainage and upslope land is shared among owners, developers, designers and authorities, and for how visible signs of distress are acted on."
+    framing_note: "In December 1993, 48 people died when Block 1 of the Highland Towers in Ulu Klang, Selangor, collapsed. Acknowledge them first. Causes and responsibility were argued in court, so state what the court found and do not draw a verdict."
     theme: "Geotechnics & Society"
     overview: "https://en.wikipedia.org/wiki/Highland_Towers_collapse"
     sources:
