@@ -2457,8 +2457,12 @@ def gn_mail(title, sub, body, why, cfg=None):
 
 
 def mail_button(url, label, color="#A6242E"):
-    return (f"<p style='margin:18px 0'><a href='{esc(url)}' style='display:inline-block;background:{color};color:#ffffff;"
-            f"font:bold 15px {SANS};text-decoration:none;padding:12px 22px;border-radius:24px'>{label}</a></p>")
+    """A button and, under it, the same link as underlined text: some e-mail programs show no buttons, and readers
+    should always see where to click (a Board member's comment)."""
+    return (f"<p style='margin:18px 0 6px'><a href='{esc(url)}' style='display:inline-block;background:{color};color:#ffffff;"
+            f"font:bold 15px {SANS};text-decoration:none;padding:12px 22px;border-radius:24px'>{label}</a></p>"
+            f"<p style='margin:0 0 18px;font:14px {SANS}'><a href='{esc(url)}' style='color:{color};text-decoration:underline'>"
+            f"Click here: {label[:1].lower() + label[1:]}</a></p>")
 
 
 def mail_heading(text, top=26):
