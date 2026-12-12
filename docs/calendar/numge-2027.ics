@@ -30,21 +30,6 @@ CATEGORIES:ISSMGE-supported
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:numge-2027-deadline-notification-of-accepted-abstracts@geotech-news-des
- k
-DTSTAMP:20261206T100211Z
-DTSTART;VALUE=DATE:20261211
-DTEND;VALUE=DATE:20261212
-SUMMARY:Deadline: Notification of accepted abstracts – NUMGE 2027
-DESCRIPTION:Notification of accepted abstracts deadline for 11th European C
- onference on Numerical Methods in Geotechnical Engineering (NUMGE 2027) (2
- 1 Sep 2027\, Graz\, Austria).\nEvent website: https://www.issmge.org/event
- s/numge2027
-URL:https://www.issmge.org/events/numge2027
-CATEGORIES:Call for papers
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:numge-2027-deadline-manuscripts@geotech-news-desk
 DTSTAMP:20261206T100211Z
 DTSTART;VALUE=DATE:20270319
