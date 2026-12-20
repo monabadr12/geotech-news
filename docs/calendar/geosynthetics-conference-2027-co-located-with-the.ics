@@ -1,0 +1,33 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Geotechnical News Desk//Events calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Geosynthetics Conference 2027 (co-located with the IECA Annual
+  Conference & Expo)
+NAME:Geosynthetics Conference 2027 (co-located with the IECA Annual Confere
+ nce & Expo)
+X-WR-CALDESC:Geotechnical conferences and call-for-papers deadlines\, from 
+ the ISSMGE Magazine news desk
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:geosynthetics-conference-2027-co-located-with-the@geotech-news-desk
+DTSTAMP:20261220T074334Z
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270225
+SUMMARY:Geosynthetics Conference 2027 (co-located with the IECA Annual Conf
+ erence & Expo)
+DESCRIPTION:Geosynthetics Conference 2027 (co-located with the IECA Annual 
+ Conference & Expo)\nKind: Other conference\nSession proposals: 1 Feb 2026\
+ nAbstracts (extended): 14 May 2026\nCall is closed\; organiser and event p
+ age need checking.\nEvent website: https://geosyntheticsmagazine.com/2026/
+ 05/01/geosynthetics-conference-abstracts-2/\nFound by the weekly calendar 
+ refresh\; check the dates on the event's website
+LOCATION:Reno\, United States
+URL:https://geosyntheticsmagazine.com/2026/05/01/geosynthetics-conference-a
+ bstracts-2/
+CATEGORIES:Other conference
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -11,19 +11,61 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:isrm-2027@geotech-news-desk
-DTSTAMP:20261206T100211Z
+DTSTAMP:20261220T074334Z
 DTSTART;VALUE=DATE:20271016
 DTEND;VALUE=DATE:20271024
-SUMMARY:16th ISRM International Congress on Rock Mechanics (ISRM 2027)
-DESCRIPTION:16th ISRM International Congress on Rock Mechanics\nOrganiser: 
- International Society for Rock Mechanics and Rock Engineering (ISRM)\nKind
- : Other conference\nAcronym is a label\, check the official one\; abstract
-  and paper deadlines likely open or near\, check first.\nEvent website: ht
- tps://isrm.net/conference/show/6369\nFound by the weekly calendar refresh\
- ; check the dates on the event's website
+SUMMARY:16th ISRM International Congress on Rock Mechanics and Rock Enginee
+ ring (ISRM 2027)
+DESCRIPTION:16th ISRM International Congress on Rock Mechanics and Rock Eng
+ ineering\nOrganiser: ISRM\nKind: Other conference\nAbstracts: 30 Nov 2026\
+ nAbstract acceptance notification: 31 Jan 2027\nFull papers: 31 Mar 2027\n
+ Early bird: 30 Jun 2027\nAbstract deadline has passed\; full papers only f
+ or accepted abstracts. Check whether the abstract deadline was extended.\n
+ Event website: https://isrm.net/conference/show/6369\nFound by the weekly 
+ calendar refresh\; check the dates on the event's website
 LOCATION:Seoul\, South Korea
 URL:https://isrm.net/conference/show/6369
 CATEGORIES:Other conference
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:isrm-2027-deadline-abstract-acceptance-notification@geotech-news-desk
+DTSTAMP:20261220T074334Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Deadline: Abstract acceptance notification – ISRM 2027
+DESCRIPTION:Abstract acceptance notification deadline for 16th ISRM Interna
+ tional Congress on Rock Mechanics and Rock Engineering (ISRM 2027) (16–2
+ 3 Oct 2027\, Seoul\, South Korea).\nEvent website: https://isrm.net/confer
+ ence/show/6369
+URL:https://isrm.net/conference/show/6369
+CATEGORIES:Call for papers
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:isrm-2027-deadline-full-papers@geotech-news-desk
+DTSTAMP:20261220T074334Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+SUMMARY:Deadline: Full papers – ISRM 2027
+DESCRIPTION:Full papers deadline for 16th ISRM International Congress on Ro
+ ck Mechanics and Rock Engineering (ISRM 2027) (16–23 Oct 2027\, Seoul\, 
+ South Korea).\nEvent website: https://isrm.net/conference/show/6369
+URL:https://isrm.net/conference/show/6369
+CATEGORIES:Call for papers
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:isrm-2027-deadline-early-bird@geotech-news-desk
+DTSTAMP:20261220T074334Z
+DTSTART;VALUE=DATE:20270630
+DTEND;VALUE=DATE:20270701
+SUMMARY:Deadline: Early bird – ISRM 2027
+DESCRIPTION:Early bird deadline for 16th ISRM International Congress on Roc
+ k Mechanics and Rock Engineering (ISRM 2027) (16–23 Oct 2027\, Seoul\, S
+ outh Korea).\nEvent website: https://isrm.net/conference/show/6369
+URL:https://isrm.net/conference/show/6369
+CATEGORIES:Deadline
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

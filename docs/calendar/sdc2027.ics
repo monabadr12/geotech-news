@@ -11,19 +11,19 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:sdc2027@geotech-news-desk
-DTSTAMP:20261206T100211Z
+DTSTAMP:20261220T074334Z
 DTSTART;VALUE=DATE:20270511
 DTEND;VALUE=DATE:20270512
-SUMMARY:SDC2027 – 5th International Conference on Shaft Design & Construc
- tion
-DESCRIPTION:SDC2027 – 5th International Conference on Shaft Design & Cons
- truction\nKind: Other conference\nITA endorsed event\; place\, end date an
- d organiser still to be found.\nEvent website: https://about.ita-aites.org
- /future-events/2549/sdc2027-5th-international-conference-on-shaft-design-c
- onstruction?tmpl=component\nFound by the weekly calendar refresh\; check t
- he dates on the event's website
+SUMMARY:SDC2027 - 5th International Conference on Shaft Design & Constructi
+ on
+DESCRIPTION:SDC2027 - 5th International Conference on Shaft Design & Constr
+ uction\nKind: Other conference\nTagged ITA endorsed event\; find place\, e
+ nd date\, organiser and call for papers.\nEvent website: https://about.ita
+ -aites.org/future-events/2549/sdc2027-5th-international-conference-on-shaf
+ t-design-construction\nFound by the weekly calendar refresh\; check the da
+ tes on the event's website
 URL:https://about.ita-aites.org/future-events/2549/sdc2027-5th-internationa
- l-conference-on-shaft-design-construction?tmpl=component
+ l-conference-on-shaft-design-construction
 CATEGORIES:Other conference
 TRANSP:TRANSPARENT
 END:VEVENT

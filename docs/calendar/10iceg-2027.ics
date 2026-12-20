@@ -11,17 +11,20 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:10iceg-2027@geotech-news-desk
-DTSTAMP:20261206T100211Z
+DTSTAMP:20261220T074334Z
 DTSTART;VALUE=DATE:20271101
 DTEND;VALUE=DATE:20271102
-SUMMARY:10th International Congress on Environmental Geotechnics (10ICEG)
-DESCRIPTION:10th International Congress on Environmental Geotechnics\nKind:
-  ISSMGE-supported\nOnly list entry read\; 2027-11-01 is the start date\; e
- nd date\, organiser\, deadlines to be found.\nEvent website: https://www.i
- ssmge.org/events/10iceg\nFound by the weekly calendar refresh\; check the 
- dates on the event's website
+SUMMARY:The 10th International Congress on Environmental Geotechnics (10ICE
+ G)
+DESCRIPTION:The 10th International Congress on Environmental Geotechnics\nK
+ ind: ISSMGE-supported\nISSMGE TC103 runs a joint session with an open call
+  for abstracts (Numerical Modelling of Coupled THMC Processes in Environme
+ ntal Geotechnics)\; deadline not shown in the truncated news item at https
+ ://www.issmge.org/news\, so check it.\nEvent website: https://www.issmge.o
+ rg/events\nFound by the weekly calendar refresh\; check the dates on the e
+ vent's website
 LOCATION:Kyoto\, Japan
-URL:https://www.issmge.org/events/10iceg
+URL:https://www.issmge.org/events
 CATEGORIES:ISSMGE-supported
 TRANSP:TRANSPARENT
 END:VEVENT

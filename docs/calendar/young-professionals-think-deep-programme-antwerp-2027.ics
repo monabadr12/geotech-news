@@ -3,28 +3,27 @@ VERSION:2.0
 PRODID:-//Geotechnical News Desk//Events calendar//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:Young Professionals Think Deep Programme – Antwerp
-NAME:Young Professionals Think Deep Programme – Antwerp
+X-WR-CALNAME:Young Professionals Think Deep Programme - Antwerp
+NAME:Young Professionals Think Deep Programme - Antwerp
 X-WR-CALDESC:Geotechnical conferences and call-for-papers deadlines\, from 
  the ISSMGE Magazine news desk
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:young-professionals-think-deep-programme-antwerp-2027@geotech-news-desk
-DTSTAMP:20261206T100211Z
+DTSTAMP:20261220T074334Z
 DTSTART;VALUE=DATE:20270420
 DTEND;VALUE=DATE:20270421
-SUMMARY:Young Professionals Think Deep Programme – Antwerp
-DESCRIPTION:Young Professionals Think Deep Programme – Antwerp\nOrganiser
- : ITA (programme linked to the World Tunnel Congress 2027)\nKind: Course /
-  webinar\nLink to WTC 2027 is inferred from name and date\; ITA lists WTC 
- itself from 2027-04-23.\nEvent website: https://about.ita-aites.org/future
- -events/2665/young-professionals-think-deep-programme-antwerp?tmpl=compone
- nt\nFound by the weekly calendar refresh\; check the dates on the event's 
- website
+SUMMARY:Young Professionals Think Deep Programme - Antwerp
+DESCRIPTION:Young Professionals Think Deep Programme - Antwerp\nKind: Cours
+ e / webinar\nAntwerp comes from the title\; organiser presumably ITA\, pos
+ sibly a WTC 2027 side programme\; check format.\nEvent website: https://ab
+ out.ita-aites.org/future-events/2665/young-professionals-think-deep-progra
+ mme-antwerp\nFound by the weekly calendar refresh\; check the dates on the
+  event's website
 LOCATION:Antwerp\, Belgium
 URL:https://about.ita-aites.org/future-events/2665/young-professionals-thin
- k-deep-programme-antwerp?tmpl=component
+ k-deep-programme-antwerp
 CATEGORIES:Course / webinar
 TRANSP:TRANSPARENT
 END:VEVENT

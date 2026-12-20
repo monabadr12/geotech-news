@@ -11,18 +11,17 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:xiii-chilean-geotechnical-conference-2027@geotech-news-desk
-DTSTAMP:20261206T100211Z
+DTSTAMP:20261220T074334Z
 DTSTART;VALUE=DATE:20271201
 DTEND;VALUE=DATE:20271202
 SUMMARY:XIII Chilean Geotechnical Conference
-DESCRIPTION:XIII Chilean Geotechnical Conference\nKind: ISSMGE-supported\nO
- nly list entry read\; 2027-12-01 is the start date\; organiser (presumably
-  the Chilean geotechnical society)\, end date\, deadlines to be found.\nEv
- ent website: https://www.issmge.org/events/xiii-chilean-geotechnical-confe
- rence\nFound by the weekly calendar refresh\; check the dates on the event
- 's website
+DESCRIPTION:XIII Chilean Geotechnical Conference\nKind: ISSMGE-supported\nP
+ robably a member-society conference\, so check the kind\; end date\, organ
+ iser and event page are missing.\nEvent website: https://www.issmge.org/ev
+ ents\nFound by the weekly calendar refresh\; check the dates on the event'
+ s website
 LOCATION:Punta Arenas\, Chile
-URL:https://www.issmge.org/events/xiii-chilean-geotechnical-conference
+URL:https://www.issmge.org/events
 CATEGORIES:ISSMGE-supported
 TRANSP:TRANSPARENT
 END:VEVENT

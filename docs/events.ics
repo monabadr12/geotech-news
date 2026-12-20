@@ -10,169 +10,70 @@ X-WR-CALDESC:Geotechnical conferences and call-for-papers deadlines\, from
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:bga-fleming-award-event-2026@geotech-news-desk
-DTSTAMP:20261206T100211Z
-DTSTART;VALUE=DATE:20261201
-DTEND;VALUE=DATE:20261202
-SUMMARY:BGA Fleming Award Event 2026
-DESCRIPTION:BGA Fleming Award Event 2026\nOrganiser: British Geotechnical A
- ssociation (BGA)\nKind: Course / webinar\nAt ICE\, 18:30–20:00.\nEvent w
- ebsite: https://www.britishgeotech.org/event/bga-fleming-award-event-2026/
- \nFound by the weekly calendar refresh\; check the dates on the event's we
- bsite
-LOCATION:London\, United Kingdom
-URL:https://www.britishgeotech.org/event/bga-fleming-award-event-2026/
-CATEGORIES:Course / webinar
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:myigs-workshop-2026@geotech-news-desk
-DTSTAMP:20261206T100211Z
-DTSTART;VALUE=DATE:20261201
-DTEND;VALUE=DATE:20261202
-SUMMARY:MyIGS Workshop: Climate-Resilient Environmental Infrastructure
-DESCRIPTION:MyIGS Workshop: Climate-Resilient Environmental Infrastructure\
- nOrganiser: MyIGS (IGS Malaysia chapter)\nKind: Course / webinar\nHeld at 
- Monash University Malaysia\; organiser assumed from the name.\nEvent websi
- te: https://members.geosyntheticssociety.org/events/view/myigs-workshop-cl
- imate-resilient-environmental-infrastructure\nFound by the weekly calendar
-  refresh\; check the dates on the event's website
-LOCATION:Bandar Sunway\, Malaysia
-URL:https://members.geosyntheticssociety.org/events/view/myigs-workshop-cli
- mate-resilient-environmental-infrastructure
-CATEGORIES:Course / webinar
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:icitg-2026@geotech-news-desk
-DTSTAMP:20261206T100211Z
-DTSTART;VALUE=DATE:20261202
-DTEND;VALUE=DATE:20261205
-SUMMARY:JTC2 Conference: 6th International Conference on Information Techno
- logy in Geo-Engineering – an ISRM Specialized Conference
-DESCRIPTION:JTC2 Conference: 6th International Conference on Information Te
- chnology in Geo-Engineering – an ISRM Specialized Conference\nOrganiser:
-  JTC2 (joint technical committee of ISSMGE\, ISRM and IAEG)\nKind: Other c
- onference\nOrganiser is inferred from the title\, so check it\; deadlines 
- unchecked.\nEvent website: https://isrm.net/conference/show/6387\nFound by
-  the weekly calendar refresh\; check the dates on the event's website
-LOCATION:Budapest\, Hungary
-URL:https://isrm.net/conference/show/6387
-CATEGORIES:Other conference
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tunnelling-asia-2026@geotech-news-desk
-DTSTAMP:20261206T100211Z
-DTSTART;VALUE=DATE:20261203
-DTEND;VALUE=DATE:20261204
-SUMMARY:TUNNELLING ASIA 2026: International Conference & Exhibition
-DESCRIPTION:TUNNELLING ASIA 2026: International Conference & Exhibition\nKi
- nd: Other conference\nTagged ITA supported event\; includes an exhibition\
- , so check it has a technical programme\; place and end date unchecked.\nE
- vent website: https://about.ita-aites.org/future-events/2654/tunnelling-as
- ia-2026-international-conference-exhibition\nFound by the weekly calendar 
- refresh\; check the dates on the event's website
-URL:https://about.ita-aites.org/future-events/2654/tunnelling-asia-2026-int
- ernational-conference-exhibition
-CATEGORIES:Other conference
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:world-tunnel-day-2026-itaym@geotech-news-desk
-DTSTAMP:20261206T100211Z
-DTSTART;VALUE=DATE:20261207
-DTEND;VALUE=DATE:20261208
-SUMMARY:World Tunnel Day 2026 – ITAym
-DESCRIPTION:World Tunnel Day 2026 – ITAym\nOrganiser: ITA-AITES Young Mem
- bers (ITAym)\nKind: Course / webinar\nPlace and last day not published\; c
- heck the format and whether it has a technical programme.\nEvent website: 
- https://about.ita-aites.org/future-events/2658/world-tunnel-day-2026-itaym
- ?tmpl=component\nFound by the weekly calendar refresh\; check the dates on
-  the event's website
-URL:https://about.ita-aites.org/future-events/2658/world-tunnel-day-2026-it
- aym?tmpl=component
-CATEGORIES:Course / webinar
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:colloque-national-sur-la-geotechnique-national-col-2026@geotech-news-de
- sk
-DTSTAMP:20261206T100211Z
-DTSTART;VALUE=DATE:20261208
-DTEND;VALUE=DATE:20261211
-SUMMARY:Colloque National sur la Géotechnique
-DESCRIPTION:Colloque National sur la Géotechnique\nOrganiser: Comité Maro
- cain de Mécanique des Sols et de Géotechnique (CMMSG) with LPEE and othe
- r Moroccan societies\, under the Ministère de l'Équipement et de l'Eau\n
- Kind: ISSMGE-supported\nStarts in two days\; ITA lists it as National Coll
- oquium on Geotechnics\; languages French and English\; venue Hôtel Kenzi 
- Rose Garden.\nEvent website: https://www.issmge.org/events/colloque-nation
- al-sur-la-gotechnique\nFound by the weekly calendar refresh\; check the da
- tes on the event's website
-LOCATION:Marrakech\, Morocco
-URL:https://www.issmge.org/events/colloque-national-sur-la-gotechnique
-CATEGORIES:ISSMGE-supported
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:nepal-tunnelling-conference-2026@geotech-news-desk
-DTSTAMP:20261206T100211Z
-DTSTART;VALUE=DATE:20261210
-DTEND;VALUE=DATE:20261211
-SUMMARY:Nepal Tunnelling Conference 2026
-DESCRIPTION:Nepal Tunnelling Conference 2026\nKind: Other conference\nITA r
- ecognised event\; country inferred from name\, city not read\; end date an
- d organiser still to be found.\nEvent website: https://about.ita-aites.org
- /future-events/2666/nepal-tunnelling-conference-2026?tmpl=component\nFound
-  by the weekly calendar refresh\; check the dates on the event's website
-LOCATION:Nepal
-URL:https://about.ita-aites.org/future-events/2666/nepal-tunnelling-confere
- nce-2026?tmpl=component
-CATEGORIES:Other conference
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:colorado-school-of-mines-online-post-graduate-cert-2027@geotech-news-de
  sk
-DTSTAMP:20261206T100211Z
+DTSTAMP:20261220T074334Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:Colorado School of Mines Online Post-Graduate Certificate in Tunnel
   Engineering
 DESCRIPTION:Colorado School of Mines Online Post-Graduate Certificate in Tu
  nnel Engineering\nOrganiser: Colorado School of Mines\nKind: Course / webi
- nar\nOnly start date read\; page is the ITA listing.\nEvent website: https
- ://about.ita-aites.org/future-events/2690/colorado-school-of-mines-online-
- post-graduate-certificate-in-tunnel-engineering?tmpl=component\nFound by t
- he weekly calendar refresh\; check the dates on the event's website
+ nar\nOnline is inferred from the title\; check the end date and enrolment 
+ deadline.\nEvent website: https://about.ita-aites.org/future-events/2690/c
+ olorado-school-of-mines-online-post-graduate-certificate-in-tunnel-enginee
+ ring\nFound by the weekly calendar refresh\; check the dates on the event'
+ s website
 LOCATION:Online
 URL:https://about.ita-aites.org/future-events/2690/colorado-school-of-mines
- -online-post-graduate-certificate-in-tunnel-engineering?tmpl=component
+ -online-post-graduate-certificate-in-tunnel-engineering
+CATEGORIES:Course / webinar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:the-2027-john-mitchell-lecture-practical-geotechni@geotech-news-desk
+DTSTAMP:20261220T074334Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270120
+SUMMARY:The 2027 John Mitchell Lecture – Practical Geotechnical Engineeri
+ ng: What Competencies Do You Need?
+DESCRIPTION:The 2027 John Mitchell Lecture – Practical Geotechnical Engin
+ eering: What Competencies Do You Need?\nOrganiser: British Geotechnical As
+ sociation (BGA)\nKind: Course / webinar\nIn-person lecture 18:00–20:00 b
+ y Tony Suckling at the ICE\; the truncated title ending needs checking.\nE
+ vent website: https://www.britishgeotech.org/event/the-2027-john-mitchell-
+ lecture-practical-geotechnical-engineering-what-competencies-do-you-need/\
+ nFound by the weekly calendar refresh\; check the dates on the event's web
+ site
+LOCATION:London\, United Kingdom
+URL:https://www.britishgeotech.org/event/the-2027-john-mitchell-lecture-pra
+ ctical-geotechnical-engineering-what-competencies-do-you-need/
 CATEGORIES:Course / webinar
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:underground-construction-association-uca-2027-geor@geotech-news-desk
-DTSTAMP:20261206T100211Z
+DTSTAMP:20261220T074334Z
 DTSTART;VALUE=DATE:20270119
 DTEND;VALUE=DATE:20270120
-SUMMARY:UCA 2027 George A. Fox Conference
-DESCRIPTION:UCA 2027 George A. Fox Conference\nOrganiser: Underground Const
- ruction Association (UCA)\nKind: Other conference\nITA supported event\; o
- nly start date read\; URL is the ITA listing\, not the UCA site.\nEvent we
- bsite: https://about.ita-aites.org/future-events/2656/underground-construc
- tion-association-uca-2027-george-a-fox-conference?tmpl=component\nFound by
-  the weekly calendar refresh\; check the dates on the event's website
+SUMMARY:Underground Construction Association (UCA) 2027 George A. Fox Confe
+ rence
+DESCRIPTION:Underground Construction Association (UCA) 2027 George A. Fox C
+ onference\nOrganiser: Underground Construction Association (UCA)\nKind: Ot
+ her conference\nTagged ITA supported event\; check the end date and the or
+ ganiser's own page.\nEvent website: https://about.ita-aites.org/future-eve
+ nts/2656/underground-construction-association-uca-2027-george-a-fox-confer
+ ence\nFound by the weekly calendar refresh\; check the dates on the event'
+ s website
 LOCATION:New York\, United States
 URL:https://about.ita-aites.org/future-events/2656/underground-construction
- -association-uca-2027-george-a-fox-conference?tmpl=component
+ -association-uca-2027-george-a-fox-conference
 CATEGORIES:Other conference
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:igs-seminar-retaining-structure-2027@geotech-news-desk
-DTSTAMP:20261206T100211Z
+DTSTAMP:20261220T074334Z
 DTSTART;VALUE=DATE:20270127
 DTEND;VALUE=DATE:20270128
 SUMMARY:Online Seminar: Construction of a Geosynthetic-Reinforced Retaining
@@ -193,32 +94,26 @@ END:VEVENT
 BEGIN:VEVENT
 UID:the-iii-international-research-and-practical-confe-2027@geotech-news-de
  sk
-DTSTAMP:20261206T100211Z
+DTSTAMP:20261220T074334Z
 DTSTART;VALUE=DATE:20270210
-DTEND;VALUE=DATE:20270213
+DTEND;VALUE=DATE:20270211
 SUMMARY:III International Research and Practical Conference "Geotechnical E
  ngineering in Cold Regions. The Basis of Infrastructure Safety in Global C
  hanges"
 DESCRIPTION:III International Research and Practical Conference "Geotechnic
  al Engineering in Cold Regions. The Basis of Infrastructure Safety in Glob
- al Changes"\nOrganiser: Russian Society for Soil Mechanics\, Geotechnics a
- nd Foundation Engineering (RSSMGFE)\; venue is the Gersevanov Research Ins
- titute (NIIOSP)\nKind: ISSMGE-supported\nNo own website found\; check dead
- lines with the organiser.\nEvent website: https://www.issmge.org/events/th
- e-iii-international-research-and-practical-conference-on-geotechnical-engi
- neering-in-cold-regions-the-basis-of-infrastructure-safety-in-global-chang
- es\nFound by the weekly calendar refresh\; check the dates on the event's 
- website
+ al Changes"\nKind: ISSMGE-supported\nOnly the start date is given\; end da
+ te\, organiser\, event page and call for papers need to be found.\nEvent w
+ ebsite: https://www.issmge.org/events\nFound by the weekly calendar refres
+ h\; check the dates on the event's website
 LOCATION:Moscow\, Russia
-URL:https://www.issmge.org/events/the-iii-international-research-and-practi
- cal-conference-on-geotechnical-engineering-in-cold-regions-the-basis-of-in
- frastructure-safety-in-global-changes
+URL:https://www.issmge.org/events
 CATEGORIES:ISSMGE-supported
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:geosynthetics-conf-2027@geotech-news-desk
-DTSTAMP:20261206T100211Z
+DTSTAMP:20261220T074334Z
 DTSTART;VALUE=DATE:20270221
 DTEND;VALUE=DATE:20270225
 SUMMARY:Geosynthetics Conference 2027 (Geosynthetics Conf. 2027)
@@ -235,8 +130,61 @@ CATEGORIES:Other conference
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:geosynthetics-conference-2027-co-located-with-the@geotech-news-desk
+DTSTAMP:20261220T074334Z
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270225
+SUMMARY:Geosynthetics Conference 2027 (co-located with the IECA Annual Conf
+ erence & Expo)
+DESCRIPTION:Geosynthetics Conference 2027 (co-located with the IECA Annual 
+ Conference & Expo)\nKind: Other conference\nSession proposals: 1 Feb 2026\
+ nAbstracts (extended): 14 May 2026\nCall is closed\; organiser and event p
+ age need checking.\nEvent website: https://geosyntheticsmagazine.com/2026/
+ 05/01/geosynthetics-conference-abstracts-2/\nFound by the weekly calendar 
+ refresh\; check the dates on the event's website
+LOCATION:Reno\, United States
+URL:https://geosyntheticsmagazine.com/2026/05/01/geosynthetics-conference-a
+ bstracts-2/
+CATEGORIES:Other conference
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:geosynthetics-conference-2027-co-located-with-the-deadline-session-prop
+ osals@geotech-news-desk
+DTSTAMP:20261220T074334Z
+DTSTART;VALUE=DATE:20260201
+DTEND;VALUE=DATE:20260202
+SUMMARY:Deadline: Session proposals – Geosynthetics Conference 2027 (co-l
+ ocated with the IECA Annual Conference & Expo)
+DESCRIPTION:Session proposals deadline for Geosynthetics Conference 2027 (c
+ o-located with the IECA Annual Conference & Expo) (21–24 Feb 2027\, Reno
+ \, United States).\nEvent website: https://geosyntheticsmagazine.com/2026/
+ 05/01/geosynthetics-conference-abstracts-2/
+URL:https://geosyntheticsmagazine.com/2026/05/01/geosynthetics-conference-a
+ bstracts-2/
+CATEGORIES:Call for papers
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:geosynthetics-conference-2027-co-located-with-the-deadline-abstracts-ex
+ tended@geotech-news-desk
+DTSTAMP:20261220T074334Z
+DTSTART;VALUE=DATE:20260514
+DTEND;VALUE=DATE:20260515
+SUMMARY:Deadline: Abstracts (extended) – Geosynthetics Conference 2027 (c
+ o-located with the IECA Annual Conference & Expo)
+DESCRIPTION:Abstracts (extended) deadline for Geosynthetics Conference 2027
+  (co-located with the IECA Annual Conference & Expo) (21–24 Feb 2027\, R
+ eno\, United States).\nEvent website: https://geosyntheticsmagazine.com/20
+ 26/05/01/geosynthetics-conference-abstracts-2/
+URL:https://geosyntheticsmagazine.com/2026/05/01/geosynthetics-conference-a
+ bstracts-2/
+CATEGORIES:Call for papers
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:geo-congress-2027@geotech-news-desk
-DTSTAMP:20261206T100211Z
+DTSTAMP:20261220T074334Z
 DTSTART;VALUE=DATE:20270301
 DTEND;VALUE=DATE:20270306
 SUMMARY:Geo-Congress 2027\, part of ASCE2027
@@ -253,7 +201,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:geo-congress-2027-deadline-abstracts@geotech-news-desk
-DTSTAMP:20261206T100211Z
+DTSTAMP:20261220T074334Z
 DTSTART;VALUE=DATE:20260304
 DTEND;VALUE=DATE:20260305
 SUMMARY:Deadline: Abstracts – Geo-Congress 2027
@@ -267,7 +215,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:geoafrica5-2027@geotech-news-desk
-DTSTAMP:20261206T100211Z
+DTSTAMP:20261220T074334Z
 DTSTART;VALUE=DATE:20270301
 DTEND;VALUE=DATE:20270306
 SUMMARY:GeoAfrica5 – 5th African Conference on Geosynthetics
@@ -285,18 +233,18 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:grout27-2027@geotech-news-desk
-DTSTAMP:20261206T100211Z
+DTSTAMP:20261220T074334Z
 DTSTART;VALUE=DATE:20270317
 DTEND;VALUE=DATE:20270320
 SUMMARY:7th International Conference on Grouting and Deep Mixing (Grout 202
  7)
 DESCRIPTION:7th International Conference on Grouting and Deep Mixing (Grout
   2027)\nOrganiser: Deep Foundations Institute (DFI) and the International 
- Conference Organization for Grouting (ICOG)\, supported by the ASCE Geo-In
- stitute Grouting Committee\nKind: Other conference\nDFI page gives March 1
- 7-19 without a year\; 2027 taken from the event name\; registration link h
- as no dates read.\nEvent website: https://dfi-events.org/grout27\nFound by
-  the weekly calendar refresh\; check the dates on the event's website
+ Conference Organization for Grouting (ICOG)\, supported by the Geo-Institu
+ te Grouting Committee\nKind: Other conference\nRegistration and programme 
+ pages were not read\; check registration deadlines.\nEvent website: https:
+ //dfi-events.org/grout27\nFound by the weekly calendar refresh\; check the
+  dates on the event's website
 LOCATION:Florence\, Italy
 URL:https://dfi-events.org/grout27
 CATEGORIES:Other conference
@@ -304,92 +252,84 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:geomandu-2027@geotech-news-desk
-DTSTAMP:20261206T100211Z
+DTSTAMP:20261220T074334Z
 DTSTART;VALUE=DATE:20270317
-DTEND;VALUE=DATE:20270320
-SUMMARY:GeoMandu 2027\, 11th Asian Young Geotechnical Engineers Conference 
- (AYGEC) and 1st South Asian Conference on Geotechnics (SACG): Mountain Geo
- technics for Infrastructure Development
-DESCRIPTION:GeoMandu 2027\, 11th Asian Young Geotechnical Engineers Confere
- nce (AYGEC) and 1st South Asian Conference on Geotechnics (SACG): Mountain
-  Geotechnics for Infrastructure Development\nOrganiser: Nepal Geotechnical
-  Society (NGS)\nKind: ISSMGE-supported\nEarly-bird registration start (clo
- sed): 15 Jul 2026\nFull papers (closed): 15 Aug 2026\nEarly-bird registrat
- ion end (closed): 15 Oct 2026\nRegular registration opens: 16 Oct 2026\nNo
-  call for papers open and no abstract deadline given\; SACG expansion is i
- nferred\, check full name.\nEvent website: https://geomandu.ngeotechs.org/
- \nFound by the weekly calendar refresh\; check the dates on the event's we
- bsite
+DTEND;VALUE=DATE:20270318
+SUMMARY:GeoMandu 2027\, 11th AYGEC and 1st SACG: Mountain Geotechnics for I
+ nfrastructure Development
+DESCRIPTION:GeoMandu 2027\, 11th AYGEC and 1st SACG: Mountain Geotechnics f
+ or Infrastructure Development\nKind: ISSMGE-supported\nEarly-bird registra
+ tion start (closed): 15 Jul 2026\nFull papers (closed): 15 Aug 2026\nEarly
+ -bird registration end (closed): 15 Oct 2026\nRegular registration opens: 
+ 16 Oct 2026\nOnly the start date is given\; end date\, organiser\, event p
+ age and call for papers need to be found.\nEvent website: https://www.issm
+ ge.org/events\nFound by the weekly calendar refresh\; check the dates on t
+ he event's website
 LOCATION:Kathmandu\, Nepal
-URL:https://geomandu.ngeotechs.org/
+URL:https://www.issmge.org/events
 CATEGORIES:ISSMGE-supported
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:geomandu-2027-deadline-early-bird-registration-start-closed@geotech-new
  s-desk
-DTSTAMP:20261206T100211Z
+DTSTAMP:20261220T074334Z
 DTSTART;VALUE=DATE:20260715
 DTEND;VALUE=DATE:20260716
 SUMMARY:Deadline: Early-bird registration start (closed) – GeoMandu 2027
 DESCRIPTION:Early-bird registration start (closed) deadline for GeoMandu 20
- 27\, 11th Asian Young Geotechnical Engineers Conference (AYGEC) and 1st So
- uth Asian Conference on Geotechnics (SACG): Mountain Geotechnics for Infra
- structure Development (17–19 Mar 2027\, Kathmandu\, Nepal).\nEvent websi
- te: https://geomandu.ngeotechs.org/
-URL:https://geomandu.ngeotechs.org/
+ 27\, 11th AYGEC and 1st SACG: Mountain Geotechnics for Infrastructure Deve
+ lopment (17 Mar 2027\, Kathmandu\, Nepal).\nEvent website: https://www.iss
+ mge.org/events
+URL:https://www.issmge.org/events
 CATEGORIES:Deadline
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:geomandu-2027-deadline-full-papers-closed@geotech-news-desk
-DTSTAMP:20261206T100211Z
+DTSTAMP:20261220T074334Z
 DTSTART;VALUE=DATE:20260815
 DTEND;VALUE=DATE:20260816
 SUMMARY:Deadline: Full papers (closed) – GeoMandu 2027
-DESCRIPTION:Full papers (closed) deadline for GeoMandu 2027\, 11th Asian Yo
- ung Geotechnical Engineers Conference (AYGEC) and 1st South Asian Conferen
- ce on Geotechnics (SACG): Mountain Geotechnics for Infrastructure Developm
- ent (17–19 Mar 2027\, Kathmandu\, Nepal).\nEvent website: https://geoman
- du.ngeotechs.org/
-URL:https://geomandu.ngeotechs.org/
+DESCRIPTION:Full papers (closed) deadline for GeoMandu 2027\, 11th AYGEC an
+ d 1st SACG: Mountain Geotechnics for Infrastructure Development (17 Mar 20
+ 27\, Kathmandu\, Nepal).\nEvent website: https://www.issmge.org/events
+URL:https://www.issmge.org/events
 CATEGORIES:Call for papers
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:geomandu-2027-deadline-early-bird-registration-end-closed@geotech-news-
  desk
-DTSTAMP:20261206T100211Z
+DTSTAMP:20261220T074334Z
 DTSTART;VALUE=DATE:20261015
 DTEND;VALUE=DATE:20261016
 SUMMARY:Deadline: Early-bird registration end (closed) – GeoMandu 2027
 DESCRIPTION:Early-bird registration end (closed) deadline for GeoMandu 2027
- \, 11th Asian Young Geotechnical Engineers Conference (AYGEC) and 1st Sout
- h Asian Conference on Geotechnics (SACG): Mountain Geotechnics for Infrast
- ructure Development (17–19 Mar 2027\, Kathmandu\, Nepal).\nEvent website
- : https://geomandu.ngeotechs.org/
-URL:https://geomandu.ngeotechs.org/
+ \, 11th AYGEC and 1st SACG: Mountain Geotechnics for Infrastructure Develo
+ pment (17 Mar 2027\, Kathmandu\, Nepal).\nEvent website: https://www.issmg
+ e.org/events
+URL:https://www.issmge.org/events
 CATEGORIES:Deadline
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:geomandu-2027-deadline-regular-registration-opens@geotech-news-desk
-DTSTAMP:20261206T100211Z
+DTSTAMP:20261220T074334Z
 DTSTART;VALUE=DATE:20261016
 DTEND;VALUE=DATE:20261017
 SUMMARY:Deadline: Regular registration opens – GeoMandu 2027
-DESCRIPTION:Regular registration opens deadline for GeoMandu 2027\, 11th As
- ian Young Geotechnical Engineers Conference (AYGEC) and 1st South Asian Co
- nference on Geotechnics (SACG): Mountain Geotechnics for Infrastructure De
- velopment (17–19 Mar 2027\, Kathmandu\, Nepal).\nEvent website: https://
- geomandu.ngeotechs.org/
-URL:https://geomandu.ngeotechs.org/
+DESCRIPTION:Regular registration opens deadline for GeoMandu 2027\, 11th AY
+ GEC and 1st SACG: Mountain Geotechnics for Infrastructure Development (17 
+ Mar 2027\, Kathmandu\, Nepal).\nEvent website: https://www.issmge.org/even
+ ts
+URL:https://www.issmge.org/events
 CATEGORIES:Deadline
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:wigeotech-2027@geotech-news-desk
-DTSTAMP:20261206T100211Z
+DTSTAMP:20261220T074334Z
 DTSTART;VALUE=DATE:20270319
 DTEND;VALUE=DATE:20270320
 SUMMARY:2nd BGA Women in Geotechnics (WiGeotech) Afternoon Tea
@@ -406,7 +346,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:igic-2027@geotech-news-desk
-DTSTAMP:20261206T100211Z
+DTSTAMP:20261220T074334Z
 DTSTART;VALUE=DATE:20270321
 DTEND;VALUE=DATE:20270324
 SUMMARY:3rd Annual International Geotechnical Innovation Conference (IGIC 2
@@ -425,20 +365,20 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:65th-rankine-lecture-2027@geotech-news-desk
-DTSTAMP:20261206T100211Z
+DTSTAMP:20261220T074334Z
 DTSTART;VALUE=DATE:20270324
 DTEND;VALUE=DATE:20270325
-SUMMARY:65th Rankine Lecture – Eco-Geotechnics for safety and human susta
- inability: from the Earth to the Moon's exploration
-DESCRIPTION:65th Rankine Lecture – Eco-Geotechnics for safety and human s
- ustainability: from the Earth to the Moon's exploration\nOrganiser: Britis
- h Geotechnical Association (BGA)\nKind: Course / webinar\nSpeaker Prof. Ch
- arles Ng\; Ondaatje Lecture Theatre\, Royal Geographical Society\, 17:30
- –19:30\; a lecture\, so kind is the closest fit.\nEvent website: https:/
- /www.britishgeotech.org/event/the-65th-rankine-lecture-eco-geotechnics-for
- -safety-and-human-sustainability-from-the-earth-to-the-moons-exploration/\
- nFound by the weekly calendar refresh\; check the dates on the event's web
- site
+SUMMARY:The 65th Rankine Lecture – Eco-Geotechnics for safety and human s
+ ustainability: from the Earth to the Moon's exploration
+DESCRIPTION:The 65th Rankine Lecture – Eco-Geotechnics for safety and hum
+ an sustainability: from the Earth to the Moon's exploration\nOrganiser: Br
+ itish Geotechnical Association (BGA)\nKind: Course / webinar\nIn-person le
+ cture 17:30–19:30 by Professor Charles Ng at the Royal Geographical Soci
+ ety\; Rankine Dinner follows at Imperial College (https://www.britishgeote
+ ch.org/event/the-rankine-dinner-2027/).\nEvent website: https://www.britis
+ hgeotech.org/event/the-65th-rankine-lecture-eco-geotechnics-for-safety-and
+ -human-sustainability-from-the-earth-to-the-moons-exploration/\nFound by t
+ he weekly calendar refresh\; check the dates on the event's website
 LOCATION:London\, United Kingdom
 URL:https://www.britishgeotech.org/event/the-65th-rankine-lecture-eco-geote
  chnics-for-safety-and-human-sustainability-from-the-earth-to-the-moons-exp
@@ -448,7 +388,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:copri-2027@geotech-news-desk
-DTSTAMP:20261206T100211Z
+DTSTAMP:20261220T074334Z
 DTSTART;VALUE=DATE:20270408
 DTEND;VALUE=DATE:20270409
 SUMMARY:COPRI 2027 (DFI event)
@@ -463,7 +403,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:is-gi-2027@geotech-news-desk
-DTSTAMP:20261206T100211Z
+DTSTAMP:20261220T074334Z
 DTSTART;VALUE=DATE:20270412
 DTEND;VALUE=DATE:20270415
 SUMMARY:2nd International Symposium on Ground Improvement (IS-GI 2027)
@@ -478,7 +418,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:is-gi-2027-deadline-abstracts@geotech-news-desk
-DTSTAMP:20261206T100211Z
+DTSTAMP:20261220T074334Z
 DTSTART;VALUE=DATE:20260515
 DTEND;VALUE=DATE:20260516
 SUMMARY:Deadline: Abstracts – IS-GI 2027
@@ -491,26 +431,25 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:young-professionals-think-deep-programme-antwerp-2027@geotech-news-desk
-DTSTAMP:20261206T100211Z
+DTSTAMP:20261220T074334Z
 DTSTART;VALUE=DATE:20270420
 DTEND;VALUE=DATE:20270421
-SUMMARY:Young Professionals Think Deep Programme – Antwerp
-DESCRIPTION:Young Professionals Think Deep Programme – Antwerp\nOrganiser
- : ITA (programme linked to the World Tunnel Congress 2027)\nKind: Course /
-  webinar\nLink to WTC 2027 is inferred from name and date\; ITA lists WTC 
- itself from 2027-04-23.\nEvent website: https://about.ita-aites.org/future
- -events/2665/young-professionals-think-deep-programme-antwerp?tmpl=compone
- nt\nFound by the weekly calendar refresh\; check the dates on the event's 
- website
+SUMMARY:Young Professionals Think Deep Programme - Antwerp
+DESCRIPTION:Young Professionals Think Deep Programme - Antwerp\nKind: Cours
+ e / webinar\nAntwerp comes from the title\; organiser presumably ITA\, pos
+ sibly a WTC 2027 side programme\; check format.\nEvent website: https://ab
+ out.ita-aites.org/future-events/2665/young-professionals-think-deep-progra
+ mme-antwerp\nFound by the weekly calendar refresh\; check the dates on the
+  event's website
 LOCATION:Antwerp\, Belgium
 URL:https://about.ita-aites.org/future-events/2665/young-professionals-thin
- k-deep-programme-antwerp?tmpl=component
+ k-deep-programme-antwerp
 CATEGORIES:Course / webinar
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:wtc-2027@geotech-news-desk
-DTSTAMP:20261206T100211Z
+DTSTAMP:20261220T074334Z
 DTSTART;VALUE=DATE:20270423
 DTEND;VALUE=DATE:20270430
 SUMMARY:ITA-AITES World Tunnel Congress 2027 (WTC 2027)
@@ -527,7 +466,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:wtc-2027-deadline-abstracts@geotech-news-desk
-DTSTAMP:20261206T100211Z
+DTSTAMP:20261220T074334Z
 DTSTART;VALUE=DATE:20260610
 DTEND;VALUE=DATE:20260611
 SUMMARY:Deadline: Abstracts – WTC 2027
@@ -541,135 +480,165 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ifcee-2027@geotech-news-desk
-DTSTAMP:20261206T100211Z
+DTSTAMP:20261220T074334Z
 DTSTART;VALUE=DATE:20270511
 DTEND;VALUE=DATE:20270515
-SUMMARY:IFCEE 2027 (International Foundations Congress and Equipment Expo)
-DESCRIPTION:IFCEE 2027 (International Foundations Congress and Equipment Ex
- po)\nOrganiser: Deep Foundations Institute (DFI) and ASCE Geo-Institute (a
- ssumed\, not read)\nKind: Other conference\nYear 2027 taken from the name\
- ; long name and organisers not given on the page read\; check place and de
- adlines.\nEvent website: https://www.ifcee.com/\nFound by the weekly calen
- dar refresh\; check the dates on the event's website
-URL:https://www.ifcee.com/
+SUMMARY:International Foundations Congress and Equipment Expo 2027 (IFCEE 2
+ 027)
+DESCRIPTION:International Foundations Congress and Equipment Expo 2027\nKin
+ d: Other conference\nAbstracts and proposals: 25 Mar 2026\nCall is closed\
+ ; only the abbreviation appears on dfi.org\, so check full name\, place an
+ d organisers.\nEvent website: https://www.ifcee.com/call-for-abstracts/\nF
+ ound by the weekly calendar refresh\; check the dates on the event's websi
+ te
+URL:https://www.ifcee.com/call-for-abstracts/
 CATEGORIES:Other conference
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:ifcee-2027-deadline-abstracts-and-proposals@geotech-news-desk
+DTSTAMP:20261220T074334Z
+DTSTART;VALUE=DATE:20260325
+DTEND;VALUE=DATE:20260326
+SUMMARY:Deadline: Abstracts and proposals – IFCEE 2027
+DESCRIPTION:Abstracts and proposals deadline for International Foundations 
+ Congress and Equipment Expo 2027 (IFCEE 2027) (11–14 May 2027).\nEvent w
+ ebsite: https://www.ifcee.com/call-for-abstracts/
+URL:https://www.ifcee.com/call-for-abstracts/
+CATEGORIES:Call for papers
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:sdc2027@geotech-news-desk
-DTSTAMP:20261206T100211Z
+DTSTAMP:20261220T074334Z
 DTSTART;VALUE=DATE:20270511
 DTEND;VALUE=DATE:20270512
-SUMMARY:SDC2027 – 5th International Conference on Shaft Design & Construc
- tion
-DESCRIPTION:SDC2027 – 5th International Conference on Shaft Design & Cons
- truction\nKind: Other conference\nITA endorsed event\; place\, end date an
- d organiser still to be found.\nEvent website: https://about.ita-aites.org
- /future-events/2549/sdc2027-5th-international-conference-on-shaft-design-c
- onstruction?tmpl=component\nFound by the weekly calendar refresh\; check t
- he dates on the event's website
+SUMMARY:SDC2027 - 5th International Conference on Shaft Design & Constructi
+ on
+DESCRIPTION:SDC2027 - 5th International Conference on Shaft Design & Constr
+ uction\nKind: Other conference\nTagged ITA endorsed event\; find place\, e
+ nd date\, organiser and call for papers.\nEvent website: https://about.ita
+ -aites.org/future-events/2549/sdc2027-5th-international-conference-on-shaf
+ t-design-construction\nFound by the weekly calendar refresh\; check the da
+ tes on the event's website
 URL:https://about.ita-aites.org/future-events/2549/sdc2027-5th-internationa
- l-conference-on-shaft-design-construction?tmpl=component
+ l-conference-on-shaft-design-construction
 CATEGORIES:Other conference
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cpt-27-2027@geotech-news-desk
-DTSTAMP:20261206T100211Z
+DTSTAMP:20261220T074334Z
 DTSTART;VALUE=DATE:20270512
-DTEND;VALUE=DATE:20270515
+DTEND;VALUE=DATE:20270513
 SUMMARY:CPT'27: International Symposium on Cone Penetration Testing
-DESCRIPTION:CPT'27: International Symposium on Cone Penetration Testing\nOr
- ganiser: Under the auspices of ISSMGE TC102\; listed by the Canadian Geote
- chnical Society\; organising body not named\nKind: ISSMGE-supported\nVenue
-  Sheraton Wall Centre\; website address is http\, not https\; CGS entry (h
- ttps://www.cgs.ca/event-list.php?lang=en&id=6848) confirms dates\; deadlin
- es not read.\nEvent website: https://www.issmge.org/events/cpt27-internati
- onal-symposium-on-cone-penetration-testing\nFound by the weekly calendar r
- efresh\; check the dates on the event's website
+DESCRIPTION:CPT'27: International Symposium on Cone Penetration Testing\nKi
+ nd: ISSMGE-supported\nOnly the start date is given\; end date\, organiser\
+ , event page and call for papers need to be found.\nEvent website: https:/
+ /www.issmge.org/events\nFound by the weekly calendar refresh\; check the d
+ ates on the event's website
 LOCATION:Vancouver\, Canada
-URL:https://www.issmge.org/events/cpt27-international-symposium-on-cone-pen
- etration-testing
+URL:https://www.issmge.org/events
 CATEGORIES:ISSMGE-supported
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:rocdyn-6-2027@geotech-news-desk
-DTSTAMP:20261206T100211Z
+DTSTAMP:20261220T074334Z
 DTSTART;VALUE=DATE:20270515
 DTEND;VALUE=DATE:20270517
-SUMMARY:6th International Conference on Rock Dynamics (RocDyn-6)
-DESCRIPTION:6th International Conference on Rock Dynamics\nOrganiser: ISRM\
- nKind: Other conference\nCheck the deadlines on the event page.\nEvent web
- site: https://isrm.net/conference/show/6412\nFound by the weekly calendar 
- refresh\; check the dates on the event's website
+SUMMARY:6th International Conference on Rock Dynamics and Applications (Roc
+ Dyn-6)
+DESCRIPTION:6th International Conference on Rock Dynamics and Applications\
+ nKind: Other conference\nAbstracts: 20 Mar 2027\nFull papers: 31 Mar 2027\
+ nCall is open\; dates and place come from the ISRM home page\, organiser n
+ ot stated.\nEvent website: https://rocdyn6.aconf.org/\nFound by the weekly
+  calendar refresh\; check the dates on the event's website
 LOCATION:Wuhan\, China
-URL:https://isrm.net/conference/show/6412
+URL:https://rocdyn6.aconf.org/
 CATEGORIES:Other conference
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:rocdyn-6-2027-deadline-abstracts@geotech-news-desk
+DTSTAMP:20261220T074334Z
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270321
+SUMMARY:Deadline: Abstracts – RocDyn-6
+DESCRIPTION:Abstracts deadline for 6th International Conference on Rock Dyn
+ amics and Applications (RocDyn-6) (15–16 May 2027\, Wuhan\, China).\nEve
+ nt website: https://rocdyn6.aconf.org/
+URL:https://rocdyn6.aconf.org/
+CATEGORIES:Call for papers
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rocdyn-6-2027-deadline-full-papers@geotech-news-desk
+DTSTAMP:20261220T074334Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+SUMMARY:Deadline: Full papers – RocDyn-6
+DESCRIPTION:Full papers deadline for 6th International Conference on Rock D
+ ynamics and Applications (RocDyn-6) (15–16 May 2027\, Wuhan\, China).\nE
+ vent website: https://rocdyn6.aconf.org/
+URL:https://rocdyn6.aconf.org/
+CATEGORIES:Call for papers
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:icpe2027@geotech-news-desk
-DTSTAMP:20261206T100211Z
+DTSTAMP:20261220T074334Z
 DTSTART;VALUE=DATE:20270602
-DTEND;VALUE=DATE:20270605
-SUMMARY:4th International Conference on Press-in Engineering 2027 (ICPE2027
- )
-DESCRIPTION:4th International Conference on Press-in Engineering 2027\nOrga
- niser: International Press-in Association (IPA)\nKind: Other conference\nV
- enue Boskalis Meeting & Event Center\; ISSMGE files it under non-ISSMGE ev
- ents\; no own website found.\nEvent website: https://www.issmge.org/events
- /the-4th-international-conference-on-press-in-engineering-2027-icpe2027\nF
- ound by the weekly calendar refresh\; check the dates on the event's websi
- te
+DTEND;VALUE=DATE:20270603
+SUMMARY:The 4th International Conference on Press-in Engineering 2027 (ICPE
+ 2027)
+DESCRIPTION:The 4th International Conference on Press-in Engineering 2027\n
+ Kind: ISSMGE-supported\nOnly the start date is given\; end date\, organise
+ r\, event page and call for papers need to be found.\nEvent website: https
+ ://www.issmge.org/events\nFound by the weekly calendar refresh\; check the
+  dates on the event's website
 LOCATION:Papendrecht\, Netherlands
-URL:https://www.issmge.org/events/the-4th-international-conference-on-press
- -in-engineering-2027-icpe2027
-CATEGORIES:Other conference
+URL:https://www.issmge.org/events
+CATEGORIES:ISSMGE-supported
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:xviii-danube-european-conference-on-geotechnical-e-2027@geotech-news-de
  sk
-DTSTAMP:20261206T100211Z
+DTSTAMP:20261220T074334Z
 DTSTART;VALUE=DATE:20270609
-DTEND;VALUE=DATE:20270613
-SUMMARY:XVIII Danube-European Conference on Geotechnical Engineering (XVIII
-  DECGE Budapest 2027)
+DTEND;VALUE=DATE:20270610
+SUMMARY:XVIII Danube-European Conference on Geotechnical Engineering
 DESCRIPTION:XVIII Danube-European Conference on Geotechnical Engineering\nK
- ind: ISSMGE-supported\nOrganiser not named\; endorsed by ISSMGE VP for Eur
- ope. Swiss page also has an older 9–12 June 2026 entry\, likely a typo\,
-  so check year on the website. ISSMGE page: https://www.issmge.org/events/
- xviii-danube-european-conference-on-geotechnical-engineering.\nEvent websi
- te: https://www.18decge.hu\nFound by the weekly calendar refresh\; check t
- he dates on the event's website
+ ind: ISSMGE-supported\nOnly the start date is given\; end date\, organiser
+ \, event page and call for papers need to be found.\nEvent website: https:
+ //www.issmge.org/events\nFound by the weekly calendar refresh\; check the 
+ dates on the event's website
 LOCATION:Budapest\, Hungary
-URL:https://www.18decge.hu
+URL:https://www.issmge.org/events
 CATEGORIES:ISSMGE-supported
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:dfhm9-2027@geotech-news-desk
-DTSTAMP:20261206T100211Z
+DTSTAMP:20261220T074334Z
 DTSTART;VALUE=DATE:20270614
-DTEND;VALUE=DATE:20270619
+DTEND;VALUE=DATE:20270615
 SUMMARY:9th International Conference on Debris Flow Hazard Mitigation (DFHM
  9)
 DESCRIPTION:9th International Conference on Debris Flow Hazard Mitigation\n
- Kind: ISSMGE-supported\nDates from the Debris Flow Association page\; ISSM
- GE gives only the start date. Organiser and conference website still to be
-  found.\nEvent website: https://www.issmge.org/events/9th-international-co
- nference-on-debris-flow-hazard-mitigation-dfhm9\nFound by the weekly calen
- dar refresh\; check the dates on the event's website
+ Kind: ISSMGE-supported\nOnly the start date is given\; end date\, organise
+ r\, event page and call for papers need to be found.\nEvent website: https
+ ://www.issmge.org/events\nFound by the weekly calendar refresh\; check the
+  dates on the event's website
 LOCATION:Daejeon\, South Korea
-URL:https://www.issmge.org/events/9th-international-conference-on-debris-fl
- ow-hazard-mitigation-dfhm9
+URL:https://www.issmge.org/events
 CATEGORIES:ISSMGE-supported
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:icsge-2027@geotech-news-desk
-DTSTAMP:20261206T100211Z
+DTSTAMP:20261220T074334Z
 DTSTART;VALUE=DATE:20270628
 DTEND;VALUE=DATE:20270702
 SUMMARY:International Conference on Sustainability in Geotechnical Engineer
@@ -685,7 +654,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:icsge-2027-deadline-abstracts@geotech-news-desk
-DTSTAMP:20261206T100211Z
+DTSTAMP:20261220T074334Z
 DTSTART;VALUE=DATE:20260715
 DTEND;VALUE=DATE:20260716
 SUMMARY:Deadline: Abstracts – ICSGE 2027
@@ -699,7 +668,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:geoanz-2027@geotech-news-desk
-DTSTAMP:20261206T100211Z
+DTSTAMP:20261220T074334Z
 DTSTART;VALUE=DATE:20270706
 DTEND;VALUE=DATE:20270709
 SUMMARY:GeoANZ 2027
@@ -715,55 +684,51 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ground-improvement-for-megaprojects-2027@geotech-news-desk
-DTSTAMP:20261206T100211Z
+DTSTAMP:20261220T074334Z
 DTSTART;VALUE=DATE:20270714
 DTEND;VALUE=DATE:20270715
-SUMMARY:DFI Ground Improvement for Megaprojects
-DESCRIPTION:DFI Ground Improvement for Megaprojects\nOrganiser: Deep Founda
- tions Institute (DFI)\nKind: Other conference\nDFI page gives only July 14
-  under 2027 events\; year\, event type and place to be confirmed.\nEvent w
- ebsite: https://dfi.org/events/upcoming-events/\nFound by the weekly calen
- dar refresh\; check the dates on the event's website
-URL:https://dfi.org/events/upcoming-events/
-CATEGORIES:Other conference
+SUMMARY:Ground Improvement for Megaprojects
+DESCRIPTION:Ground Improvement for Megaprojects\nKind: Course / webinar\nYe
+ ar inferred from list order\; check year\, format\, place and organiser.\n
+ Event website: https://dfi.org/\nFound by the weekly calendar refresh\; ch
+ eck the dates on the event's website
+URL:https://dfi.org/
+CATEGORIES:Course / webinar
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:s3-2027@geotech-news-desk
-DTSTAMP:20261206T100211Z
+DTSTAMP:20261220T074334Z
 DTSTART;VALUE=DATE:20270810
 DTEND;VALUE=DATE:20270813
-SUMMARY:DFI S3 2027
-DESCRIPTION:DFI S3 2027\nOrganiser: Deep Foundations Institute (DFI)\nKind:
-  Other conference\nYear 2027 taken from the name\; meaning of S3\, topic a
- nd place not given\, so check it is a geotechnical event.\nEvent website: 
- https://dfi-events.org/s3-27/\nFound by the weekly calendar refresh\; chec
- k the dates on the event's website
-URL:https://dfi-events.org/s3-27/
+SUMMARY:S3 2027 (DFI event)
+DESCRIPTION:S3 2027 (DFI event)\nOrganiser: DFI\nKind: Other conference\nYe
+ ar inferred from the label\; check full name\, place and that it is geotec
+ hnical.\nEvent website: https://dfi.org/\nFound by the weekly calendar ref
+ resh\; check the dates on the event's website
+URL:https://dfi.org/
 CATEGORIES:Other conference
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:eygec-2027@geotech-news-desk
-DTSTAMP:20261206T100211Z
+DTSTAMP:20261220T074334Z
 DTSTART;VALUE=DATE:20270901
-DTEND;VALUE=DATE:20270904
+DTEND;VALUE=DATE:20270902
 SUMMARY:30th European Young Geotechnical Engineers Conference (EYGEC 2027)
 DESCRIPTION:30th European Young Geotechnical Engineers Conference\nKind: IS
- SMGE-supported\nOrganiser and venue not read\; the news item mentions a se
- cond young-engineers conference not read.\nEvent website: https://www.issm
- ge.org/events/30th-european-young-geotechnical-engineers-conference-eygec-
- 2027\nFound by the weekly calendar refresh\; check the dates on the event'
- s website
+ SMGE-supported\nOnly the start date is given\; end date\, organiser\, even
+ t page and call for papers need to be found.\nEvent website: https://www.i
+ ssmge.org/events\nFound by the weekly calendar refresh\; check the dates o
+ n the event's website
 LOCATION:Sofia\, Bulgaria
-URL:https://www.issmge.org/events/30th-european-young-geotechnical-engineer
- s-conference-eygec-2027
+URL:https://www.issmge.org/events
 CATEGORIES:ISSMGE-supported
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:is-ankara-2027@geotech-news-desk
-DTSTAMP:20261206T100211Z
+DTSTAMP:20261220T074334Z
 DTSTART;VALUE=DATE:20270914
 DTEND;VALUE=DATE:20270918
 SUMMARY:9th International Symposium on Deformation Characteristics of Geoma
@@ -780,7 +745,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:is-ankara-2027-deadline-abstracts@geotech-news-desk
-DTSTAMP:20261206T100211Z
+DTSTAMP:20261220T074334Z
 DTSTART;VALUE=DATE:20260921
 DTEND;VALUE=DATE:20260922
 SUMMARY:Deadline: Abstracts – IS-Ankara 2027
@@ -794,16 +759,15 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:energy-geotechnics-2027@geotech-news-desk
-DTSTAMP:20261206T100211Z
+DTSTAMP:20261220T074334Z
 DTSTART;VALUE=DATE:20270914
 DTEND;VALUE=DATE:20270915
-SUMMARY:BGA Energy Geotechnics
-DESCRIPTION:BGA Energy Geotechnics\nOrganiser: British Geotechnical Associa
- tion (BGA)\nKind: Other conference\nVenue University of Leeds\; listed tim
- e 00:00–23:00 is a placeholder\; end date and full name still to be foun
- d.\nEvent website: https://www.britishgeotech.org/event/energy-geotechnics
- /\nFound by the weekly calendar refresh\; check the dates on the event's w
- ebsite
+SUMMARY:Energy Geotechnics (BGA conference)
+DESCRIPTION:Energy Geotechnics (BGA conference)\nOrganiser: British Geotech
+ nical Association (BGA)\nKind: Other conference\nHeld at the University of
+  Leeds\; check full official name\, end date and call for papers.\nEvent w
+ ebsite: https://www.britishgeotech.org/event/energy-geotechnics/\nFound by
+  the weekly calendar refresh\; check the dates on the event's website
 LOCATION:Leeds\, United Kingdom
 URL:https://www.britishgeotech.org/event/energy-geotechnics/
 CATEGORIES:Other conference
@@ -811,95 +775,97 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:numge-2027@geotech-news-desk
-DTSTAMP:20261206T100211Z
+DTSTAMP:20261220T074334Z
 DTSTART;VALUE=DATE:20270921
 DTEND;VALUE=DATE:20270922
 SUMMARY:11th European Conference on Numerical Methods in Geotechnical Engin
- eering (NUMGE 2027)
+ eering
 DESCRIPTION:11th European Conference on Numerical Methods in Geotechnical E
  ngineering\nKind: ISSMGE-supported\nSessions and workshops (closed): 14 Au
  g 2026\nAbstracts (closed): 1 Sep 2026\nNotification of accepted abstracts
- : 11 Dec 2026\nManuscripts: 19 Mar 2027\nFinal papers: 30 May 2027\nOnly l
- ist entry read\; 2027-09-21 is the start date\; end date\, organiser\, dea
- dlines to be found.\nEvent website: https://www.issmge.org/events/numge202
- 7\nFound by the weekly calendar refresh\; check the dates on the event's w
- ebsite
+ : 11 Dec 2026\nManuscripts: 19 Mar 2027\nFinal papers: 30 May 2027\nOnly t
+ he start date is given\; end date\, organiser\, event page and call for pa
+ pers need to be found.\nEvent website: https://www.issmge.org/events\nFoun
+ d by the weekly calendar refresh\; check the dates on the event's website
 LOCATION:Graz\, Austria
-URL:https://www.issmge.org/events/numge2027
+URL:https://www.issmge.org/events
 CATEGORIES:ISSMGE-supported
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:numge-2027-deadline-sessions-and-workshops-closed@geotech-news-desk
-DTSTAMP:20261206T100211Z
+DTSTAMP:20261220T074334Z
 DTSTART;VALUE=DATE:20260814
 DTEND;VALUE=DATE:20260815
-SUMMARY:Deadline: Sessions and workshops (closed) – NUMGE 2027
+SUMMARY:Deadline: Sessions and workshops (closed) – 11th European Confere
+ nce on Numerical Methods in Geotechnical Engineering
 DESCRIPTION:Sessions and workshops (closed) deadline for 11th European Conf
- erence on Numerical Methods in Geotechnical Engineering (NUMGE 2027) (21 S
- ep 2027\, Graz\, Austria).\nEvent website: https://www.issmge.org/events/n
- umge2027
-URL:https://www.issmge.org/events/numge2027
+ erence on Numerical Methods in Geotechnical Engineering (21 Sep 2027\, Gra
+ z\, Austria).\nEvent website: https://www.issmge.org/events
+URL:https://www.issmge.org/events
 CATEGORIES:Deadline
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:numge-2027-deadline-abstracts-closed@geotech-news-desk
-DTSTAMP:20261206T100211Z
+DTSTAMP:20261220T074334Z
 DTSTART;VALUE=DATE:20260901
 DTEND;VALUE=DATE:20260902
-SUMMARY:Deadline: Abstracts (closed) – NUMGE 2027
+SUMMARY:Deadline: Abstracts (closed) – 11th European Conference on Numeri
+ cal Methods in Geotechnical Engineering
 DESCRIPTION:Abstracts (closed) deadline for 11th European Conference on Num
- erical Methods in Geotechnical Engineering (NUMGE 2027) (21 Sep 2027\, Gra
- z\, Austria).\nEvent website: https://www.issmge.org/events/numge2027
-URL:https://www.issmge.org/events/numge2027
+ erical Methods in Geotechnical Engineering (21 Sep 2027\, Graz\, Austria).
+ \nEvent website: https://www.issmge.org/events
+URL:https://www.issmge.org/events
 CATEGORIES:Call for papers
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:numge-2027-deadline-notification-of-accepted-abstracts@geotech-news-des
  k
-DTSTAMP:20261206T100211Z
+DTSTAMP:20261220T074334Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
-SUMMARY:Deadline: Notification of accepted abstracts – NUMGE 2027
+SUMMARY:Deadline: Notification of accepted abstracts – 11th European Conf
+ erence on Numerical Methods in Geotechnical Engineering
 DESCRIPTION:Notification of accepted abstracts deadline for 11th European C
- onference on Numerical Methods in Geotechnical Engineering (NUMGE 2027) (2
- 1 Sep 2027\, Graz\, Austria).\nEvent website: https://www.issmge.org/event
- s/numge2027
-URL:https://www.issmge.org/events/numge2027
+ onference on Numerical Methods in Geotechnical Engineering (21 Sep 2027\, 
+ Graz\, Austria).\nEvent website: https://www.issmge.org/events
+URL:https://www.issmge.org/events
 CATEGORIES:Call for papers
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:numge-2027-deadline-manuscripts@geotech-news-desk
-DTSTAMP:20261206T100211Z
+DTSTAMP:20261220T074334Z
 DTSTART;VALUE=DATE:20270319
 DTEND;VALUE=DATE:20270320
-SUMMARY:Deadline: Manuscripts – NUMGE 2027
+SUMMARY:Deadline: Manuscripts – 11th European Conference on Numerical Met
+ hods in Geotechnical Engineering
 DESCRIPTION:Manuscripts deadline for 11th European Conference on Numerical 
- Methods in Geotechnical Engineering (NUMGE 2027) (21 Sep 2027\, Graz\, Aus
- tria).\nEvent website: https://www.issmge.org/events/numge2027
-URL:https://www.issmge.org/events/numge2027
+ Methods in Geotechnical Engineering (21 Sep 2027\, Graz\, Austria).\nEvent
+  website: https://www.issmge.org/events
+URL:https://www.issmge.org/events
 CATEGORIES:Call for papers
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:numge-2027-deadline-final-papers@geotech-news-desk
-DTSTAMP:20261206T100211Z
+DTSTAMP:20261220T074334Z
 DTSTART;VALUE=DATE:20270530
 DTEND;VALUE=DATE:20270531
-SUMMARY:Deadline: Final papers – NUMGE 2027
+SUMMARY:Deadline: Final papers – 11th European Conference on Numerical Me
+ thods in Geotechnical Engineering
 DESCRIPTION:Final papers deadline for 11th European Conference on Numerical
-  Methods in Geotechnical Engineering (NUMGE 2027) (21 Sep 2027\, Graz\, Au
- stria).\nEvent website: https://www.issmge.org/events/numge2027
-URL:https://www.issmge.org/events/numge2027
+  Methods in Geotechnical Engineering (21 Sep 2027\, Graz\, Austria).\nEven
+ t website: https://www.issmge.org/events
+URL:https://www.issmge.org/events
 CATEGORIES:Call for papers
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fachsektionstage-geotechnik-2027@geotech-news-desk
-DTSTAMP:20261206T100211Z
+DTSTAMP:20261220T074334Z
 DTSTART;VALUE=DATE:20270921
 DTEND;VALUE=DATE:20270923
 SUMMARY:Fachsektionstage Geotechnik 2027 – Interdisciplinary Forum
@@ -917,96 +883,171 @@ END:VEVENT
 BEGIN:VEVENT
 UID:tunneling-fundamentals-practice-and-innovations-sh-2027@geotech-news-de
  sk
-DTSTAMP:20261206T100211Z
+DTSTAMP:20261220T074334Z
 DTSTART;VALUE=DATE:20271011
 DTEND;VALUE=DATE:20271012
 SUMMARY:Tunneling Fundamentals\, Practice and Innovations Short Course at C
  olorado School of Mines
 DESCRIPTION:Tunneling Fundamentals\, Practice and Innovations Short Course 
  at Colorado School of Mines\nOrganiser: Colorado School of Mines\nKind: Co
- urse / webinar\nOnly start date read\; place not read (presumably Colorado
- \, US\, inferred from host).\nEvent website: https://about.ita-aites.org/f
- uture-events/2691/tunneling-fundamentals-practice-and-innovations-short-co
- urse-at-colorado-school-of-mines?tmpl=component\nFound by the weekly calen
- dar refresh\; check the dates on the event's website
+ urse / webinar\nCheck the place\, end date and registration deadline.\nEve
+ nt website: https://about.ita-aites.org/future-events/2691/tunneling-funda
+ mentals-practice-and-innovations-short-course-at-colorado-school-of-mines\
+ nFound by the weekly calendar refresh\; check the dates on the event's web
+ site
 URL:https://about.ita-aites.org/future-events/2691/tunneling-fundamentals-p
- ractice-and-innovations-short-course-at-colorado-school-of-mines?tmpl=comp
- onent
+ ractice-and-innovations-short-course-at-colorado-school-of-mines
 CATEGORIES:Course / webinar
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:isrm-2027@geotech-news-desk
-DTSTAMP:20261206T100211Z
+DTSTAMP:20261220T074334Z
 DTSTART;VALUE=DATE:20271016
 DTEND;VALUE=DATE:20271024
-SUMMARY:16th ISRM International Congress on Rock Mechanics (ISRM 2027)
-DESCRIPTION:16th ISRM International Congress on Rock Mechanics\nOrganiser: 
- International Society for Rock Mechanics and Rock Engineering (ISRM)\nKind
- : Other conference\nAcronym is a label\, check the official one\; abstract
-  and paper deadlines likely open or near\, check first.\nEvent website: ht
- tps://isrm.net/conference/show/6369\nFound by the weekly calendar refresh\
- ; check the dates on the event's website
+SUMMARY:16th ISRM International Congress on Rock Mechanics and Rock Enginee
+ ring (ISRM 2027)
+DESCRIPTION:16th ISRM International Congress on Rock Mechanics and Rock Eng
+ ineering\nOrganiser: ISRM\nKind: Other conference\nAbstracts: 30 Nov 2026\
+ nAbstract acceptance notification: 31 Jan 2027\nFull papers: 31 Mar 2027\n
+ Early bird: 30 Jun 2027\nAbstract deadline has passed\; full papers only f
+ or accepted abstracts. Check whether the abstract deadline was extended.\n
+ Event website: https://isrm.net/conference/show/6369\nFound by the weekly 
+ calendar refresh\; check the dates on the event's website
 LOCATION:Seoul\, South Korea
 URL:https://isrm.net/conference/show/6369
 CATEGORIES:Other conference
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:10iceg-2027@geotech-news-desk
-DTSTAMP:20261206T100211Z
-DTSTART;VALUE=DATE:20271101
-DTEND;VALUE=DATE:20271102
-SUMMARY:10th International Congress on Environmental Geotechnics (10ICEG)
-DESCRIPTION:10th International Congress on Environmental Geotechnics\nKind:
-  ISSMGE-supported\nOnly list entry read\; 2027-11-01 is the start date\; e
- nd date\, organiser\, deadlines to be found.\nEvent website: https://www.i
- ssmge.org/events/10iceg\nFound by the weekly calendar refresh\; check the 
- dates on the event's website
-LOCATION:Kyoto\, Japan
-URL:https://www.issmge.org/events/10iceg
-CATEGORIES:ISSMGE-supported
+UID:isrm-2027-deadline-abstracts@geotech-news-desk
+DTSTAMP:20261220T074334Z
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261201
+SUMMARY:Deadline: Abstracts – ISRM 2027
+DESCRIPTION:Abstracts deadline for 16th ISRM International Congress on Rock
+  Mechanics and Rock Engineering (ISRM 2027) (16–23 Oct 2027\, Seoul\, So
+ uth Korea).\nEvent website: https://isrm.net/conference/show/6369
+URL:https://isrm.net/conference/show/6369
+CATEGORIES:Call for papers
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:isrm-2027-deadline-abstract-acceptance-notification@geotech-news-desk
+DTSTAMP:20261220T074334Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Deadline: Abstract acceptance notification – ISRM 2027
+DESCRIPTION:Abstract acceptance notification deadline for 16th ISRM Interna
+ tional Congress on Rock Mechanics and Rock Engineering (ISRM 2027) (16–2
+ 3 Oct 2027\, Seoul\, South Korea).\nEvent website: https://isrm.net/confer
+ ence/show/6369
+URL:https://isrm.net/conference/show/6369
+CATEGORIES:Call for papers
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:isrm-2027-deadline-full-papers@geotech-news-desk
+DTSTAMP:20261220T074334Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+SUMMARY:Deadline: Full papers – ISRM 2027
+DESCRIPTION:Full papers deadline for 16th ISRM International Congress on Ro
+ ck Mechanics and Rock Engineering (ISRM 2027) (16–23 Oct 2027\, Seoul\, 
+ South Korea).\nEvent website: https://isrm.net/conference/show/6369
+URL:https://isrm.net/conference/show/6369
+CATEGORIES:Call for papers
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:isrm-2027-deadline-early-bird@geotech-news-desk
+DTSTAMP:20261220T074334Z
+DTSTART;VALUE=DATE:20270630
+DTEND;VALUE=DATE:20270701
+SUMMARY:Deadline: Early bird – ISRM 2027
+DESCRIPTION:Early bird deadline for 16th ISRM International Congress on Roc
+ k Mechanics and Rock Engineering (ISRM 2027) (16–23 Oct 2027\, Seoul\, S
+ outh Korea).\nEvent website: https://isrm.net/conference/show/6369
+URL:https://isrm.net/conference/show/6369
+CATEGORIES:Deadline
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:dfi52-2027@geotech-news-desk
-DTSTAMP:20261206T100211Z
+DTSTAMP:20261220T074334Z
 DTSTART;VALUE=DATE:20271101
 DTEND;VALUE=DATE:20271105
-SUMMARY:DFI 52nd Annual Conference on Deep Foundations (DFI52)
-DESCRIPTION:DFI 52nd Annual Conference on Deep Foundations\nOrganiser: Deep
-  Foundations Institute (DFI)\nKind: Other conference\nYear 2027 is inferre
- d from list position\; check name\, year and place.\nEvent website: https:
- //dfi-events.org/dfi52/\nFound by the weekly calendar refresh\; check the 
- dates on the event's website
-URL:https://dfi-events.org/dfi52/
+SUMMARY:DFI 52nd Annual Conference (DFI52)
+DESCRIPTION:DFI 52nd Annual Conference\nOrganiser: Deep Foundations Institu
+ te (DFI)\nKind: Other conference\nAbstracts (technical papers and panel di
+ scussions): 25 Jan 2027\nCall is open\; place comes from tunnelingonline.c
+ om only\; event page not found.\nEvent website: https://dfi.org/news/share
+ -your-expertise-dfi52-calls-for-abstracts/\nFound by the weekly calendar r
+ efresh\; check the dates on the event's website
+LOCATION:Indianapolis\, United States
+URL:https://dfi.org/news/share-your-expertise-dfi52-calls-for-abstracts/
 CATEGORIES:Other conference
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:dfi52-2027-deadline-abstracts-technical-papers-and-panel-discussions@ge
+ otech-news-desk
+DTSTAMP:20261220T074334Z
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270126
+SUMMARY:Deadline: Abstracts (technical papers and panel discussions) – DF
+ I52
+DESCRIPTION:Abstracts (technical papers and panel discussions) deadline for
+  DFI 52nd Annual Conference (DFI52) (1–4 Nov 2027\, Indianapolis\, Unite
+ d States).\nEvent website: https://dfi.org/news/share-your-expertise-dfi52
+ -calls-for-abstracts/
+URL:https://dfi.org/news/share-your-expertise-dfi52-calls-for-abstracts/
+CATEGORIES:Call for papers
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:10iceg-2027@geotech-news-desk
+DTSTAMP:20261220T074334Z
+DTSTART;VALUE=DATE:20271101
+DTEND;VALUE=DATE:20271102
+SUMMARY:The 10th International Congress on Environmental Geotechnics (10ICE
+ G)
+DESCRIPTION:The 10th International Congress on Environmental Geotechnics\nK
+ ind: ISSMGE-supported\nISSMGE TC103 runs a joint session with an open call
+  for abstracts (Numerical Modelling of Coupled THMC Processes in Environme
+ ntal Geotechnics)\; deadline not shown in the truncated news item at https
+ ://www.issmge.org/news\, so check it.\nEvent website: https://www.issmge.o
+ rg/events\nFound by the weekly calendar refresh\; check the dates on the e
+ vent's website
+LOCATION:Kyoto\, Japan
+URL:https://www.issmge.org/events
+CATEGORIES:ISSMGE-supported
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:acuus-2027@geotech-news-desk
-DTSTAMP:20261206T100211Z
+DTSTAMP:20261220T074334Z
 DTSTART;VALUE=DATE:20271106
 DTEND;VALUE=DATE:20271107
 SUMMARY:ACUUS 2027: 20th World Conference of the Associated Research Center
  s for the Urban Underground Space
 DESCRIPTION:ACUUS 2027: 20th World Conference of the Associated Research Ce
  nters for the Urban Underground Space\nOrganiser: Associated Research Cent
- ers for the Urban Underground Space (ACUUS)\nKind: Other conference\nOnly 
- start date read\; place\, end date and deadlines still to be found.\nEvent
-  website: https://about.ita-aites.org/future-events/2682/acuus-2027-20th-w
- orld-conference-of-the-associated-research-centers-for-the-urban-undergrou
- nd-space?tmpl=component\nFound by the weekly calendar refresh\; check the 
- dates on the event's website
+ ers for the Urban Underground Space (ACUUS)\nKind: Other conference\nFind 
+ place\, end date and call for papers\; check the subject fits tunnelling a
+ nd underground engineering.\nEvent website: https://about.ita-aites.org/fu
+ ture-events/2682/acuus-2027-20th-world-conference-of-the-associated-resear
+ ch-centers-for-the-urban-underground-space\nFound by the weekly calendar r
+ efresh\; check the dates on the event's website
 URL:https://about.ita-aites.org/future-events/2682/acuus-2027-20th-world-co
  nference-of-the-associated-research-centers-for-the-urban-underground-spac
- e?tmpl=component
+ e
 CATEGORIES:Other conference
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:18arc-2027@geotech-news-desk
-DTSTAMP:20261206T100211Z
+DTSTAMP:20261220T074334Z
 DTSTART;VALUE=DATE:20271109
 DTEND;VALUE=DATE:20271114
 SUMMARY:18th Asian Regional Conference on Soil Mechanics and Geotechnical E
@@ -1023,43 +1064,56 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:vsoe-2027@geotech-news-desk
-DTSTAMP:20261206T100211Z
+DTSTAMP:20261220T074334Z
 DTSTART;VALUE=DATE:20271125
 DTEND;VALUE=DATE:20271126
-SUMMARY:Fourth Vietnam Symposium on Advances in Offshore Engineering (VSOE 
- 2027)
-DESCRIPTION:Fourth Vietnam Symposium on Advances in Offshore Engineering\nK
- ind: ISSMGE-supported\nOnly list entry read\; 2027-11-25 is the start date
- \; end date\, organiser\, deadlines to be found.\nEvent website: https://w
- ww.issmge.org/events/the-fourth-vietnam-symposium-on-advances-in-offshore-
- engineering-vsoe-2027\nFound by the weekly calendar refresh\; check the da
- tes on the event's website
+SUMMARY:The Fourth Vietnam Symposium on Advances in Offshore Engineering (V
+ SOE 2027)
+DESCRIPTION:The Fourth Vietnam Symposium on Advances in Offshore Engineerin
+ g\nKind: ISSMGE-supported\nOnly the start date is given\; end date\, organ
+ iser\, event page and call for papers need to be found.\nEvent website: ht
+ tps://www.issmge.org/events\nFound by the weekly calendar refresh\; check 
+ the dates on the event's website
 LOCATION:Ho Chi Minh City\, Vietnam
-URL:https://www.issmge.org/events/the-fourth-vietnam-symposium-on-advances-
- in-offshore-engineering-vsoe-2027
+URL:https://www.issmge.org/events
 CATEGORIES:ISSMGE-supported
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:iuc-2027@geotech-news-desk
+DTSTAMP:20261220T074334Z
+DTSTART;VALUE=DATE:20271201
+DTEND;VALUE=DATE:20271202
+SUMMARY:IUC 2027 - Italian Underground Congress
+DESCRIPTION:IUC 2027 - Italian Underground Congress\nKind: Other conference
+ \nTagged ITA supported event\; find place\, end date\, organiser and call 
+ for papers.\nEvent website: https://about.ita-aites.org/future-events/2692
+ /iuc-2027-italian-underground-congress\nFound by the weekly calendar refre
+ sh\; check the dates on the event's website
+URL:https://about.ita-aites.org/future-events/2692/iuc-2027-italian-undergr
+ ound-congress
+CATEGORIES:Other conference
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:xiii-chilean-geotechnical-conference-2027@geotech-news-desk
-DTSTAMP:20261206T100211Z
+DTSTAMP:20261220T074334Z
 DTSTART;VALUE=DATE:20271201
 DTEND;VALUE=DATE:20271202
 SUMMARY:XIII Chilean Geotechnical Conference
-DESCRIPTION:XIII Chilean Geotechnical Conference\nKind: ISSMGE-supported\nO
- nly list entry read\; 2027-12-01 is the start date\; organiser (presumably
-  the Chilean geotechnical society)\, end date\, deadlines to be found.\nEv
- ent website: https://www.issmge.org/events/xiii-chilean-geotechnical-confe
- rence\nFound by the weekly calendar refresh\; check the dates on the event
- 's website
+DESCRIPTION:XIII Chilean Geotechnical Conference\nKind: ISSMGE-supported\nP
+ robably a member-society conference\, so check the kind\; end date\, organ
+ iser and event page are missing.\nEvent website: https://www.issmge.org/ev
+ ents\nFound by the weekly calendar refresh\; check the dates on the event'
+ s website
 LOCATION:Punta Arenas\, Chile
-URL:https://www.issmge.org/events/xiii-chilean-geotechnical-conference
+URL:https://www.issmge.org/events
 CATEGORIES:ISSMGE-supported
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:is-torino-2028@geotech-news-desk
-DTSTAMP:20261206T100211Z
+DTSTAMP:20261220T074334Z
 DTSTART;VALUE=DATE:20280214
 DTEND;VALUE=DATE:20280217
 SUMMARY:12th International Symposium on Geotechnical Aspects of Underground
@@ -1079,7 +1133,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:geoamericas2028@geotech-news-desk
-DTSTAMP:20261206T100211Z
+DTSTAMP:20261220T074334Z
 DTSTART;VALUE=DATE:20280604
 DTEND;VALUE=DATE:20280609
 SUMMARY:GeoAmericas2028 – 6th Pan-America Regional Conference on Geosynth
@@ -1098,38 +1152,34 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ecpmg-2028@geotech-news-desk
-DTSTAMP:20261206T100211Z
+DTSTAMP:20261220T074334Z
 DTSTART;VALUE=DATE:20280620
 DTEND;VALUE=DATE:20280621
-SUMMARY:6th European Conference on Physical Modelling in Geotechnics (ECPMG
-  2028)
+SUMMARY:6th European Conference on Physical Modelling in Geotechnics
 DESCRIPTION:6th European Conference on Physical Modelling in Geotechnics\nK
- ind: ISSMGE-supported\nOnly list entry read\; 2028-06-20 is the start date
- \; end date\, organiser\, deadlines to be found.\nEvent website: https://w
- ww.issmge.org/events/ecpmg-2028\nFound by the weekly calendar refresh\; ch
- eck the dates on the event's website
+ ind: ISSMGE-supported\nOnly the start date is given\; end date\, organiser
+ \, event page and call for papers need to be found.\nEvent website: https:
+ //www.issmge.org/events\nFound by the weekly calendar refresh\; check the 
+ dates on the event's website
 LOCATION:Southampton\, United Kingdom
-URL:https://www.issmge.org/events/ecpmg-2028
+URL:https://www.issmge.org/events
 CATEGORIES:ISSMGE-supported
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ecsmge-2028@geotech-news-desk
-DTSTAMP:20261206T100211Z
+DTSTAMP:20261220T074334Z
 DTSTART;VALUE=DATE:20280820
 DTEND;VALUE=DATE:20280821
 SUMMARY:19th European Conference on Soil Mechanics and Geotechnical Enginee
- ring (ECSMGE 2028)
+ ring (19th ECSMGE)
 DESCRIPTION:19th European Conference on Soil Mechanics and Geotechnical Eng
- ineering\nOrganiser: ISSMGE (European regional conference)\; local organis
- er not read\nKind: ISSMGE conference\n2028-08-20 is the start date\; end d
- ate and deadlines to be found\, calls may be open soon. ISSMGE page: https
- ://www.issmge.org/events/19th-european-conference-on-soil-mechanics-and-ge
- otechnical-engineering-istanbul-trkiye.\nEvent website: https://www.ecsmge
- -2028.com/\nFound by the weekly calendar refresh\; check the dates on the 
- event's website
+ ineering\nKind: ISSMGE conference\nISSMGE regional conference for Europe\;
+  only the start date is given\, end date\, organiser and event page are mi
+ ssing.\nEvent website: https://www.issmge.org/events\nFound by the weekly 
+ calendar refresh\; check the dates on the event's website
 LOCATION:Istanbul\, Türkiye
-URL:https://www.ecsmge-2028.com/
+URL:https://www.issmge.org/events
 CATEGORIES:ISSMGE conference
 TRANSP:TRANSPARENT
 END:VEVENT

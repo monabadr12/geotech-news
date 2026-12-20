@@ -11,17 +11,45 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:rocdyn-6-2027@geotech-news-desk
-DTSTAMP:20261206T100211Z
+DTSTAMP:20261220T074334Z
 DTSTART;VALUE=DATE:20270515
 DTEND;VALUE=DATE:20270517
-SUMMARY:6th International Conference on Rock Dynamics (RocDyn-6)
-DESCRIPTION:6th International Conference on Rock Dynamics\nOrganiser: ISRM\
- nKind: Other conference\nCheck the deadlines on the event page.\nEvent web
- site: https://isrm.net/conference/show/6412\nFound by the weekly calendar 
- refresh\; check the dates on the event's website
+SUMMARY:6th International Conference on Rock Dynamics and Applications (Roc
+ Dyn-6)
+DESCRIPTION:6th International Conference on Rock Dynamics and Applications\
+ nKind: Other conference\nAbstracts: 20 Mar 2027\nFull papers: 31 Mar 2027\
+ nCall is open\; dates and place come from the ISRM home page\, organiser n
+ ot stated.\nEvent website: https://rocdyn6.aconf.org/\nFound by the weekly
+  calendar refresh\; check the dates on the event's website
 LOCATION:Wuhan\, China
-URL:https://isrm.net/conference/show/6412
+URL:https://rocdyn6.aconf.org/
 CATEGORIES:Other conference
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rocdyn-6-2027-deadline-abstracts@geotech-news-desk
+DTSTAMP:20261220T074334Z
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270321
+SUMMARY:Deadline: Abstracts – RocDyn-6
+DESCRIPTION:Abstracts deadline for 6th International Conference on Rock Dyn
+ amics and Applications (RocDyn-6) (15–16 May 2027\, Wuhan\, China).\nEve
+ nt website: https://rocdyn6.aconf.org/
+URL:https://rocdyn6.aconf.org/
+CATEGORIES:Call for papers
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rocdyn-6-2027-deadline-full-papers@geotech-news-desk
+DTSTAMP:20261220T074334Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+SUMMARY:Deadline: Full papers – RocDyn-6
+DESCRIPTION:Full papers deadline for 6th International Conference on Rock D
+ ynamics and Applications (RocDyn-6) (15–16 May 2027\, Wuhan\, China).\nE
+ vent website: https://rocdyn6.aconf.org/
+URL:https://rocdyn6.aconf.org/
+CATEGORIES:Call for papers
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

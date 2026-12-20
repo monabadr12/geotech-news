@@ -3,30 +3,30 @@ VERSION:2.0
 PRODID:-//Geotechnical News Desk//Events calendar//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:65th Rankine Lecture – Eco-Geotechnics for safety and human 
- sustainability: from the Earth to the Moon's exploration
-NAME:65th Rankine Lecture – Eco-Geotechnics for safety and human sustaina
- bility: from the Earth to the Moon's exploration
+X-WR-CALNAME:The 65th Rankine Lecture – Eco-Geotechnics for safety and hu
+ man sustainability: from the Earth to the Moon's exploration
+NAME:The 65th Rankine Lecture – Eco-Geotechnics for safety and human sust
+ ainability: from the Earth to the Moon's exploration
 X-WR-CALDESC:Geotechnical conferences and call-for-papers deadlines\, from 
  the ISSMGE Magazine news desk
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:65th-rankine-lecture-2027@geotech-news-desk
-DTSTAMP:20261206T100211Z
+DTSTAMP:20261220T074334Z
 DTSTART;VALUE=DATE:20270324
 DTEND;VALUE=DATE:20270325
-SUMMARY:65th Rankine Lecture – Eco-Geotechnics for safety and human susta
- inability: from the Earth to the Moon's exploration
-DESCRIPTION:65th Rankine Lecture – Eco-Geotechnics for safety and human s
- ustainability: from the Earth to the Moon's exploration\nOrganiser: Britis
- h Geotechnical Association (BGA)\nKind: Course / webinar\nSpeaker Prof. Ch
- arles Ng\; Ondaatje Lecture Theatre\, Royal Geographical Society\, 17:30
- –19:30\; a lecture\, so kind is the closest fit.\nEvent website: https:/
- /www.britishgeotech.org/event/the-65th-rankine-lecture-eco-geotechnics-for
- -safety-and-human-sustainability-from-the-earth-to-the-moons-exploration/\
- nFound by the weekly calendar refresh\; check the dates on the event's web
- site
+SUMMARY:The 65th Rankine Lecture – Eco-Geotechnics for safety and human s
+ ustainability: from the Earth to the Moon's exploration
+DESCRIPTION:The 65th Rankine Lecture – Eco-Geotechnics for safety and hum
+ an sustainability: from the Earth to the Moon's exploration\nOrganiser: Br
+ itish Geotechnical Association (BGA)\nKind: Course / webinar\nIn-person le
+ cture 17:30–19:30 by Professor Charles Ng at the Royal Geographical Soci
+ ety\; Rankine Dinner follows at Imperial College (https://www.britishgeote
+ ch.org/event/the-rankine-dinner-2027/).\nEvent website: https://www.britis
+ hgeotech.org/event/the-65th-rankine-lecture-eco-geotechnics-for-safety-and
+ -human-sustainability-from-the-earth-to-the-moons-exploration/\nFound by t
+ he weekly calendar refresh\; check the dates on the event's website
 LOCATION:London\, United Kingdom
 URL:https://www.britishgeotech.org/event/the-65th-rankine-lecture-eco-geote
  chnics-for-safety-and-human-sustainability-from-the-earth-to-the-moons-exp
