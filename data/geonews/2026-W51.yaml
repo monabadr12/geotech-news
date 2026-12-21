@@ -1,0 +1,200 @@
+# Geo-News Biweekly · 7–20 Dec 2026 (2026-W51)
+#
+# HOW TO EDIT THIS ISSUE (on GitHub: press the pencil, change the file, then press "Commit changes")
+#  - See it as members will:   https://monabadr12.github.io/geotech-news/geonews/preview/2026-W51.html
+#    That page also lists every other story of the week, each with its code.
+#  - Swap a story: replace its code (after story: or paper:) with another code from the preview page.
+#    The other lines of that story (number, place, language) then belong to the old story: correct them
+#    or leave them empty ("") and the page uses the new story's country map and no key number.
+#  - Change a headline or a text: write it between the quotes. An empty title keeps the original headline.
+#  - Key number: the figure shown large (number) and what it counts (number_label); "" for none.
+#  - Place: lat and lon of the site; satellite: yes shows a satellite view of it, no a map of the country.
+#  - Remove a story: delete its lines (from the - to the line before the next -).
+#  - Case history: see the note above case_history: below.
+#  - PUBLISH: change  status: draft  to  status: approved  and commit. The page goes public within a few
+#    minutes and the LinkedIn post is e-mailed to the editorial team.
+
+status: draft
+intro: "Dear members, every day our profession is at work around the world, in foundations and tunnels, slopes and dams, coastlines and cities. Here is a selection of that work, gathered from news sources in many languages and brought to you by the ISSMGE Magazine Presidential Committee."
+
+highlights:   # the first one is the story of the week
+  - story: 4492ea495868fab4   # Hudson Tunnel TBMs Advance as Access Shafts Pass Halfway (United States)
+    title: ""   # empty keeps the headline above
+    text: "How are the Hudson River crossing's TBM drives and access shafts performing in the ground beneath a dense urban and river setting, and what can be learned from them?"
+    number: ""   # the key number shown large; "" for none
+    number_label: ""
+    language: "English"   # the news site's language
+    lat: 40.75
+    lon: -74.0
+    satellite: no   # yes: satellite view of the place; no: map of the country
+    site: "tunnellingjournal.com"   # the news site, for the advert check
+    adverts: auto   # auto (checked each week), yes or no
+    update: "2026-W47"   # the week of the earlier story this one updates (e.g. 2026-W44); "" for a new story
+  - story: 7741ccea2e4c0370   # Shap landslip and derailment: drainage failure lessons for rail geotechnical teams (United Kingdom)
+    title: ""   # empty keeps the headline above
+    text: "What drainage maintenance failures on rail cuttings reveal about inspecting and managing surface water on slopes beside operational railways."
+    number: ""   # the key number shown large; "" for none
+    number_label: ""
+    language: "English"   # the news site's language
+    lat: 54.47
+    lon: -2.66
+    satellite: yes   # yes: satellite view of the place; no: map of the country
+    site: "geomechanics.io"   # the news site, for the advert check
+    adverts: auto   # auto (checked each week), yes or no
+    update: ""   # the week of the earlier story this one updates (e.g. 2026-W44); "" for a new story
+  - story: e483280fcb1ddb62   # Les Alizés Completes 53 Monopile Foundations At OranjeWind Offshore Wind Farm (Netherlands)
+    title: ""   # empty keeps the headline above
+    text: "How were monopile penetration and driveability predicted for the seabed soils at this large North Sea site, and how did results compare with design?"
+    number: "53"   # the key number shown large; "" for none
+    number_label: "monopile foundations completed at OranjeWind"
+    language: "English"   # the news site's language
+    lat: 52.6
+    lon: 4.0
+    satellite: no   # yes: satellite view of the place; no: map of the country
+    site: "oceannews.com"   # the news site, for the advert check
+    adverts: auto   # auto (checked each week), yes or no
+    update: ""   # the week of the earlier story this one updates (e.g. 2026-W44); "" for a new story
+  - story: 7bcb273e08a29ffb   # To protect national land from earthquakes and landslides, link geological data and understand it in 3D (South Korea)
+    title: ""   # empty keeps the headline above
+    text: "How could linking geological datasets into three-dimensional ground models improve earthquake and landslide hazard assessment for infrastructure planning?"
+    number: "3"   # the key number shown large; "" for none
+    number_label: "dimensions for understanding geological data"
+    language: "Korean"   # the news site's language
+    lat: 36.5
+    lon: 127.8
+    satellite: no   # yes: satellite view of the place; no: map of the country
+    site: "khan.co.kr"   # the news site, for the advert check
+    adverts: auto   # auto (checked each week), yes or no
+    update: ""   # the week of the earlier story this one updates (e.g. 2026-W44); "" for a new story
+  - story: 29257c2512a1fd6d   # Construction of temporary roads and viaducts to remedy landslides on National Route 28 (Vietnam)
+    title: ""   # empty keeps the headline above
+    text: "How can temporary viaducts bypass unstable slopes on a national route while permanent stabilisation of the landslide mass is designed and built?"
+    number: ""   # the key number shown large; "" for none
+    number_label: ""
+    language: "French"   # the news site's language
+    lat: 11.6
+    lon: 108.0
+    satellite: no   # yes: satellite view of the place; no: map of the country
+    site: "vietnam.vn"   # the news site, for the advert check
+    adverts: auto   # auto (checked each week), yes or no
+    update: ""   # the week of the earlier story this one updates (e.g. 2026-W44); "" for a new story
+
+around_the_world:
+  - story: d1a10ab6f1543982   # World: Devastating Ethiopia landslide death toll up to 229 (Ethiopia)
+    title: ""   # empty keeps the headline above
+    text: ""   # optional: one line
+    number: "229"   # the key number shown large; "" for none
+    number_label: "death toll from Ethiopia landslide"
+    language: "English"   # the news site's language
+    lat: 9.1
+    lon: 40.5
+    satellite: no   # yes: satellite view of the place; no: map of the country
+    site: "newvision.co.ug"   # the news site, for the advert check
+    adverts: auto   # auto (checked each week), yes or no
+    update: ""   # the week of the earlier story this one updates (e.g. 2026-W44); "" for a new story
+  - story: ef2b54d3fda2fc6f   # Thawing Permafrost Has Triggered Thousands of Landslides in the Arctic (global)
+    title: ""   # empty keeps the headline above
+    text: ""   # optional: one line
+    number: ""   # the key number shown large; "" for none
+    number_label: ""
+    language: "English"   # the news site's language
+    lat: 80.0
+    lon: 0.0
+    satellite: no   # yes: satellite view of the place; no: map of the country
+    site: "en.highnorthnews.com"   # the news site, for the advert check
+    adverts: auto   # auto (checked each week), yes or no
+    update: ""   # the week of the earlier story this one updates (e.g. 2026-W44); "" for a new story
+  - story: 6fa29b337f015856   # How a long-planned ‘world first’ full-scale ship tunnel is taking shape in Norway (Norway)
+    title: ""   # empty keeps the headline above
+    text: ""   # optional: one line
+    number: ""   # the key number shown large; "" for none
+    number_label: ""
+    language: "English"   # the news site's language
+    lat: 62.1
+    lon: 5.1
+    satellite: yes   # yes: satellite view of the place; no: map of the country
+    site: "newcivilengineer.com"   # the news site, for the advert check
+    adverts: auto   # auto (checked each week), yes or no
+    update: ""   # the week of the earlier story this one updates (e.g. 2026-W44); "" for a new story
+  - story: 2118b1fa052e4c7e   # Hong Kong: Bouygues TP completes 3.4 km undersea tunnel (Hong Kong)
+    title: ""   # empty keeps the headline above
+    text: ""   # optional: one line
+    number: "3.4 km"   # the key number shown large; "" for none
+    number_label: "length of completed undersea tunnel"
+    language: "French"   # the news site's language
+    lat: 22.3
+    lon: 114.17
+    satellite: no   # yes: satellite view of the place; no: map of the country
+    site: "constructionbtp.com"   # the news site, for the advert check
+    adverts: auto   # auto (checked each week), yes or no
+    update: ""   # the week of the earlier story this one updates (e.g. 2026-W44); "" for a new story
+  - story: b23967da756ae86f   # Final TBM arrives for Yonge North Subway Extension (Canada)
+    title: ""   # empty keeps the headline above
+    text: ""   # optional: one line
+    number: ""   # the key number shown large; "" for none
+    number_label: ""
+    language: "English"   # the news site's language
+    lat: 43.87
+    lon: -79.27
+    satellite: no   # yes: satellite view of the place; no: map of the country
+    site: "geplus.co.uk"   # the news site, for the advert check
+    adverts: auto   # auto (checked each week), yes or no
+    update: "2026-W45"   # the week of the earlier story this one updates (e.g. 2026-W44); "" for a new story
+  - story: 90395e14bdf1d065   # Devastating landslide in Ascensión, Huancavelica, leaves 21 dead and 15 missing (Peru)
+    title: ""   # empty keeps the headline above
+    text: ""   # optional: one line
+    number: "21"   # the key number shown large; "" for none
+    number_label: "dead in Ascensión landslide"
+    language: "Spanish"   # the news site's language
+    lat: -12.78
+    lon: -75.17
+    satellite: yes   # yes: satellite view of the place; no: map of the country
+    site: "facebook.com"   # the news site, for the advert check
+    adverts: auto   # auto (checked each week), yes or no
+    update: ""   # the week of the earlier story this one updates (e.g. 2026-W44); "" for a new story
+  - story: f7d213428850320e   # Council pleads guilty to three charges over Mount Maunganui landslide (New Zealand)
+    title: ""   # empty keeps the headline above
+    text: ""   # optional: one line
+    number: "3"   # the key number shown large; "" for none
+    number_label: "charges council pleaded guilty to"
+    language: "English"   # the news site's language
+    lat: -37.65
+    lon: 176.18
+    satellite: yes   # yes: satellite view of the place; no: map of the country
+    site: "rnz.co.nz"   # the news site, for the advert check
+    adverts: auto   # auto (checked each week), yes or no
+    update: ""   # the week of the earlier story this one updates (e.g. 2026-W44); "" for a new story
+  - story: f86d94c649e79dd4   # Constitutional Court rejects appeal against Barrick Gold over tailings dam construction in Cotuí (Dominican Republic)
+    title: ""   # empty keeps the headline above
+    text: ""   # optional: one line
+    number: ""   # the key number shown large; "" for none
+    number_label: ""
+    language: "Spanish"   # the news site's language
+    lat: 18.95
+    lon: -70.12
+    satellite: yes   # yes: satellite view of the place; no: map of the country
+    site: "listindiario.com"   # the news site, for the advert check
+    adverts: auto   # auto (checked each week), yes or no
+    update: ""   # the week of the earlier story this one updates (e.g. 2026-W44); "" for a new story
+
+# CASE HISTORY: a well-known case from data/geonews/case_histories.yaml, kept apart from the news. To use
+# another case, write its id after case: (the preview page suggests three) and empty the text (""): the
+# page then writes the text from the list. Change the text as you wish; delete these lines for no case history.
+case_history:
+  case: F2   # West Driefontein sinkhole (South Africa, 12 Dec 1962)
+  text: "In December 1962, 29 men died when a sinkhole swallowed the crusher plant at West Driefontein gold mine. The sinkhole was about 55 m across and at least 30 m deep, and the crusher plant three storeys high. The mines of the Far West Rand were pumping out (dewatering) the karst dolomite above the gold reefs, and the falling water table removed support from soil-filled cavities, causing large-scale sinkhole formation. Lesson for practice: Lowering the groundwater in karst dolomite can set off sudden, deadly sinkholes, so dolomite land must be investigated and classified for sinkhole hazard before it is developed or dewatered, as South Africa now requires under SANS 1936."
+
+research:
+  - paper: "660c59b4ffe3d0cc"   # Depth-resolved field quality assessment of wet deep cement mixing columns: Complementary recovery and strength
+    text: "Combining core recovery with strength testing at depth gives contractors and engineers a practical way to verify quality of wet deep cement mixed columns."
+  - paper: "52c4972f998f849f"   # Compaction-induced prestressing effect in PET geostrips of back-to-back MSE walls: Field test and numerical mo
+    text: "Field test and modelling of compaction-induced prestress in PET geostrips for back-to-back MSE walls gives designers evidence on reinforcement behaviour they can apply now."
+  - paper: "77962cf9250b0629"   # Dynamic response of Żelazny Most tailings storage facility in Poland to mining-induced vibrations
+    text: "Gives a staged stability check for a huge tailings dam under mining-induced vibrations, a practical template for assessing dams near active mines."
+
+# events coming up are added by themselves from the events calendar; write  events: none  to leave them out
+events: auto
+
+# optional: a line about the latest ISSMGE Magazine issue, and its link (empty: no box)
+magazine_note: ""
+magazine_link: ""
