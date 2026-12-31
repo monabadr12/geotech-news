@@ -342,7 +342,7 @@
  },
  "omannews.gov.om": {
   "checked": "",
-  "error": "SSLError",
+  "error": "ConnectionError",
   "many": null,
   "systems": []
  },
