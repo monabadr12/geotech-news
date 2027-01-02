@@ -1,0 +1,462 @@
+{
+ "date": "2027-01-02",
+ "generated": "2027-01-02T08:48+00:00",
+ "ai_used": false,
+ "new_items": 462,
+ "stories": [
+  {
+   "id": "79fd7df9bad29254",
+   "title": "支える山がなくなった能登半島の擁壁の痕跡が話題に…山が反対側から崩れ、法面補強のコンクリート枠だけが取り残された斜面崩壊の跡",
+   "title_en": "",
+   "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE14d1ZkWHZfOVdyN1o4R1JTMUluYXBrN1dLNUdRLVM3ZXpRdTJPSFpxbkM2YmZCb0o1bWJrVUtwVGdKdjVEdFE?oc=5",
+   "source": "Togetter",
+   "region": "JP",
+   "summary": "",
+   "published": "2027-01-02T01:35+00:00",
+   "theme": "Hazards & Resilience",
+   "relevance": 0,
+   "use": "",
+   "angle": "",
+   "keywords": [
+    "retaining wall",
+    "slope stability",
+    "slope",
+    "collapse"
+   ],
+   "score": 12,
+   "rank": 12
+  },
+  {
+   "id": "3b0b755e4e3d82b7",
+   "title": "The International Society for Soil Mechanics and Geotechnical Engineering",
+   "title_en": "",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQanF2am9iTGdtMUdCS3llRlNXeS1QOXJaVHpIbUV2M004b3I1QXhsTnljZTlHNjF0OUp6eTE5aDRkZHZQRnEzcGpZaTAzRGVtRDMwVDkwVmttVnVMVkJEa0tfeTJaYlNCTnMxZENnTEFyWG5kYUtteFRGLXBJU1FINFJYektpQnhNMmhJYnpSNEJxQXFKbmdMTkVMd0VPUjlXZmxXaHhrd1VBUzI4dDJlMXd3b2I5TlhkNFdpVTNiSzhEQTdRUDRzUXJZYkxpdHFaV0c2UjI5R3BvY0pY?oc=5",
+   "source": "International Society for Soil Mechanics and Geotechnical Engineering",
+   "region": "GB",
+   "summary": "",
+   "published": "2026-12-31T10:46+00:00",
+   "theme": "Characterisation & Modelling",
+   "relevance": 0,
+   "use": "",
+   "angle": "",
+   "keywords": [
+    "geotechnical",
+    "soil mechanics",
+    "soil"
+   ],
+   "score": 11,
+   "rank": 11,
+   "storyline": "sl-742b4a0febe63205",
+   "stage": "Update",
+   "storyline_title": "The International Society for Soil Mechanics and Geotechnical Enginee… (Dec 2026)"
+  },
+  {
+   "id": "0189c739e84a498f",
+   "title": "液状化対策で自己負担が数百万、復旧には1000万…住民「みんな悩んでいる」 熊本市が川尻6丁目・富合町杉島地区で地盤調査開始",
+   "title_en": "",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1LbnBzQzlzLVA0MlgxRE9VaG5ZXzlFTHVrZDVLZnFzUlhkYVhIVHl5N1FEWThfcmxaeURjNjBXZ0ROdVYycUlXUzJ4eThxZlg3Nk9qNkxOdGZNdWtC?oc=5",
+   "source": "TBS NEWS DIG",
+   "region": "JP",
+   "summary": "",
+   "published": "2027-01-01T11:50+00:00",
+   "theme": "Hazards & Resilience",
+   "relevance": 0,
+   "use": "",
+   "angle": "",
+   "keywords": [
+    "liquefaction",
+    "site investigation"
+   ],
+   "score": 9,
+   "rank": 9
+  },
+  {
+   "id": "f5ead676ba73a85d",
+   "title": "Reportan un deslave y un socavón por las lluvias en Tijuana",
+   "title_en": "",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1vWENCaVFpdHNUNGRuVWF5WUYzYUR5UW56eWZJeElORzBCVHMwZVlZNU1NLXZoZEFzNExuY25nb1FRWU1qZ3Q1QUdfekFEclFnUG9GUGRlS0c2Yk9mdWt6alVQTmE4Z2JpN2lDMm4tQmpLRHJycnc?oc=5",
+   "source": "KSDY Canal 50 San Diego",
+   "region": "CO",
+   "summary": "",
+   "published": "2027-01-02T01:19+00:00",
+   "theme": "Hazards & Resilience",
+   "relevance": 0,
+   "use": "",
+   "angle": "",
+   "keywords": [
+    "landslide",
+    "sinkhole"
+   ],
+   "score": 8,
+   "rank": 8,
+   "storyline": "sl-42bf8432899a6d92",
+   "stage": "Update",
+   "storyline_title": "Sinkhole reported on Agua Caliente boulevard after rains in Tijuana. (Dec 2026)"
+  },
+  {
+   "id": "c57cb1efe63efdb8",
+   "title": "About 3,800 families in Kyrgyzstan live in landslide- and rockfall-prone areas",
+   "title_en": "",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNVnZULVN2V3h3QVI2QlJ2YU1zYUt6NGhOTGFVaGdZOW80QnRZUEt5OWg1Tlo0eFdJcUVMOXRpeHY5ZnUzeDNsdlRuc2ZXNTFUc1NzU002RFRrdGpqYWVGTUJnSFdNS3hOWW42Q01LMWsxM0ZXOW1qUXBTWjY3c2taeHFiQWRPajlXYnZEWmxRRUhkdlRRLUhrOXVXeDVTWEJWaGd3V3ppcEMtaXZzTjJVRm5UcXo?oc=5",
+   "source": "AKIpress News Agency",
+   "region": "GB",
+   "summary": "",
+   "published": "2026-12-31T10:08+00:00",
+   "theme": "Hazards & Resilience",
+   "relevance": 0,
+   "use": "",
+   "angle": "",
+   "keywords": [
+    "landslide",
+    "rockfall"
+   ],
+   "score": 8,
+   "rank": 8,
+   "storyline": "sl-290d74d269c9ddaf",
+   "stage": "Update",
+   "storyline_title": "About 3,800 families in Kyrgyzstan live in landslide- and rockfall-pr… (Jan 2027)"
+  },
+  {
+   "id": "f68dfd081a015902",
+   "title": "लाम डोंग: राष्ट्रीय राजमार्ग 28 पर भूस्खलन और धंसाव की मरम्मत के लिए लगभग 60 अरब वीएनडी आवंटित किए गए हैं।",
+   "title_en": "",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOanlFc3puZUVtWTNwS285NGl5bXpYMWJIQzQ2Z1lPdjlmZ1FvSm1uOGhvdHRhVUI4NWhDSDhndktraEJlVG8yZ01nR3ZiU1NYTVg3cUF4QzEyQlFRLTVETUQ4U0tOS18tLVBzUTN5el9EZE1TWVlsTUdwWGR6SEEyZm85Q1dpV2N4eDFhSHZjNkxQR3Q1?oc=5",
+   "source": "Vietnam.vn",
+   "region": "IN",
+   "summary": "",
+   "published": "2026-12-31T13:52+00:00",
+   "theme": "Hazards & Resilience",
+   "relevance": 0,
+   "use": "",
+   "angle": "",
+   "keywords": [
+    "landslide",
+    "subsidence"
+   ],
+   "score": 7,
+   "rank": 7,
+   "storyline": "sl-5732a2e7458d4d59",
+   "stage": "Update",
+   "storyline_title": "Traffic closed on section of National Route 28 hit by landslide durin… (Oct 2026)"
+  },
+  {
+   "id": "1ed36b2e63fc4702",
+   "title": "能登半島地震3年 液状化被害のあわら市北潟地区は 福井",
+   "title_en": "",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBPUWlLWEhKVUtzOUk3R1hPd1Z5bFRzMG9Pa2pwNk9Wa1VmMGd5WnJTZVFMOTlCeHZyNlNqTUtzZTZtdnhpX0UtM2hEVnMtQ3lBT0Z0a3JLWno1OWxfdFRF?oc=5",
+   "source": "NHKニュース",
+   "region": "JP",
+   "summary": "",
+   "published": "2027-01-02T02:21+00:00",
+   "theme": "Hazards & Resilience",
+   "relevance": 0,
+   "use": "",
+   "angle": "",
+   "keywords": [
+    "liquefaction",
+    "earthquake"
+   ],
+   "score": 7,
+   "rank": 7
+  },
+  {
+   "id": "b4ceddef5d8ddd09",
+   "title": "【特集】能登半島地震3年 市が進める液状化対策に“地域差” 対象外の住民は「諦めムード」再液状化へ募る不安",
+   "title_en": "",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPckRsQVNjWk95Z3FFTUI2clRXbGhfS2l6ektVMm1xZlBCN2JzeUFMN3RUbEN5WHdmaVh0SjBTYWZrekFaNUZPZW1QNXNEVnZsUUx6d2Y4M0poQ1R1OXhJbUZvM2F1MjJoandCVFhBZmNXOUtqQUZkaWNGdlZONlZOWDR6S3hNVl9S?oc=5",
+   "source": "日テレNEWS NNN",
+   "region": "JP",
+   "summary": "",
+   "published": "2027-01-01T01:58+00:00",
+   "theme": "Hazards & Resilience",
+   "relevance": 0,
+   "use": "",
+   "angle": "",
+   "keywords": [
+    "liquefaction",
+    "earthquake"
+   ],
+   "score": 7,
+   "rank": 7,
+   "storyline": "sl-baa33a71e18ede88",
+   "stage": "Update",
+   "storyline_title": "【特集】能登半島地震3年 市が進める液状化対策に“地域差” 対象外の住民は「諦めムード」再液状化へ募る不安 (Jan 2027)"
+  },
+  {
+   "id": "675071d4556fd5b1",
+   "title": "“液状化対策”の有無で明暗…10年で2度の地震に見舞われた熊本 住民同意の壁立ちはだかる新潟市が学ぶべき教訓",
+   "title_en": "",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9mc3dhMGkzNmxibkN4djdYS0pWY1lOalFUSmNTTF9vdktYVTdabWczQ0Job1BZbUctTFBPWXJLb0NjMkE4emJ5QWFrYWttNmlkVkZReFVfME5laHk4T2ZaTDh1U0ZSb2lsWkZqMzlR?oc=5",
+   "source": "au Webポータル",
+   "region": "JP",
+   "summary": "",
+   "published": "2027-01-01T09:00+00:00",
+   "theme": "Hazards & Resilience",
+   "relevance": 0,
+   "use": "",
+   "angle": "",
+   "keywords": [
+    "liquefaction",
+    "earthquake"
+   ],
+   "score": 7,
+   "rank": 7,
+   "storyline": "sl-e4872c2a28fd5f38",
+   "stage": "Update",
+   "storyline_title": "“液状化対策”の有無で明暗…10年で2度の地震に見舞われた熊本 住民同意の壁立ちはだかる新潟市が学ぶべき教訓 (Jan 2027)"
+  },
+  {
+   "id": "a40bf809e04d27dd",
+   "title": "Land subsidence and sinkholes over abandoned coal mines",
+   "title_en": "",
+   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPQmVNbm5WMU5kcmRrS2xvUHRHdmlkbDJ2OUszVmpXUzV3MXotdVp5LU5YYVdmQzh4aEw1a09hcUxGOVdMcWZqeWtpbko3NURPSFRFd1V2T3BlZjhIenRSZVhkd29peTdWamlnUjVRdXN0MWtIcE5zZlpzbFpjTjNuRGE0bFRvTWd1UDBET2hIcDJaV3ZIMVY4WjNPS3ZMbHdyVmI3N0p4NDhsT3pYRFN3SzRfeHBLZGdCNU9sWnViVENDckpMSjFaRzROaEN5M1NxRFAzRlFJRGpWbHhJdlRJTG5n?oc=5",
+   "source": "Decode Civils",
+   "region": "GB",
+   "summary": "",
+   "published": "2027-01-02T01:30+00:00",
+   "theme": "Hazards & Resilience",
+   "relevance": 0,
+   "use": "",
+   "angle": "",
+   "keywords": [
+    "sinkhole",
+    "subsidence"
+   ],
+   "score": 7,
+   "rank": 7
+  },
+  {
+   "id": "e6c92647f95c4ca8",
+   "title": "Brazil’s 2015 Mariana Dam Collapse Sent Mining Waste Down the Doce River to the Atlantic",
+   "title_en": "",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNeTQzajFka2F6SUpaLUF6OUQzSnVqbEFyMFJ2QmZoOHZBSEh5Vm9XVktCZnU3WGVSdU9ieUhSSC00cVdfV004bFJHWTltZXk4V2dDM25aVGR2bWxQN0hsX1o5a0dqTlZfQ3ljY2hpc2Vndm5naU82MTBJdnBvTUk3ZHBIRGFRNEFqalFaT3N6bGdvVTdCcmdzWkdZay1US1VxdVB3Nm5HWlFaRzJVaDU5eUNGMEl1cmJ0VFJBZlJiUzRWOXFZZllz?oc=5",
+   "source": "Shockya",
+   "region": "GB",
+   "summary": "",
+   "published": "2027-01-01T23:56+00:00",
+   "theme": "Hazards & Resilience",
+   "relevance": 0,
+   "use": "",
+   "angle": "",
+   "keywords": [
+    "dam",
+    "dam failure",
+    "collapse"
+   ],
+   "score": 7,
+   "rank": 7
+  },
+  {
+   "id": "1a425755f11181bb",
+   "title": "SYSTRA India experts advocate domestic tunnel boring machine supply chains",
+   "title_en": "",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxONFkzNkxyNjJJQk9DSF9za01ET1M2eFZLd2JSeFBGelNLaUpxZFFuS1VkS0FGbzdtemtHQWNMS2N1UTdxOGV5MVF5ZWtkNi1Mc0JzREtIZUZuMUxiaDFiRlgxSVZRS0hFeVFUZDRfSE1NMnJNeVpLVWJZTGo4WVdtandyOWJqRng1RUJkcHRmUGgyNmdEYm14LXVhTVhTNEhJaVhPek15YlFpbUd3TnUwRjJR?oc=5",
+   "source": "Projects Today",
+   "region": "GB",
+   "summary": "",
+   "published": "2027-01-01T18:17+00:00",
+   "theme": "Infrastructure & the Underground City",
+   "relevance": 0,
+   "use": "",
+   "angle": "",
+   "keywords": [
+    "tunnel boring machine",
+    "tunnel"
+   ],
+   "score": 6,
+   "rank": 6
+  },
+  {
+   "id": "0e2a1bef659d9d0a",
+   "title": "King's Coastal Path tumbles into the sea just weeks after being opened after it is ravaged by erosion, landslips and storm damage",
+   "title_en": "",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9GR05JcWZ3UFBYOVVpY2dVRjhaMnlNdm5FLUlkY2hDWnF6MUVlckpCRTNkUTNZNWxwWTB0WVB5SEF1R19SX1JYQlkxTjJPOGVpbzV1dExVcVBJajVBcmVjR2EzN0ZEQ3RJYVRFVndiNnhvWFVPVUxNX21qOTRtcTg?oc=5",
+   "source": "NewsCord",
+   "region": "GB",
+   "summary": "",
+   "published": "2026-12-31T08:00+00:00",
+   "theme": "Hazards & Resilience",
+   "relevance": 0,
+   "use": "",
+   "angle": "",
+   "keywords": [
+    "landslip",
+    "erosion"
+   ],
+   "score": 6,
+   "rank": 6
+  },
+  {
+   "id": "c5f6e5b9d0d1b692",
+   "title": "港湾防災のもろさ露呈 八代、液状化で物流停止",
+   "title_en": "",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5lcDhpbERPSTAwUU5HdEt6VTlzYkY5cTM4SWVVR0E4OHR3anZwajU0NU4teHQxeEdiTVpxamxnWVBUdGd6TEpaYzg5MUR6SzVqTG4zMGFXVXZIRnJDSFRlS3NqYkkyZlVMRmlhcEpXMA?oc=5",
+   "source": "山陽新聞",
+   "region": "JP",
+   "summary": "",
+   "published": "2027-01-01T00:01+00:00",
+   "theme": "Hazards & Resilience",
+   "relevance": 0,
+   "use": "",
+   "angle": "",
+   "keywords": [
+    "liquefaction"
+   ],
+   "score": 5,
+   "rank": 5
+  },
+  {
+   "id": "31dc8f580cebee3f",
+   "title": "Section of Angeles Forest Highway collapses due to landslide during major storm",
+   "title_en": "",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNV3RKWk5qNFkzcTd0a1VFeWc5NGhLS2ZacV9YTXBuSDlXOGxNM2w1a3RpVnFQRU9oTkRWQzlOUlBTNUFHYXJWejJ5NVp5SmRHbXJoVW5nYUpUVVVkZF85S3BsWF9VTnoyaTUzTFJGa3hoRk5pUFlETFQxUXludUY0dkZ2ZnlyLW5uLUliR3VqdWFuNWlVc2JaNlZjTW1rQQ?oc=5",
+   "source": "ABC7 Los Angeles",
+   "region": "GB",
+   "summary": "",
+   "published": "2027-01-02T06:17+00:00",
+   "theme": "Hazards & Resilience",
+   "relevance": 0,
+   "use": "",
+   "angle": "",
+   "keywords": [
+    "landslide",
+    "collapse"
+   ],
+   "score": 5,
+   "rank": 5
+  },
+  {
+   "id": "88de887b61a33c26",
+   "title": "Work to restart on massive sinkhole in Swansea more than three years after collapse",
+   "title_en": "",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPbXNVNEFaNnViUFRsamVuQjA0REVab0ZBc29iTHZ1ZFZvWnBQTGdoaFRreXNXNUpKalpMZm1rOVpYaXJpU05OU3plbWsxWHZGOUJkN1RZcjlIM2pIRG1hQ0RRRFAxYUNDWFUzb25NOVh6bGVJSEhTWDZ1bXVldG9yaGFNMl92aWdxLUZ2ZV9YbGRFczNuR3Rz0gGcAUFVX3lxTE1oV1AxSXllVVhzVjY2QmJ5MVIwUUlubC1YUHVxR3U5dkxYeFYyM29rSlR1cjVsQVFXWkVyX2tNTnU0QTlEdUFxLVBlYXJhSmItYWJwM054VDhDRjViR3doaGdqa0ZqX3d1MkRySmZjRHhnZVFGcXh6S2U4bHYyblMwbko5cFVCbnRjR1c1QjRqcGpSbkxUMGhVOUU1Xw?oc=5",
+   "source": "Wales Online",
+   "region": "GB",
+   "summary": "",
+   "published": "2027-01-01T13:42+00:00",
+   "theme": "Hazards & Resilience",
+   "relevance": 0,
+   "use": "",
+   "angle": "",
+   "keywords": [
+    "sinkhole",
+    "collapse"
+   ],
+   "score": 5,
+   "rank": 5
+  },
+  {
+   "id": "9ed652148972b071",
+   "title": "Sinkhole Closes Del Mar Boulevard on Friday A sinkhole closed Del Mar Boulevard in both directions between Meredith and Allen avenues in Pasadena on Friday, the City of Pasadena said, one day before the rescheduled Rose Parade is scheduled to step off Saturday morning. The city first shut the eastbound lane at 9:04 a.m. and updated the closure at 10:54 a.m. to both directions for an unknown duration. Drivers were told to avoid the area. \"The street has heaved up about 6\" above the gutter, possibly due to a storm drain line break or collapse,\" City Chief Communications Officer Lisa Derderian said. The exact point of the sinkhole within the Meredith-to-Allen segment, its size and depth, its cause and a reopening time had not been announced Friday afternoon. However a city spokesperson told Pasadena Now that only be street parking will be impacted and may continue into parade timing. [City of Pasadena photo]",
+   "title_en": "",
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNOVpmYXBrR1BxX3Rrc1RhWk5wVHVEbWtPNFF3MVJHSVlPOUJxMHpfa3M0VV9jN2dGZmxrd014TVo3MWR2aVRmQ3pQcXYyeWp1NVBLcmxuZzhCVURSZVF1Wk9ZVVVSNDQ2U2xJUEZZYk1WTDNTWnM5MF9EeS1oRjluZlZuSjdSdDFXdFprMkdzbmpvMERfT1JMUDQwbm9ZcTd2Q21qQmpUR1dVWG03c3RoMXJJYWpKTy1ZUkhwR2U4NFVJejJVTGJmWTNIWEE0aC1Wemhhc3NmSXpRTzg?oc=5",
+   "source": "Facebook",
+   "region": "GB",
+   "summary": "",
+   "published": "2027-01-02T00:40+00:00",
+   "theme": "Hazards & Resilience",
+   "relevance": 0,
+   "use": "",
+   "angle": "",
+   "keywords": [
+    "sinkhole",
+    "collapse"
+   ],
+   "score": 5,
+   "rank": 5
+  },
+  {
+   "id": "167a1257e096a74f",
+   "title": "Oman LNG Begins Main Electrical Works for Shared Liquefaction Unit Project",
+   "title_en": "",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB1dTdCY0plTlFsTURWZUhjTWk3TmZsNDU2X21TZUZDZFBpcUl6cHg0NnR3cS1sdUw0cU5aNnVRNDhQbTAtX0hpMHM5NWJOWnJWUENya0VRUjZJRHBmRTh4eXBkNzc?oc=5",
+   "source": "وكالة الأنباء العمانية (العمانية)",
+   "region": "GB",
+   "summary": "",
+   "published": "2026-12-31T22:18+00:00",
+   "theme": "Hazards & Resilience",
+   "relevance": 0,
+   "use": "",
+   "angle": "",
+   "keywords": [
+    "liquefaction"
+   ],
+   "score": 5,
+   "rank": 5
+  },
+  {
+   "id": "98b2f3e1dc413b1b",
+   "title": "“Tenemos miedo de que se caiga el talud con nuestras casas”, dicen vecinos de Bajo Llojeta",
+   "title_en": "",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOVEREVzc3X01rcVlMNzBxaG1qS04xOFVaa2JacFpxRTZaNEhQVDlMaXo4eXBucGZDenRmdDgtSmN6RDVHU1RUOXRsY0UtME56LW5Qc2pDRmI2NS1TWUNiTWRHelBwc3Zpd3R6NGpxeDhGbXFORHJkbW4wWmE5dUl0M0FqM01kUUxFRm44Q1k4bzNpQjkxdnVsc3hWZDU1NGZ6WGF4Rms1aGhYNURBZnBjcDhWTlNSYjY5WW1nUFhsMHNHNHhUUWtmazR4dW1jcEE?oc=5",
+   "source": "unitel.bo",
+   "region": "ES",
+   "summary": "",
+   "published": "2027-01-02T00:04+00:00",
+   "theme": "Ground Improvement & Innovation",
+   "relevance": 0,
+   "use": "",
+   "angle": "",
+   "keywords": [
+    "retaining wall"
+   ],
+   "score": 4,
+   "rank": 4
+  },
+  {
+   "id": "eed5b564040550e6",
+   "title": "AJK Warns of Avalanches and Landslides in Upper Regions After Heavy Snowfall",
+   "title_en": "",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOR19RaWJ1bWViOEJDLUhSd2V1WjFWRW1BY252VzZiVk44YldnZVhtWEpfY3E1c3VkR2ZWYzJaWnRYR1EyeXB5UGdGX1ZtdkRqRkhkbnExSmRpWnhQcmt5Z0pOdkJmeTdZNHo3YlBGUXdtbFozQjF4NUpaUnlhbnF1VEkyTXJGTEFMRGxuVlNVZzBLYjdvLWk3TmlhUQ?oc=5",
+   "source": "UrduPoint",
+   "region": "NZ",
+   "summary": "",
+   "published": "2027-01-01T12:46+00:00",
+   "theme": "Hazards & Resilience",
+   "relevance": 0,
+   "use": "",
+   "angle": "",
+   "keywords": [
+    "landslide"
+   ],
+   "score": 4,
+   "rank": 4
+  }
+ ],
+ "failures": [
+  [
+   "Hamshahri Online",
+   "HTTPSConnectionPool(host='www.hamshahrionline.ir', port=443): Max retries exceeded with url: /rss (Caused by ConnectTimeoutError(<HTTPSConne"
+  ],
+  [
+   "Mehr News",
+   "HTTPSConnectionPool(host='www.mehrnews.com', port=443): Max retries exceeded with url: /rss (Caused by ConnectTimeoutError(<HTTPSConnection("
+  ]
+ ],
+ "notes": [
+  "AI triage failed for one batch (Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade ); keyword ranking used.",
+  "AI triage failed for every batch, so all stories were ranked by keywords only.",
+  "AI review of research papers failed (Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade ); keyword ranking used.",
+  "Headlines without an English translation were not translated this time (BadRequestError: Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade ); the next scan tries again.",
+  "Developing stories: Claude returned an error or could not be reached (Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade ). Follow-ups were matched by headline only.",
+  "Locating archived stories for the world map failed for a batch (Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade )."
+ ],
+ "papers": [
+  {
+   "id": "37e5eae702b7d64c",
+   "title": "A data-driven framework for predicting multi-domain dynamic responses of high-steep bedding tunnel-portal slopes under rainfall-seismic coupling",
+   "link": "https://doi.org/10.1080/17499518.2026.2784868",
+   "journal": "Georisk: Assessment and Management of Risk for Engineered Systems and Geohazards",
+   "authors": "Wan Z, Tang X et al.",
+   "published": "2027-01-01",
+   "abstract": "",
+   "theme": "Infrastructure & the Underground City",
+   "relevance": 0,
+   "angle": "",
+   "keywords": [
+    "tunnel",
+    "slope"
+   ]
+  }
+ ]
+}
